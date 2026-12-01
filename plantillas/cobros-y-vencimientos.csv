@@ -1,0 +1,2 @@
+cliente,concepto,monto,moneda,vence,estado,notas
+[Nombre de ejemplo],saldo del presupuesto N.º 1,10000,ARS,2026-01-20,pendiente,"estado: pendiente | pagado | cancelado; borrá esta fila de ejemplo"

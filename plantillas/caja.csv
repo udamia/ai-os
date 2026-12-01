@@ -1,0 +1,3 @@
+fecha,tipo,concepto,canal,producto_o_servicio,cliente,monto,moneda,forma_de_pago,comprobante,nota
+2026-01-12,ingreso,venta,local,[servicio 1],[Nombre de ejemplo],10000,ARS,transferencia,factura 0001-00000001,"tipo: ingreso | egreso | devolucion | aporte; borrá esta fila de ejemplo"
+2026-01-12,egreso,insumos,proveedor,,[Proveedor de ejemplo],2500,ARS,efectivo,sin,"un egreso sin comprobante se carga igual y pasa a pendientes.md para el contador"

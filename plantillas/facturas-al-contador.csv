@@ -1,0 +1,2 @@
+fecha,tipo,numero,proveedor_o_cliente,concepto,neto,impuestos,total,moneda,forma_de_pago,archivo,categoria,observaciones
+2026-01-05,compra,0001-00001234,[proveedor],[insumos de ejemplo],8264.46,1735.54,10000,ARS,transferencia,facturas/2026-01-05-proveedor.pdf,insumos,"borrá esta fila de ejemplo; tipo: compra | venta | gasto sin factura"

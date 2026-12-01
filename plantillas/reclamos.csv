@@ -1,0 +1,2 @@
+fecha,codigo,cliente,pedido_o_pago,monto,moneda,motivo,estado,resuelto_el,nota
+2026-01-12,R1,[Nombre de ejemplo],pedido 1234,10000,ARS,esperaba otra cosa,abierto,,"estado: abierto | esperando al dueño | devuelto | cerrado sin devolver; borrá esta fila de ejemplo"
