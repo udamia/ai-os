@@ -1,0 +1,2 @@
+cliente,concepto,monto,moneda,vence,estado,notas
+[Example name],balance of quote No. 1,100,USD,2026-01-20,pendiente,"estado: pendiente (pending) | pagado (paid) | cancelado (cancelled); delete this example row"

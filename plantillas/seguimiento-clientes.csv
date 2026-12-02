@@ -1,0 +1,2 @@
+cliente,ultimo_contacto,proximo_paso,fecha_proximo,estado,notas
+[Example name],2026-01-10,ask if they saw the quote,2026-01-13,abierto,"quote No. 1 for [service]; estado: abierto (open) | cerrado (closed); delete this example row"

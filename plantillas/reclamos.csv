@@ -1,0 +1,2 @@
+fecha,codigo,cliente,pedido_o_pago,monto,moneda,motivo,estado,resuelto_el,nota
+2026-01-12,R1,[Example name],order 1234,100,USD,expected something else,abierto,,"estado: abierto (open) | esperando al dueño (waiting for the owner) | devuelto (refunded) | cerrado sin devolver (closed without refund); delete this example row"
