@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Your AI Second Brain · Welcome</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+<!--
+  ENTREGA DEL OTO «Tu Segundo Cerebro de IA».
+  TODOS los textos (también los de las animaciones y los prompts) viven en i18n/<idioma>.json.
+  Para traducir: copiar i18n/es.json a i18n/<nuevo>.json, traducir solo los valores y correr armar.py.
+  El idioma se elige con ?lang=es|en|pt-BR o, si no viene, por el idioma del navegador.
+-->
+<script type="application/json" id="i18n">{"en":{"meta":{"title":"Your AI Second Brain · Welcome","short":"EN","name":"English"},"links":{"repo":"https://github.com/udamia/ai-os/tree/en","zip":"https://github.com/udamia/ai-os/archive/refs/heads/en.zip","mail":"hola@udamia.com","realLang":"en"},"ui":{"does":"What it does","write":"What to write to Claude","see":"What you'll see","copy":"Copy","copied":"Copied!","replay":"Watch again","mini":"Mini video · this is how it looks","heroMini":"Your brain, at work","real":"📱 Real screen of your folder","done":"Done","appTab":"Claude · Code","inputPh":"Write to Claude…"},"hero":{"chip":"✓ Purchase confirmed","title":"Congratulations! You now have **Your AI Second Brain**","result":"From today, Claude works as your assistant: it knows what you do, tells you what to do every morning and takes the repetitive tasks off your plate.","cta":"Start the step by step","ctaSub":"First we explain everything. Then you install it in 40 minutes.","anim":{"frame":"window","folder":"mi-cerebro","steps":[{"t":"user","v":"How are we doing?"},{"t":"tool","v":"Reading your business sheet, your payments and your to-dos"},{"t":"ai","v":"Good morning ☀️ Today you have 3 things:\n1) Collect from Laura (due today)\n2) Reply to 2 new contacts\n3) Send Mark his quote"},{"t":"user","v":"Put together Mark's quote"},{"t":"doc","title":"Quote · Mark","v":["Main service|$250","Requested extra|$80","**Total**|**$330**"]},{"t":"ai","v":"Done, with your prices. It stays as a draft: you send it whenever you want."},{"t":"card","icon":"💬","app":"WhatsApp","title":"Answered after hours","v":"«We open tomorrow from 9 am to 6 pm. Shall I book you a slot?»","ms":2800}]}},"welcome":{"title":"Welcome to your Second Brain","text":"It's a **ready-made folder** so Claude can work with you from day one. You tell it about your business **just once** and from then on it knows who you are, what you sell, what you charge and how you talk. You don't need to know how to code: you write the way you'd talk to a person.","counts":[{"v":52,"k":"skills (step-by-step methods)"},{"v":20,"k":"ready-made assistants"},{"v":16,"k":"automatic tasks"},{"v":12,"k":"templates for your business"}],"youGet":"What you'll get","gets":[{"e":"☀️","t":"**A heads-up every morning:** who to collect from, who to talk to and what's due today."},{"e":"💬","t":"**Your WhatsApp answering** with your prices and your way of talking, even after hours."},{"e":"📄","t":"**Quotes, emails and messages** in minutes, always as drafts for you to review."},{"e":"⏰","t":"**Tasks that run on their own:** follow-ups, payment reminders, reviews, the weekly summary."},{"e":"🌐","t":"**Your sales page** ready in one afternoon and published for free."},{"e":"📱","t":"**Talk to it from your phone** through Telegram, wherever you are."}],"routeTitle":"How the step by step works","route":[{"t":"Installation (40 minutes, just once)","d":"5 short steps: what you need, download the folder, say what you work on, tell it about your business and the first test."},{"t":"The parts of your brain (at your own pace)","d":"One by one: what it does, what to write to Claude (with a copy button) and what you'll see."},{"t":"Help always at hand","d":"Frequent questions, «if something doesn't work» and our support email."}],"total":"⏱️ **Total time to get it working: about 40 minutes.** Each step has a mini video that starts on its own when you reach it. Tick «Done» and the bar at the top shows how much is left: it stays saved even if you close the page."},"index":{"title":"Your step by step","intro":"Tap any step to jump straight to it. The ones you tick turn green."},"groups":{"install":"Installation","parts":"Your brain, part by part"},"download":{"title":"📥 Your folder, ready to download","btn":"Download my Second Brain","btnSub":"Opens your folder's page (it's free and needs no account)","zip":"or download the .zip file directly"},"steps":[{"id":"necesitas","group":"install","num":"0","title":"What you need","time":"5 minutes","does":"Before you start, check that you have these three things. Python and GitHub are **not** needed now: if you ever need them, Claude will tell you and guide you.","anim":{"frame":"window","folder":"Documents","steps":[{"t":"check","v":"A paid Claude account (Pro plan or higher)"},{"t":"check","v":"The Claude app on your computer, with the **Code** tab"},{"t":"check","v":"40 quiet minutes, the first time"},{"t":"ai","v":"All set! On to step 1 👇"}]},"see":"The Claude app open on your computer (Windows or Mac), with the **Code** tab at the top. If you prefer ChatGPT's Codex, that works too.","tip":"Claude Code doesn't work with the free Claude account. The Pro plan is enough."},{"id":"bajar","group":"install","num":"1","title":"Download your folder and open it","time":"5 to 10 minutes","does":"Claude works **inside a folder**. First you download the folder to your computer (Claude does it for you) and then you open Claude **inside** it. That's the secret: if you're not inside, your tools don't show up.","real":"repo","realCap":"This is what your folder looks like inside: everything organized and explained, in English. (Some folder names stay in Spanish: that's how they're meant to be.)","download":true,"anim":{"frame":"window","folder":"Documents","steps":[{"t":"user","v":"Download the «en» branch of the repository into a new folder called mi-cerebro"},{"t":"tool","v":"Downloading your Second Brain…"},{"t":"files","v":["mi-cerebro/","contexto/","asistentes/","plantillas/","whatsapp/","landing/"]},{"t":"ai","v":"Done: now close and open Claude Code inside **mi-cerebro**."},{"t":"folder","v":"mi-cerebro"},{"t":"user","v":"/empezar"},{"t":"ai","v":"Hi! I'm your assistant. Let's set up your brain in a few minutes 🙌"}]},"prompts":[{"label":"1 · In the Claude app, Code tab, open the Documents folder and paste this:","text":"Download the «en» branch of the repository https://github.com/udamia/ai-os (the English version) into a new folder called mi-cerebro, here inside Documents. If I don't have git installed, download the zip of the «en» branch ({zip}) and unzip it with that name. When you're done, tell me «done: now close and open Claude Code inside mi-cerebro» and do nothing else. From now on, always talk to me in English."},{"label":"2 · Close, open the mi-cerebro folder and type:","text":"/empezar"}],"see":"First, Claude downloads the folder and says «done». Then, already inside **mi-cerebro**, when you type `/empezar` it greets you and starts the setup.","tip":"If `/empezar` doesn't show up, you're in the folder above: close and open again **inside** mi-cerebro. Without pasting anything: tap the button above, **Code > Download ZIP**, unzip it in Documents and name the folder mi-cerebro."},{"id":"trabajo","group":"install","num":"2","title":"Say what you work on","time":"1 minute","does":"Claude asks what you work on and adapts to your work, **whatever it is**: what you do every day, your usual messages, the documents you use. If it doesn't find your exact case, pick the closest one: it works just the same.","anim":{"frame":"window","folder":"mi-cerebro","steps":[{"t":"ai","v":"Tell me what you work on, in your own words."},{"t":"user","v":"I serve clients, prepare quotes and charge for my services"},{"t":"tool","v":"Choosing the method that best fits your work"},{"t":"ai","v":"Perfect. From now on I think like your business assistant: your clients, your prices and your deadlines. Let's keep going 👉"}]},"see":"One short question. You answer the way you'd explain it to someone new who starts working with you, and Claude moves on to step 3 by itself.","tip":"There's no wrong answer. If your work changes, just tell it and it adjusts."},{"id":"negocio","group":"install","num":"3","title":"Tell it about your business, just once","time":"15 to 20 minutes","does":"About 15 short questions, **one at a time**: your name, what you sell, your prices, your hours, how you get paid, the questions people always ask you and how you write. Each answer is saved in your **business sheet**, which Claude uses for everything else.","real":"contexto","realCap":"Your business sheet: Claude fills it in with your answers and uses it in every quote, message and reply.","anim":{"frame":"window","folder":"mi-cerebro","steps":[{"t":"ai","v":"Question 4 of 15: what do you sell and for how much?"},{"t":"user","v":"Basic service $200, full service $350"},{"t":"tool","v":"Saved in contexto/ficha-del-negocio.md"},{"t":"ai","v":"Question 5 of 15: what are your opening hours?"},{"t":"user","v":"Monday to Friday, 9 am to 6 pm"},{"t":"tool","v":"Saved in contexto/ficha-del-negocio.md"},{"t":"files","v":["ficha-del-negocio.md ✓","voz.md ✓","prioridades.md ✓"]}]},"prompts":[{"label":"If you get tired and want to continue another day, type:","text":"let's continue with empezar"}],"see":"At the end it shows you your complete sheet: prices, hours, payment methods, policies and frequent questions. All in one place.","tip":"Answer as if you were talking to a person. It doesn't have to be perfect: Claude organizes everything."},{"id":"prueba","group":"install","num":"4","title":"Done: it's already working","time":"5 minutes","does":"Close and open Claude again inside **mi-cerebro**. From now on, whenever you start the day, ask how things are going and it tells you what to do.","anim":{"frame":"window","folder":"mi-cerebro","steps":[{"t":"user","v":"How are we doing?"},{"t":"tool","v":"Reading your sheet, payments, tasks and to-dos"},{"t":"ai","v":"Good morning ☀️ Today:\n1) Laura's payment is due\n2) Mark is waiting for his quote\n3) You have 2 new contacts with no reply"},{"t":"ai","v":"Shall I start with Mark's quote?"}]},"prompts":[{"label":"Type:","text":"How are we doing?"}],"see":"Your first summary of the day. If some data is missing (for example, you haven't logged any payments yet), Claude tells you how to fill it in.","tip":"Golden rule: **nothing is sent without your OK.** Everything that goes to a client stays as a draft for you to review."},{"id":"ficha","group":"parts","num":"5","title":"Your business sheet","time":"","does":"It's your business's memory: prices, hours, policies, frequent questions and your way of talking. **When something changes, you say it once** and everything is updated: quotes, WhatsApp, sales page.","anim":{"frame":"window","folder":"mi-cerebro","steps":[{"t":"user","v":"A price changed: the basic service now costs $250"},{"t":"tool","v":"Editing contexto/ficha-del-negocio.md"},{"t":"doc","title":"Business sheet · Prices","v":["Basic service|~~$200~~ **$250**","Full service|$350"]},{"t":"ai","v":"Updated. From now on I'll use that amount in quotes and in your WhatsApp replies."}]},"prompts":[{"text":"A price changed: the basic service now costs $250. Update my business sheet and tell me where else it needs to change."}],"see":"Claude changes the data in your sheet and tells you which other things use that information."},{"id":"skills","group":"parts","num":"6","title":"Your 52 skills: step-by-step methods","time":"","does":"A **skill** is a method Claude already knows how to do from start to finish: quotes, replying in your voice, payments, complaints, social media content, the weekly summary, the month-end close and much more. You use it by typing `/` and its name, or simply by asking in your own words.","real":"skills","realCap":"The 52 skills in your folder. You don't need to open any of them: Claude uses them by itself when they fit.","anim":{"frame":"window","folder":"mi-cerebro","steps":[{"t":"user","v":"Make Laura a quote for the full service"},{"t":"tool","v":"Using the presupuesto-rapido skill"},{"t":"doc","title":"Quote · Laura","v":["Full service|$350","Valid for|15 days","Payment|Card or bank transfer"]},{"t":"ai","v":"Done, with your prices and your terms. I left it in trabajos/presupuestos."}]},"prompts":[{"label":"To get to know them all:","text":"Which skills do I have and what is each one for? Explain it in a short table, with an example for my business."},{"label":"To use one:","text":"Make a quote for [client's name] for [the service]"}],"see":"A ready document, with your prices and your way of writing. You review it and send it."},{"id":"asistentes","group":"parts","num":"7","title":"20 ready-made assistants","time":"","does":"Assistants set up for everyday work: emails and messages, customer service, sales and follow-up, social media content, formal papers and letters, expenses for your accountant, the weekly menu, trips and more. Use them here or copy them into a ChatGPT, Claude or Gemini Project.","real":"asistentes","realCap":"The 20 assistants, each with its complete instructions.","anim":{"frame":"window","folder":"mi-cerebro","steps":[{"t":"user","v":"Use the email assistant to reply to a client who's asking for a discount"},{"t":"tool","v":"Reading asistentes/01-correos-y-mensajes.md"},{"t":"ai","v":"Draft:\n«Hi Sophie, thanks for getting in touch. We don't have discounts this month, but if you confirm this week I'll hold the slot you asked for…»"},{"t":"tool","v":"It stays as a draft: nothing is sent without your OK"}]},"prompts":[{"text":"Use asistentes/01-correos-y-mensajes.md to reply to this email: [paste the email]"}],"see":"The reply written in your tone, ready to copy or to leave as a draft."},{"id":"whatsapp","group":"parts","num":"8","title":"Your WhatsApp answering","time":"30 minutes","does":"With your sheet, Claude writes the **welcome message**, the **away message** and 10 to 20 **quick replies** (`/precios`, `/horarios`, `/turno`) for WhatsApp Business. When messages grow, the folder has two more levels: a no-code automation and the bot that writes with Claude.","real":"whatsapp","realCap":"The WhatsApp guide in your folder: the 3 levels, from the simplest to the automatic one.","anim":{"frame":"phone-wa","title":"Your business","sub":"WhatsApp Business","avatar":"🏪","steps":[{"t":"in","v":"Hi! how much is the full service?","h":"21:47"},{"t":"typing"},{"t":"out","v":"Hi! 😊 The full service costs $350. We're open Monday to Friday, 9 am to 6 pm. Shall I book you a slot?","h":"21:47"},{"t":"in","v":"Yes, for Thursday","h":"21:48"},{"t":"typing"},{"t":"out","v":"Great! We'll confirm the time first thing tomorrow 🙌","h":"21:48"}]},"prompts":[{"text":"Put together my WhatsApp replies"}],"see":"A file with all the messages ready to paste into WhatsApp Business, with your prices and hours.","tip":"The bot answers **only** what's in your sheet. Complaints, emergencies and whatever it doesn't know go to you. It never makes up prices."},{"id":"telegram","group":"parts","num":"9","title":"Talk to it from your phone (Telegram)","time":"20 minutes","does":"You connect your brain to a Telegram bot and write from your phone, wherever you are: «what do I have today?», «note that Laura paid». As long as your computer is on, it answers with your files and your rules.","real":"telegram","realCap":"The Telegram guide in your folder, step by step.","anim":{"frame":"phone-tg","title":"My Brain","sub":"bot","avatar":"🧠","steps":[{"t":"out","v":"What do I have today?","h":"08:02"},{"t":"typing"},{"t":"in","v":"Good morning ☀️\n• Laura's payment (due today)\n• Mark's quote\n• 2 new contacts","h":"08:02"},{"t":"out","v":"Note that Laura has paid","h":"08:05"},{"t":"typing"},{"t":"in","v":"Done ✅ Noted in your payments.","h":"08:05"}]},"prompts":[{"text":"Guide me step by step with telegram/LEEME.md so I can talk to you through Telegram. One step at a time, and wait for my OK."}],"see":"Claude takes you by the hand: create the bot, connect it and leave it answering only you.","tip":"The code Telegram gives you (the «token») is like a key: don't paste it into any chat or any file in the folder. Claude tells you where it goes."},{"id":"manana","group":"parts","num":"10","title":"The morning heads-up","time":"10 minutes","does":"Every working day, at the time you choose, a summary arrives: **who to collect from, who to talk to and what's due today.** You start the day knowing what to do, without opening anything.","anim":{"frame":"phone-tg","title":"My Brain","sub":"bot","avatar":"🧠","steps":[{"t":"card","icon":"☀️","app":"07:30 · Morning heads-up","title":"Good morning. You have 3 things today","v":"Collect from Laura · Mark's quote · 2 contacts","ms":2600},{"t":"in","v":"☀️ **Morning heads-up**\n💰 Collect: Laura $400 (due today)\n✉️ Talk to: Mark (waiting for a quote)\n📅 Due: domain renewal","h":"07:30"},{"t":"out","v":"Thanks! start with Mark's","h":"07:41"},{"t":"typing"},{"t":"in","v":"Done: quote saved as a draft for you to review 👀","h":"07:41"}]},"prompts":[{"label":"To see it now:","text":"/manana"},{"label":"To have it arrive on its own:","text":"Schedule the morning heads-up Monday to Friday at 7:30 am with tareas-programadas/aviso-de-la-manana.md. First run a manual test and show me."}],"see":"First a test with your data. Once you like it, it's scheduled and arrives on its own every morning.","tip":"If it says Python is missing, ask «install Python for me and explain what it is»: it guides you in 3 minutes."},{"id":"tareas","group":"parts","num":"11","title":"16 tasks that run on their own","time":"","does":"Agents that work on a schedule and leave everything **as a draft**: unanswered quotes, tomorrow's appointments, Google reviews, due dates, invoices to collect, the week's posts, Friday's email and more. You choose the ones that help you and Claude helps you schedule them.","real":"tareas","realCap":"The scheduled task templates: each with its time and where it's best to schedule it.","anim":{"frame":"window","folder":"mi-cerebro","steps":[{"t":"user","v":"Schedule the tasks that help me most"},{"t":"task","time":"Mon–Fri 7:30","v":"Morning heads-up"},{"t":"task","time":"Monday 9:00","v":"Unanswered quotes"},{"t":"task","time":"Daily 18:00","v":"Payments and due dates"},{"t":"task","time":"Friday 17:00","v":"Weekly summary"},{"t":"ai","v":"Ready ✅ Before leaving them running on their own, we ran a manual test of each one."}]},"prompts":[{"text":"Show me the 16 agents in the agentes/ folder and recommend the 3 that help my business most. Then we schedule the first one, with a manual test first."}],"see":"A short list of the ones that fit you best and, one by one, scheduled at your time.","tip":"No agent writes to your clients on its own: it leaves the work done and you send it."},{"id":"plantillas","group":"parts","num":"12","title":"Templates for your business","time":"","does":"Spreadsheets in a format Claude can read: quote, client follow-up, payments and due dates, cash, complaints, to-dos, invoices, reviews, weekly content, meeting notes and the week's plan. You fill them in once and then it keeps them up to date, with your OK.","real":"plantillas","realCap":"The 12 templates in your folder.","anim":{"frame":"window","folder":"mi-cerebro","steps":[{"t":"user","v":"Note: Laura owes me $400, due Friday"},{"t":"tool","v":"Adding to clientes-privado/cobros.csv"},{"t":"table","head":["Client","Amount","Due"],"v":[["Mark","$330","Paid ✓"],["Laura","$400","Friday"]]},{"t":"ai","v":"Noted. On Friday morning I'll remind you in the heads-up."}]},"prompts":[{"text":"Copy the payments and client follow-up templates into clientes-privado/ and note: [client] owes me [amount], due [day]."}],"see":"Your payments sheet up to date, without opening Excel. The morning heads-up reads it on its own.","tip":"Your clients' data stays in `clientes-privado/`, which never goes to the internet."},{"id":"landing","group":"parts","num":"13","title":"Your sales page in one afternoon","time":"1 afternoon","does":"A page that explains what you do, who it's for, why to trust you and how to get in touch, with a WhatsApp button. Claude asks 5 questions, writes it with your sheet and shows you how to publish it **for free**.","real":"landing","realCap":"The sales page guide: ask for it, see it on your phone, review it and publish it.","anim":{"frame":"phone-web","title":"yourbusiness.com","steps":[{"t":"block","kind":"hero","v":"We solve what you need, fast and well done","sub":"Personal service · Monday to Friday, 9 am to 6 pm"},{"t":"block","kind":"text","v":"✓ Same-day quote  ✓ Pay however you like  ✓ Guarantee"},{"t":"block","kind":"quote","v":"«Really attentive and they delivered everything.» · Sophie"},{"t":"block","kind":"price","v":"Full service","sub":"$350"},{"t":"block","kind":"btn","v":"💬 Message us on WhatsApp"}]},"prompts":[{"text":"Put together my sales page"}],"see":"Your page built with your data, images to see it on your phone and the steps to publish it for free.","tip":"Ask for changes block by block: «make the first block shorter», «remove the second testimonial»."},{"id":"ordenar","group":"parts","num":"14","title":"Tidy-up and backup","time":"5 minutes","does":"At the end of the day, Claude saves what it learned from your corrections, tidies up the folder and, if you want, makes a **private backup** on GitHub. Before that, it checks there are no passwords or client data out of place.","anim":{"frame":"window","folder":"mi-cerebro","steps":[{"t":"user","v":"/ordenar"},{"t":"tool","v":"Saving the day's lessons"},{"t":"tool","v":"Checking: no passwords, no client data out of place"},{"t":"ai","v":"**ALL GOOD** ✅ Your brain is tidy and backed up."},{"t":"card","icon":"☁️","app":"Backup","title":"Saved in private mode","v":"Only you can see it.","ms":2400}]},"prompts":[{"label":"To save and back up:","text":"/ordenar"},{"label":"To find out what it did:","text":"Tell me what you did this week, in a short table"}],"see":"A check that should say **ALL GOOD**. If it warns about something, it's almost always a password pasted where it shouldn't be: Claude explains how to fix it.","tip":"The GitHub backup is optional. If you want it, ask: «Guide me to create my private backup on GitHub»."}],"party":{"title":"Installation complete!","text":"Your Second Brain is already working. Now get to know its parts, one by one, at your own pace.","btn":"Continue with the parts","next":"ficha"},"rules":{"title":"The rules your brain never breaks","intro":"They're already written in your folder. This is how it always works:","items":["Whatever it sends, deletes, publishes or pays, **you approve**. One OK is for that thing and that time.","Emails and messages to clients stay **as drafts**.","**Never** passwords or keys in the folder.","Your clients' data stays on your computer, in `clientes-privado/`.","Prices come from your sheet. Whatever isn't there, it asks. **It never makes things up.**","Old things aren't deleted: they go to `archivo/`.","On medical, legal or money matters, it gives you drafts and material: **the decision is yours.**"]},"faq":{"title":"Frequent questions","items":[{"q":"Do I need to know how to code?","a":"No. You write to Claude the way you'd talk to a person. It does all the technical part and explains it in plain words."},{"q":"Does it work for my kind of work?","a":"Yes. It adapts to what you do: you tell it about your business once and it works with your prices, your clients and your way of talking."},{"q":"Some folder names are in Spanish. Is that a problem?","a":"No. The folder names stay as they are, but everything inside is in English and Claude talks to you and writes everything in English. If at some point it answers in another language, say: «always talk to me in English»."},{"q":"Does it work with the free Claude account?","a":"Claude Code needs a paid account (Pro plan or higher). If you prefer ChatGPT, it also works with **Codex**: open the mi-cerebro folder in Codex and ask «use the empezar skill»."},{"q":"Windows or Mac?","a":"Both. The Claude desktop app has the Code tab on both."},{"q":"Are my data and my clients' data safe?","a":"Your folder stays on your computer. Client data stays in `clientes-privado/`, which never goes to the internet, and Claude is forbidden from showing your passwords."},{"q":"Can it send messages or charge on its own?","a":"Not without your OK. Everything that goes to a client stays as a draft, and whatever it sends, deletes, publishes or pays, you approve every time."},{"q":"Can I use it from my phone?","a":"Yes: through Telegram (part 9) or through the Claude app on your phone, which controls the session on your computer."},{"q":"How long until it works?","a":"About 40 minutes the first time. After that, you add each part whenever you want."}]},"help":{"title":"If something doesn't work","intro":"What happens most often, and how to fix it in a minute:","items":[{"q":"/empezar doesn't show up","a":"You're in the folder above. Close and open Claude Code **inside** mi-cerebro. If it still doesn't show up, type «use the empezar skill»."},{"q":"Claude doesn't remember my business","a":"Same thing: open it inside mi-cerebro, not in Documents."},{"q":"It says it can't find Python","a":"Ask: «install Python for me and explain what it is». On Windows, when installing, tick «Add python.exe to PATH»."},{"q":"The morning heads-up says a file is missing","a":"Ask: «copy the templates into clientes-privado as empezar says»."},{"q":"A button in the app has a different name","a":"Apps change often: look for the similar one. Your folder, your sheet and your methods work just the same."},{"q":"I don't know what my assistant did","a":"Type: «Tell me what you did this week, in a short table»."}]},"support":{"title":"Stuck? We'll help you","text":"Write to **{mail}** telling us which step you're on and what you see on the screen. We'll reply with the solution.","btn":"Write to support"},"end":{"title":"Your brain is waiting for you","text":"Download your folder, follow the steps and in 40 minutes Claude is already working for your business.","support":"Questions? **{mail}** · © UDAMIA"}}}</script>
+<style>
+:root{
+  --azul:#2a5bff; --celeste:#2bc8f5; --tinta:#0f1a3a; --texto:#3b4560; --gris:#6b7590;
+  --suave:#f4f7fe; --borde:#e4e8f2; --oscuro:#0c1633; --verde:#17a86b; --verde-suave:#e3f7ee;
+  --grad:linear-gradient(120deg,#3a6bff 0%,#2bc8f5 100%);
+  --wa:#075e54; --wa-fondo:#ece5dd; --wa-out:#dcf8c6; --tg:#2aa1da; --tg-fondo:#dfe9f2;
+  --radio:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--texto);font:400 19px/1.55 'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:'Montserrat','Inter',sans-serif;color:var(--tinta);line-height:1.15;margin:0}
+a{color:var(--azul)}
+code{font-family:Consolas,'Courier New',monospace;background:var(--suave);border:1px solid var(--borde);border-radius:6px;padding:1px 6px;font-size:.9em;color:var(--tinta)}
+.g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+
+/* barra de arriba */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--borde)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:58px}
+.logo{font:900 20px 'Montserrat',sans-serif;letter-spacing:.5px;color:var(--tinta);text-decoration:none}
+.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.prog{flex:1;height:8px;border-radius:99px;background:var(--suave);overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--grad);transition:width .5s}
+.prog-t{font:700 14px 'Inter';color:var(--gris);white-space:nowrap}
+.langs{display:flex;gap:4px}
+.langs button{font:700 13px 'Inter';border:1px solid var(--borde);background:#fff;color:var(--gris);border-radius:99px;padding:5px 9px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+
+/* portada */
+.hero{background:radial-gradient(120% 90% at 50% 0%,#132468 0%,var(--oscuro) 70%);color:#e9eeff;padding:46px 0 54px;text-align:center}
+.ok-chip{display:inline-flex;align-items:center;gap:8px;background:rgba(47,211,142,.14);border:1px solid rgba(47,211,142,.45);color:#7ff0bd;font:700 15px 'Inter';padding:7px 14px;border-radius:99px}
+.hero h1{color:#fff;font-size:30px;font-weight:900;margin:18px 0 12px}
+.hero .res{font-size:20px;color:#c9d4ff;margin:0 auto 26px;max-width:600px}
+.btn{display:block;width:100%;max-width:520px;margin:0 auto;text-align:center;text-decoration:none;font:800 21px 'Montserrat',sans-serif;color:#fff;background:var(--grad);padding:20px 22px;border-radius:18px;box-shadow:0 14px 34px rgba(42,91,255,.45)}
+.btn small{display:block;font:600 14px 'Inter';opacity:.9;margin-top:4px}
+.btn2{display:inline-block;margin-top:14px;color:#9fd8ff;font:600 16px 'Inter'}
+.hero .facts{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:26px}
+.hero .facts span{background:rgba(255,255,255,.07);border:1px solid rgba(140,175,255,.25);border-radius:99px;padding:7px 13px;font:600 15px 'Inter';color:#cfd9ff}
+
+/* índice */
+.idx{padding:34px 0 8px}
+.idx h2{font-size:25px;margin-bottom:6px}
+.idx p{margin:0 0 16px}
+.idx ol{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.idx a{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--tinta);background:var(--suave);border:1px solid var(--borde);border-radius:14px;padding:12px 14px;font-weight:600}
+.idx a .n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid var(--borde);font:800 15px 'Montserrat';color:var(--azul)}
+.idx a .tm{margin-left:auto;font:600 14px 'Inter';color:var(--gris);white-space:nowrap}
+.idx a.hecho .n{background:var(--verde);border-color:var(--verde);color:#fff}
+.grp{font:800 14px 'Inter';letter-spacing:1.2px;text-transform:uppercase;color:var(--azul);margin:22px 0 8px}
+
+/* pasos */
+.step{padding:38px 0;border-top:1px solid var(--borde);scroll-margin-top:70px}
+.kick{display:flex;align-items:center;gap:10px;font:700 15px 'Inter';color:var(--gris);margin-bottom:10px}
+.kick .num{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--grad);color:#fff;font:900 20px 'Montserrat'}
+.step h2{font-size:28px;margin-bottom:12px}
+.lbl{font:800 14px 'Inter';letter-spacing:1px;text-transform:uppercase;color:var(--azul);margin:22px 0 8px}
+.step p{margin:0 0 10px}
+.prompt{position:relative;background:var(--oscuro);color:#e6ecff;border-radius:16px;padding:16px 16px 64px;margin:0 0 12px;font:500 17px/1.5 Consolas,'Courier New',monospace;white-space:pre-wrap;word-break:break-word}
+.prompt .pl{display:block;font:700 13px 'Inter';color:#8ea3d6;margin-bottom:6px;letter-spacing:.5px;text-transform:uppercase}
+.copy{position:absolute;right:12px;bottom:12px;font:800 16px 'Inter';border:0;border-radius:12px;padding:11px 18px;background:#fff;color:var(--tinta);cursor:pointer;min-height:44px}
+.copy.ok{background:var(--verde);color:#fff}
+.see{background:var(--verde-suave);border:1px solid #bfe9d4;border-radius:16px;padding:14px 16px;color:#14543a}
+.tip{background:#fff7e6;border:1px solid #f6dfae;border-radius:16px;padding:14px 16px;color:#6b4b12;margin-top:12px}
+.done{margin-top:18px;display:flex;align-items:center;gap:10px;font:700 17px 'Inter';color:var(--tinta);background:#fff;border:2px solid var(--borde);border-radius:14px;padding:12px 16px;cursor:pointer;min-height:52px;width:100%}
+.done .bx{width:26px;height:26px;border-radius:8px;border:2px solid #b4bacb;display:grid;place-items:center;color:#fff;font-size:17px}
+.done[aria-pressed="true"]{border-color:var(--verde);background:var(--verde-suave)}
+.done[aria-pressed="true"] .bx{background:var(--verde);border-color:var(--verde)}
+
+/* ---------- MINI VIDEOS (animaciones de interfaz) ---------- */
+.mv{position:relative;margin:18px 0 4px;border-radius:var(--radio);background:radial-gradient(110% 80% at 50% 0%,#18296e 0%,#070d24 75%);padding:16px 12px 12px;overflow:hidden}
+.mv-h{display:flex;align-items:center;justify-content:space-between;color:#a3b3e6;font:700 13px 'Inter';margin:0 4px 10px;letter-spacing:.4px}
+.mv-h .rec{display:inline-flex;align-items:center;gap:7px}
+.mv-h .rec:before{content:"";width:9px;height:9px;border-radius:50%;background:#ff5d6c;box-shadow:0 0 0 3px rgba(255,93,108,.25)}
+.mv.parado .mv-h .rec:before{background:#6b7590;box-shadow:none}
+.mv-r{font:700 13px 'Inter';color:#cfe0ff;background:rgba(255,255,255,.08);border:1px solid rgba(140,175,255,.3);border-radius:99px;padding:6px 11px;cursor:pointer;min-height:32px}
+.stage{position:relative;height:430px}
+/* ventana de Claude Code */
+.win{position:absolute;inset:0;border-radius:16px;overflow:hidden;background:#0b1024;border:1px solid rgba(140,175,255,.28);display:flex;flex-direction:column;box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.win-bar{flex:none;height:40px;display:flex;align-items:center;gap:7px;padding:0 12px;background:#121a38;border-bottom:1px solid rgba(140,175,255,.18);font:700 13px 'Inter';color:#9fb0e0}
+.win-bar .d{width:10px;height:10px;border-radius:50%}
+.win-bar .fd{margin-left:8px;display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);padding:3px 9px;border-radius:8px;transition:background .4s,color .4s}
+.win-bar .fd.cambio{background:rgba(47,211,142,.2);color:#7ff0bd}
+.win-bar .tab{margin-left:auto;color:#6f82c0;font-weight:600}
+.files{flex:none;display:flex;gap:6px;flex-wrap:wrap;padding:0 12px;max-height:0;overflow:hidden;transition:max-height .4s,padding .4s}
+.files.on{max-height:90px;padding:9px 12px 3px}
+.fch{font:600 12px Consolas,monospace;color:#cfe0ff;background:rgba(43,200,245,.12);border:1px solid rgba(43,200,245,.35);border-radius:8px;padding:3px 8px;animation:pop .35s both}
+.chat{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:9px;padding:12px;overflow:hidden}
+.inp{flex:none;margin:0 10px 10px;min-height:46px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(140,175,255,.22);padding:11px 12px;font:600 15px/1.35 'Inter';color:#e6ecff}
+.inp .ph{color:#5d6c9e}
+.inp .cur{display:inline-block;width:2px;height:17px;background:#2bc8f5;vertical-align:-3px;margin-left:1px;animation:blink .9s steps(2) infinite}
+.b{max-width:88%;border-radius:15px;padding:9px 12px;font:500 15px/1.4 'Inter';animation:up .35s both;white-space:pre-line}
+.b.u{align-self:flex-end;background:var(--grad);color:#fff;font-weight:600;border-bottom-right-radius:5px}
+.b.a{align-self:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(140,175,255,.16);color:#e6ecff;border-bottom-left-radius:5px}
+.b.a .w{opacity:0;transition:opacity .15s}
+.b.a .w.v{opacity:1}
+.tool{align-self:flex-start;font:600 13px/1.35 Consolas,monospace;color:#7fe3ff;animation:up .3s both}
+.tool:before{content:"● ";color:#2fd38e}
+.pick{align-self:flex-start;width:88%;background:rgba(255,255,255,.07);border:1px solid rgba(140,175,255,.16);border-radius:15px;padding:8px;animation:up .35s both}
+.pick div{font:600 14px 'Inter';color:#cfd9ff;padding:5px 9px;border-radius:9px;transition:background .25s,color .25s}
+.pick div.s{background:var(--grad);color:#fff}
+.doc{align-self:stretch;background:#fff;color:var(--tinta);border-radius:12px;padding:10px 12px;font:500 13.5px/1.4 'Inter';animation:up .4s both;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.doc b{display:block;font:800 14px 'Montserrat';margin-bottom:5px}
+.doc .ln{display:flex;justify-content:space-between;border-top:1px solid #eef1f8;padding:3px 0;animation:up .3s both}
+.tbl{align-self:stretch;background:#fff;border-radius:12px;overflow:hidden;font:600 13px 'Inter';color:var(--tinta);animation:up .4s both}
+.tbl .r{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:6px;padding:6px 10px;border-top:1px solid #eef1f8;animation:up .3s both}
+.tbl .r.h{background:#eef3ff;color:var(--azul);font-weight:800;border-top:0}
+.task{align-self:stretch;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.07);border:1px solid rgba(140,175,255,.18);border-radius:13px;padding:9px 11px;color:#e6ecff;font:600 14px 'Inter';animation:up .35s both}
+.task .hr{font:800 13px 'Montserrat';color:#9fd8ff;background:rgba(43,200,245,.14);padding:4px 8px;border-radius:8px;white-space:nowrap}
+.task .tg{margin-left:auto;flex:none;width:42px;height:24px;border-radius:99px;background:#3a4570;position:relative;transition:background .3s}
+.task .tg:after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:left .3s}
+.task.on .tg{background:#2fd38e}
+.task.on .tg:after{left:21px}
+.chk{align-self:stretch;display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.07);border:1px solid rgba(140,175,255,.18);border-radius:14px;padding:12px 13px;color:#e6ecff;font:600 16px 'Inter';animation:up .35s both}
+.chk .bx{flex:none;width:28px;height:28px;border-radius:9px;border:2px solid #5d6c9e;display:grid;place-items:center;color:#fff;font-size:17px;transition:all .3s}
+.chk.on .bx{background:#2fd38e;border-color:#2fd38e}
+/* tarjeta que cae de arriba (notificación) */
+.card{position:absolute;left:10px;right:10px;top:10px;z-index:5;display:flex;gap:11px;align-items:flex-start;background:rgba(255,255,255,.97);color:var(--tinta);border-radius:16px;padding:11px 13px;box-shadow:0 14px 34px rgba(0,0,0,.45);animation:drop .5s both;font:500 14px/1.38 'Inter'}
+.card .ic{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:20px;background:var(--suave)}
+.card b{display:block;font:800 14px 'Inter'}
+.card .ap{font:700 11px 'Inter';color:var(--gris);text-transform:uppercase;letter-spacing:.5px}
+/* celular */
+.phone{position:absolute;top:0;bottom:0;left:50%;width:250px;margin-left:-125px;border-radius:34px;background:#111;padding:9px;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.scr{position:relative;width:100%;height:100%;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;background:var(--wa-fondo)}
+.ph-bar{flex:none;display:flex;align-items:center;gap:9px;padding:24px 12px 9px;background:var(--wa);color:#fff;font:700 14px 'Inter'}
+.ph-bar .av{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.25);display:grid;place-items:center;font-size:15px}
+.ph-bar small{display:block;font:500 11px 'Inter';opacity:.85}
+.phone.tg .scr{background:var(--tg-fondo)}
+.phone.tg .ph-bar{background:var(--tg)}
+.phone.web .scr{background:#fff}
+.phone.web .ph-bar{background:#f1f3f8;color:var(--gris);font:600 12px 'Inter';justify-content:center;padding-top:22px}
+.ph-chat{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:7px;padding:10px;overflow:hidden}
+.m{max-width:84%;border-radius:12px;padding:7px 10px;font:500 13.5px/1.38 'Inter';color:#111;background:#fff;box-shadow:0 1px 1px rgba(0,0,0,.12);animation:up .3s both;white-space:pre-line}
+.m.o{align-self:flex-end;background:var(--wa-out)}
+.phone.tg .m.o{background:#effdde}
+.m .hm{display:block;text-align:right;font-size:10px;color:#7a8a80;margin-top:2px}
+.typ{align-self:flex-start;background:#fff;border-radius:12px;padding:9px 12px;display:flex;gap:4px;animation:up .2s both}
+.typ i{width:7px;height:7px;border-radius:50%;background:#9aa;animation:tp 1s infinite}
+.typ i:nth-child(2){animation-delay:.15s}.typ i:nth-child(3){animation-delay:.3s}
+.webc{flex:1;display:flex;flex-direction:column;gap:8px;padding:12px;overflow:hidden;justify-content:flex-start}
+.blk{border-radius:10px;animation:up .4s both;font:600 13px/1.35 'Inter';color:var(--tinta)}
+.blk.k-hero{background:var(--oscuro);color:#fff;padding:14px 12px;font:800 16px/1.2 'Montserrat'}
+.blk.k-hero small{display:block;font:500 12px 'Inter';color:#b9c6ff;margin-top:5px}
+.blk.k-btn{background:#25d366;color:#fff;text-align:center;padding:10px;font-weight:800}
+.blk.k-text{background:var(--suave);padding:9px 10px}
+.blk.k-quote{background:#fff7e6;padding:9px 10px;font-style:italic}
+.blk.k-price{background:#eef3ff;padding:9px 10px;display:flex;justify-content:space-between;font-weight:800;color:var(--azul)}
+.fade{animation:out .5s both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+@keyframes drop{from{opacity:0;transform:translateY(-30px)}to{opacity:1;transform:none}}
+@keyframes out{to{opacity:0}}
+@keyframes blink{50%{opacity:0}}
+@keyframes tp{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* reglas, problemas y pie */
+.box{background:var(--suave);border:1px solid var(--borde);border-radius:var(--radio);padding:22px 18px;margin:12px 0}
+.rules{counter-reset:r;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.rules li{counter-increment:r;display:flex;gap:12px}
+.rules li:before{content:counter(r);flex:none;width:30px;height:30px;border-radius:50%;background:var(--tinta);color:#fff;display:grid;place-items:center;font:800 14px 'Montserrat'}
+details{background:#fff;border:1px solid var(--borde);border-radius:14px;margin:8px 0;padding:0 16px}
+summary{cursor:pointer;font-weight:700;color:var(--tinta);padding:14px 0;min-height:44px}
+details p{margin:0 0 14px}
+.fin{background:var(--oscuro);color:#c9d4ff;text-align:center;padding:42px 0 50px;margin-top:30px}
+.fin h2{color:#fff;font-size:28px;margin-bottom:12px}
+.fin .small{font-size:15px;color:#8ea3d6;margin-top:26px}
+.hero-mv{max-width:560px;margin:8px auto 26px;text-align:left}
+.btn.sm{display:inline-block;width:auto;font-size:17px;padding:14px 22px;border-radius:14px;border:0;cursor:pointer}
+.welcome{padding:40px 0 10px}
+.welcome h2{font-size:30px;margin-bottom:12px}
+.welcome h3{font-size:22px;margin:30px 0 12px}
+.counts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 6px}
+.cnt{background:var(--suave);border:1px solid var(--borde);border-radius:18px;padding:16px 14px;text-align:center}
+.cnt .v{font:900 40px/1 'Montserrat';background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cnt .k{display:block;font:700 15px/1.3 'Inter';color:var(--tinta);margin-top:6px}
+.gets{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.gets li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--borde);border-radius:16px;padding:13px 14px}
+.gets .e{flex:none;font-size:26px;line-height:1.1}
+.route{display:grid;gap:0;position:relative;padding-left:8px}
+.rt{display:flex;gap:14px;align-items:flex-start;padding:0 0 18px;position:relative}
+.rt:before{content:"";position:absolute;left:17px;top:38px;bottom:0;width:3px;background:var(--borde)}
+.rt:last-child:before{display:none}
+.rt .n{flex:none;width:38px;height:38px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font:900 16px 'Montserrat'}
+.rt b{display:block;color:var(--tinta)}
+.total{background:var(--verde-suave);border:1px solid #bfe9d4;border-radius:16px;padding:14px 16px;color:#14543a;margin-top:6px}
+.dl{background:linear-gradient(160deg,#eef3ff,#f7fbff);border:2px solid #cfdcff;border-radius:var(--radio);padding:20px 16px;margin:18px 0 6px;text-align:center}
+.fin .dl{background:rgba(255,255,255,.06);border-color:rgba(140,175,255,.3)}
+.dl .dl-t{font:800 20px 'Montserrat';color:var(--tinta);margin-bottom:12px}
+.fin .dl .dl-t{color:#fff}
+.dl .btn2{color:var(--azul)}
+.fin .dl .btn2{color:#9fd8ff}
+.support{display:flex;gap:14px;background:var(--suave);border:1px solid var(--borde);border-radius:var(--radio);padding:18px 16px;margin-top:20px}
+.support .ic{font-size:30px}
+.support b{display:block;color:var(--tinta);font-size:20px;margin-bottom:4px}
+.side{display:none}
+.real{margin:18px 0 6px;text-align:center}
+.real-h{display:inline-flex;align-items:center;gap:8px;font:800 13px 'Inter';letter-spacing:.8px;text-transform:uppercase;color:var(--verde);background:var(--verde-suave);border-radius:99px;padding:6px 12px;margin-bottom:10px}
+.real-f{width:290px;max-width:84%;margin:0 auto;border-radius:30px;background:#111;padding:8px;box-shadow:0 18px 40px rgba(15,26,58,.3)}
+.real video{display:block;width:100%;aspect-ratio:340/660;object-fit:cover;border-radius:23px;background:#fff}
+.real figcaption{font-size:16px;color:var(--gris);margin:10px auto 0;max-width:520px}
+.party{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:rgba(12,22,51,.55)}
+.party[hidden]{display:none}
+.party canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.party-card{position:relative;background:#fff;border-radius:26px;padding:30px 22px;max-width:360px;margin:0 18px;text-align:center;box-shadow:0 30px 70px rgba(0,0,0,.4);animation:pop .5s both}
+.party-card .big{font-size:56px}
+.party-card h2{font-size:26px;margin:8px 0 10px}
+@media (min-width:1180px){
+  .side{display:block;position:fixed;left:16px;top:84px;width:230px;max-height:calc(100vh - 110px);overflow:auto;font:600 14px/1.3 'Inter'}
+  .side a{display:flex;gap:8px;align-items:center;color:var(--texto);text-decoration:none;padding:6px 8px;border-radius:10px}
+  .side a .n{flex:none;width:24px;height:24px;border-radius:50%;border:1px solid var(--borde);display:grid;place-items:center;font:800 11px 'Montserrat';color:var(--azul)}
+  .side a.hecho .n{background:var(--verde);border-color:var(--verde);color:#fff}
+  .side a.act{background:var(--suave);color:var(--tinta)}
+  .side .grp{margin:12px 8px 4px;font-size:11px}
+}
+@media (min-width:720px){
+  .counts{grid-template-columns:repeat(4,1fr)}
+  body{font-size:20px}
+  .hero h1{font-size:46px}
+  .stage{height:460px}
+  .step h2{font-size:34px}
+  .phone{width:270px;margin-left:-135px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#inicio">UD<span>AMIA</span></a>
+  <div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+  <span class="prog-t" id="progTxt"></span>
+  <div class="langs" id="langs"></div>
+</div></header>
+
+<section class="hero" id="inicio"><div class="wrap">
+  <span class="ok-chip" data-t="hero.chip"></span>
+  <h1 data-h="hero.title"></h1>
+  <p class="res" data-h="hero.result"></p>
+  <div class="mv hero-mv parado" id="heroMv"><div class="mv-h"><span class="rec" data-t="ui.heroMini"></span><button class="mv-r" type="button"></button></div><div class="stage"></div></div>
+  <a class="btn" href="#bienvenida"><span data-t="hero.cta"></span><small data-t="hero.ctaSub"></small></a>
+</div></section>
+
+<main class="wrap">
+  <section class="welcome" id="bienvenida">
+    <h2 data-t="welcome.title"></h2>
+    <p data-h="welcome.text"></p>
+    <div class="counts" id="counts"></div>
+    <h3 data-t="welcome.youGet"></h3>
+    <ul class="gets" id="gets"></ul>
+    <h3 data-t="welcome.routeTitle"></h3>
+    <div class="route" id="route"></div>
+    <p class="total" data-h="welcome.total"></p>
+  </section>
+  <section class="idx" id="indice">
+    <h2 data-t="index.title"></h2>
+    <p data-h="index.intro"></p>
+    <div id="idxList"></div>
+  </section>
+  <div id="steps"></div>
+
+  <section class="step" id="reglas">
+    <h2 data-t="rules.title"></h2>
+    <p data-h="rules.intro"></p>
+    <div class="box"><ol class="rules" id="rulesList"></ol></div>
+  </section>
+
+  <section class="step" id="faq">
+    <h2 data-t="faq.title"></h2>
+    <div id="faqList"></div>
+  </section>
+
+  <section class="step" id="ayuda">
+    <h2 data-t="help.title"></h2>
+    <p data-h="help.intro"></p>
+    <div id="helpList"></div>
+    <div class="support">
+      <div class="ic">✉️</div>
+      <div><b data-t="support.title"></b><p data-h="support.text"></p>
+      <a class="btn sm" id="btnMail"><span data-t="support.btn"></span></a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="fin"><div class="wrap">
+  <h2 data-t="end.title"></h2>
+  <p data-h="end.text"></p>
+  <div class="dl" data-dl></div>
+  <p class="small" data-h="end.support"></p>
+</div></footer>
+<nav class="side" id="side" aria-label="índice"></nav>
+<div class="party" id="party" hidden><canvas id="confetti"></canvas><div class="party-card"><div class="big">🎉</div><h2 data-t="party.title"></h2><p data-h="party.text"></p><button class="btn sm" type="button" id="partyOk"><span data-t="party.btn"></span></button></div></div>
+
+<script>
+(function(){
+"use strict";
+var ALL = JSON.parse(document.getElementById('i18n').textContent);
+var LANGS = Object.keys(ALL);
+
+/* ---------- idioma: ?lang= → elección guardada → navegador → es ---------- */
+function pickLang(){
+  var q = (new URLSearchParams(location.search).get('lang') || '').trim();
+  var cands = [];
+  if (q) cands.push(q);
+  try { var s = localStorage.getItem('udamia-cerebro-lang'); if (s) cands.push(s); } catch(e){}
+  (navigator.languages || [navigator.language || '']).forEach(function(l){ cands.push(l); });
+  for (var i=0;i<cands.length;i++){
+    var c = String(cands[i]).toLowerCase();
+    for (var j=0;j<LANGS.length;j++){ if (LANGS[j].toLowerCase() === c) return LANGS[j]; }
+    for (j=0;j<LANGS.length;j++){ if (LANGS[j].toLowerCase().split('-')[0] === c.split('-')[0]) return LANGS[j]; }
+  }
+  return LANGS[0];   // el primero del diccionario es el idioma por defecto
+}
+var LANG = pickLang();
+var T = ALL[LANG];
+
+function get(path){ return path.split('.').reduce(function(o,k){ return o == null ? o : o[k]; }, T); }
+function fill(s){ return String(s == null ? '' : s).replace(/\{(repo|zip|mail)\}/g, function(_,k){ return T.links[k]; }); }
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+/* marcado mínimo en los textos: **negrita** y `código` */
+function md(s){ return esc(fill(s)).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/~~(.+?)~~/g,'<s>$1</s>').replace(/`(.+?)`/g,'<code>$1</code>'); }
+function el(tag, cls, html){ var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+
+document.documentElement.lang = LANG;
+document.title = T.meta.title;
+document.querySelectorAll('[data-t]').forEach(function(e){ e.textContent = fill(get(e.getAttribute('data-t'))); });
+document.querySelectorAll('[data-h]').forEach(function(e){ e.innerHTML = md(get(e.getAttribute('data-h'))); });
+document.getElementById('btnMail').href = 'mailto:' + T.links.mail;
+/* bloque de descarga: aparece en el paso que lo pide (download: true) y al final */
+function dlBlock(box){
+  box.className = 'dl';
+  box.innerHTML = '<div class="dl-t">'+esc(T.download.title)+'</div>'+
+    '<a class="btn" target="_blank" rel="noopener" href="'+esc(T.links.repo)+'"><span>'+esc(T.download.btn)+'</span><small>'+esc(T.download.btnSub)+'</small></a>'+
+    '<a class="btn2" target="_blank" rel="noopener" href="'+esc(T.links.zip)+'">'+esc(T.download.zip)+'</a>';
+  return box;
+}
+document.querySelectorAll('[data-dl]').forEach(dlBlock);
+/* bienvenida: contadores, qué logra, recorrido */
+T.welcome.counts.forEach(function(c){ document.getElementById('counts').appendChild(el('div','cnt','<span class="v" data-to="'+(+c.v)+'">'+(+c.v)+'</span><span class="k">'+esc(c.k)+'</span>')); });
+T.welcome.gets.forEach(function(g){ document.getElementById('gets').appendChild(el('li', null, '<span class="e">'+esc(g.e)+'</span><span>'+md(g.t)+'</span>')); });
+T.welcome.route.forEach(function(r, i){ document.getElementById('route').appendChild(el('div','rt','<span class="n">'+(i+1)+'</span><span><b>'+esc(r.t)+'</b>'+md(r.d)+'</span>')); });
+T.faq.items.forEach(function(q){ var d = el('details'); d.innerHTML = '<summary>'+esc(q.q)+'</summary><p>'+md(q.a)+'</p>'; document.getElementById('faqList').appendChild(d); });
+/* contadores que suben al verlos */
+(function(){
+  var cs = document.querySelectorAll('.cnt .v'); if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (!e.isIntersecting) return; io.unobserve(e.target);
+    var to = +e.target.dataset.to, t0 = performance.now();
+    (function f(t){ var k = Math.min(1, (t - t0) / 1200); e.target.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(f); })(t0); }); }, {threshold: .6});
+  cs.forEach(function(c){ c.textContent = '0'; io.observe(c); });
+})();
+
+/* selector de idioma */
+var lb = document.getElementById('langs'); if (LANGS.length < 2) lb.style.display = 'none';
+LANGS.forEach(function(l){
+  var b = el('button', null, esc(ALL[l].meta.short));
+  b.setAttribute('aria-pressed', l === LANG ? 'true' : 'false');
+  b.title = ALL[l].meta.name;
+  b.onclick = function(){ try { localStorage.setItem('udamia-cerebro-lang', l); } catch(e){}
+    var u = new URL(location.href); u.searchParams.set('lang', l); location.href = u.toString(); };
+  lb.appendChild(b);
+});
+/* ---------- pasos ---------- */
+var stepsBox = document.getElementById('steps'), idx = document.getElementById('idxList'), side = document.getElementById('side');
+var groups = {};
+var hm = document.getElementById('heroMv'); hm._anim = T.hero.anim; hm.querySelector('.mv-r').textContent = '↻ ' + T.ui.replay;
+T.steps.forEach(function(s, i){
+  var id = 'p-' + s.id;
+  if (!groups[s.group]){ groups[s.group] = el('ol'); idx.appendChild(el('div','grp', esc(T.groups[s.group]))); idx.appendChild(groups[s.group]); side.appendChild(el('div','grp', esc(T.groups[s.group]))); }
+  var li = el('li'); var a = el('a', null, '<span class="n">'+esc(s.num)+'</span><span>'+esc(s.title)+'</span>' + (s.time ? '<span class="tm">'+esc(s.time)+'</span>' : ''));
+  a.href = '#' + id; a.dataset.step = s.id; li.appendChild(a); groups[s.group].appendChild(li);
+  var sa = el('a', null, '<span class="n">'+esc(s.num)+'</span><span>'+esc(s.title)+'</span>'); sa.href = '#' + id; sa.dataset.step = s.id; sa.dataset.side = id; side.appendChild(sa);
+
+  var sec = el('section','step'); sec.id = id;
+  var h = '<div class="kick"><span class="num">'+esc(s.num)+'</span><span>'+esc(T.groups[s.group]) + (s.time ? ' · ' + esc(s.time) : '') + '</span></div>';
+  h += '<h2>'+esc(s.title)+'</h2>';
+  h += '<div class="lbl">'+esc(T.ui.does)+'</div><p>'+md(s.does)+'</p>';
+  sec.innerHTML = h;
+  if (s.real){                       // pantalla real grabada del repo (el texto de adentro queda en su idioma; el subtítulo se traduce)
+    var rl = T.links.realLang, rv = el('figure','real');
+    rv.innerHTML = '<div class="real-h">'+esc(T.ui.real)+'</div><div class="real-f"><video muted playsinline loop preload="none" poster="media/'+rl+'-'+s.real+'.jpg">'+
+      '<source src="media/'+rl+'-'+s.real+'.mp4" type="video/mp4"></video></div>' + (s.realCap ? '<figcaption>'+md(s.realCap)+'</figcaption>' : '');
+    sec.appendChild(rv);
+  }
+  if (s.anim){
+    var mv = el('div','mv parado');
+    mv.innerHTML = '<div class="mv-h"><span class="rec">'+esc(T.ui.mini)+'</span><button class="mv-r" type="button">↻ '+esc(T.ui.replay)+'</button></div><div class="stage"></div>';
+    sec.appendChild(mv);
+    mv._anim = s.anim;
+  }
+  (s.prompts || []).forEach(function(p, k){
+    if (k === 0) sec.appendChild(el('div','lbl', esc(T.ui.write)));
+    var pr = el('div','prompt');
+    pr.innerHTML = (p.label ? '<span class="pl">'+esc(p.label)+'</span>' : '') + esc(fill(p.text));
+    var cb = el('button','copy', esc(T.ui.copy)); cb.type = 'button';
+    cb.onclick = function(){ copyText(fill(p.text), cb); };
+    pr.appendChild(cb); sec.appendChild(pr);
+  });
+  if (s.download){ sec.appendChild(dlBlock(el('div'))); }
+  if (s.see){ sec.appendChild(el('div','lbl', esc(T.ui.see))); sec.appendChild(el('div','see', md(s.see))); }
+  if (s.tip){ sec.appendChild(el('div','tip', '💡 ' + md(s.tip))); }
+  var d = el('button','done','<span class="bx">✓</span><span>'+esc(T.ui.done)+'</span>'); d.type = 'button';
+  d.setAttribute('aria-pressed','false'); d.dataset.step = s.id;
+  d.onclick = function(){ setDone(s.id, d.getAttribute('aria-pressed') !== 'true'); };
+  sec.appendChild(d);
+  stepsBox.appendChild(sec);
+});
+T.rules.items.forEach(function(r){ document.getElementById('rulesList').appendChild(el('li', null, '<span>'+md(r)+'</span>')); });
+T.help.items.forEach(function(q){ var d = el('details'); d.innerHTML = '<summary>'+esc(q.q)+'</summary><p>'+md(q.a)+'</p>'; document.getElementById('helpList').appendChild(d); });
+
+function copyText(t, b){
+  function ok(){ b.textContent = T.ui.copied; b.classList.add('ok'); setTimeout(function(){ b.textContent = T.ui.copy; b.classList.remove('ok'); }, 2200); }
+  if (navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(ok, fb); } else fb();
+  function fb(){ var ta = document.createElement('textarea'); ta.value = t; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); ok(); } catch(e){} document.body.removeChild(ta); }
+}
+
+/* ---------- progreso («Ya lo hice»), guardado solo en este navegador ---------- */
+var done = {};
+try { done = JSON.parse(localStorage.getItem('udamia-cerebro-hecho-en') || '{}') || {}; } catch(e){ done = {}; }
+function installDone(){ return T.steps.filter(function(s){ return s.group === 'install'; }).every(function(s){ return done[s.id]; }); }
+function setDone(id, v){
+  var antes = installDone();
+  if (v) done[id] = 1; else delete done[id];
+  try { localStorage.setItem('udamia-cerebro-hecho-en', JSON.stringify(done)); } catch(e){}
+  paint();
+  if (!antes && installDone()) party();          // terminó la instalación: festejo
+}
+/* confeti, sin librerías */
+function party(){
+  var box = document.getElementById('party'), cv = document.getElementById('confetti');
+  box.hidden = false; var cx = cv.getContext('2d'); var W = cv.width = innerWidth, H = cv.height = innerHeight;
+  var cols = ['#2a5bff','#2bc8f5','#2fd38e','#ffcf3a','#ff5d6c','#ffffff'], ps = [];
+  for (var i = 0; i < 160; i++) ps.push({x: W/2, y: H*0.45, vx: (Math.random()-.5)*14, vy: -Math.random()*14-4, s: 5+Math.random()*7, c: cols[i%cols.length], r: Math.random()*6, vr: (Math.random()-.5)*.4});
+  var t0 = performance.now();
+  (function f(t){ cx.clearRect(0,0,W,H);
+    ps.forEach(function(p){ p.vy += .32; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+      cx.save(); cx.translate(p.x,p.y); cx.rotate(p.r); cx.fillStyle = p.c; cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2); cx.restore(); });
+    if (t - t0 < 4500 && !box.hidden) requestAnimationFrame(f); else cx.clearRect(0,0,W,H); })(t0);
+  document.getElementById('partyOk').onclick = function(){ box.hidden = true; var n = document.getElementById('p-' + T.party.next); if (n) n.scrollIntoView(); };
+}
+function paint(){
+  var n = 0;
+  T.steps.forEach(function(s){ var on = !!done[s.id]; if (on) n++;
+    document.querySelectorAll('[data-step="'+s.id+'"]').forEach(function(e){ if (e.classList.contains('done')) e.setAttribute('aria-pressed', on ? 'true':'false'); else e.classList.toggle('hecho', on); }); });
+  document.getElementById('progBar').style.width = (100 * n / T.steps.length) + '%';
+  document.getElementById('progTxt').textContent = n + ' / ' + T.steps.length;
+}
+paint();
+
+/* =====================================================================
+   MINI VIDEOS: cada uno es una lista de acciones (en el JSON del idioma).
+   Se reproducen solos cuando el bloque entra en pantalla, se pausan al salir
+   y vuelven a empezar al terminar. Sin video grabado: solo HTML/CSS/JS.
+   Acciones: folder, user, ai, tool, pick, files, card, doc, table, task,
+   check, in, out, typing, block, wait, clear.
+   ===================================================================== */
+var REDUCE = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+var SPEED = parseFloat(new URLSearchParams(location.search).get('vel') || '1') || 1;
+
+function Player(mv){
+  this.mv = mv; this.a = mv._anim; this.stage = mv.querySelector('.stage');
+  this.visible = false; this.gen = 0; this.running = false;
+  var self = this;
+  mv.querySelector('.mv-r').onclick = function(){ self.restart(); };
+}
+Player.prototype.build = function(){
+  var a = this.a, st = this.stage; st.innerHTML = '';
+  if (a.frame === 'window'){
+    st.innerHTML = '<div class="win"><div class="win-bar"><span class="d" style="background:#ff5f57"></span><span class="d" style="background:#febc2e"></span><span class="d" style="background:#28c840"></span>'+
+      '<span class="fd">📁 <span class="fdn">'+esc(a.folder || '')+'</span></span><span class="tab">'+esc(T.ui.appTab)+'</span></div>'+
+      '<div class="files"></div><div class="chat"></div><div class="inp"><span class="ph">'+esc(T.ui.inputPh)+'</span></div></div>';
+  } else {
+    var kind = a.frame.replace('phone-','');
+    st.innerHTML = '<div class="phone '+kind+'"><div class="scr"><div class="ph-bar">'+
+      (kind === 'web' ? '🔒 '+esc(a.title || '') : '<span class="av">'+esc(a.avatar || '👤')+'</span><span>'+esc(a.title || '')+'<small>'+esc(a.sub || '')+'</small></span>')+
+      '</div><div class="'+(kind === 'web' ? 'webc' : 'ph-chat')+'"></div></div></div>';
+  }
+  this.chat = st.querySelector('.chat, .ph-chat, .webc');
+};
+Player.prototype.sleep = function(ms){
+  var self = this, g = this.gen, t = 0;
+  ms = ms / SPEED;
+  return new Promise(function(res, rej){
+    (function tick(){
+      if (g !== self.gen) return rej('reset');
+      if (!self.visible) return setTimeout(tick, 200);    // pausa fuera de pantalla
+      if (t >= ms) return res();
+      t += 50; setTimeout(tick, 50);
+    })();
+  });
+};
+Player.prototype.add = function(node){ this.chat.appendChild(node); var kids = this.chat.children; while (kids.length > 14) this.chat.removeChild(kids[0]); return node; };
+Player.prototype.typeInto = async function(text){
+  var inp = this.stage.querySelector('.inp'); text = fill(text);
+  inp.innerHTML = '<span class="tx"></span><span class="cur"></span>'; var tx = inp.querySelector('.tx');
+  var step = Math.max(1, Math.round(text.length / 60));       // textos largos se escriben más rápido
+  for (var i = 0; i <= text.length; i += step){ tx.textContent = text.slice(0, i); await this.sleep(38); }
+  tx.textContent = text; await this.sleep(350);
+  inp.innerHTML = '<span class="ph">'+esc(T.ui.inputPh)+'</span>';
+};
+Player.prototype.stream = async function(node, text){
+  var words = fill(text).split(/(\s+)/), html = '';
+  words.forEach(function(w){ html += /^\s+$/.test(w) ? esc(w) : '<span class="w">'+md(w)+'</span>'; });
+  node.innerHTML = html;
+  var ws = node.querySelectorAll('.w');
+  for (var i = 0; i < ws.length; i++){ ws[i].classList.add('v'); await this.sleep(55); }
+};
+Player.prototype.act = async function(x){
+  var self = this, n;
+  switch (x.t){
+    case 'wait': return this.sleep(x.ms || 800);
+    case 'clear': this.chat.innerHTML = ''; return this.sleep(200);
+    case 'folder':
+      var fd = this.stage.querySelector('.fd'); fd.querySelector('.fdn').textContent = fill(x.v); fd.classList.add('cambio');
+      await this.sleep(1200); fd.classList.remove('cambio'); return;
+    case 'user':
+      if (this.a.frame === 'window'){ await this.typeInto(x.v); }
+      this.add(el('div','b u', md(x.v))); return this.sleep(500);
+    case 'ai':
+      await this.sleep(300); n = this.add(el('div','b a')); await this.stream(n, x.v); return this.sleep(x.ms || 900);
+    case 'tool':
+      this.add(el('div','tool', md(x.v))); return this.sleep(x.ms || 600);
+    case 'files':
+      var f = this.stage.querySelector('.files'); f.classList.add('on');
+      for (var i = 0; i < x.v.length; i++){ f.appendChild(el('span','fch', esc(fill(x.v[i])))); await this.sleep(260); }
+      return this.sleep(400);
+    case 'pick':
+      n = this.add(el('div','pick')); x.v.forEach(function(it){ n.appendChild(el('div', null, md(it))); });
+      await this.sleep(900);
+      var rows = n.children, sel = x.sel || 0;
+      for (var k = 0; k <= sel; k++){ if (k) rows[k-1].classList.remove('s'); rows[k].classList.add('s'); await this.sleep(260); }
+      return this.sleep(600);
+    case 'doc':
+      n = this.add(el('div','doc','<b>'+md(x.title)+'</b>'));
+      for (var d = 0; d < x.v.length; d++){ var p = String(x.v[d]).split('|');
+        n.appendChild(el('div','ln','<span>'+md(p[0])+'</span><span>'+md(p[1] || '')+'</span>')); await this.sleep(380); }
+      return this.sleep(x.ms || 900);
+    case 'table':
+      n = this.add(el('div','tbl'));
+      n.appendChild(el('div','r h', x.head.map(function(c){ return '<span>'+md(c)+'</span>'; }).join('')));
+      for (var r = 0; r < x.v.length; r++){ n.appendChild(el('div','r', x.v[r].map(function(c){ return '<span>'+md(c)+'</span>'; }).join(''))); await this.sleep(450); }
+      return this.sleep(x.ms || 900);
+    case 'task':
+      n = this.add(el('div','task','<span class="hr">'+md(x.time)+'</span><span>'+md(x.v)+'</span><span class="tg"></span>'));
+      await this.sleep(650); n.classList.add('on'); return this.sleep(450);
+    case 'check':
+      n = this.add(el('div','chk','<span class="bx">✓</span><span>'+md(x.v)+'</span>'));
+      await this.sleep(700); n.classList.add('on'); return this.sleep(400);
+    case 'card':
+      var old = this.stage.querySelector('.card'); if (old) old.remove();
+      n = el('div','card','<span class="ic">'+esc(x.icon || '🔔')+'</span><span>'+(x.app ? '<span class="ap">'+md(x.app)+'</span>' : '')+'<b>'+md(x.title)+'</b>'+md(x.v || '')+'</span>');
+      (this.stage.querySelector('.scr') || this.stage.querySelector('.win')).appendChild(n);
+      await this.sleep(x.ms || 2600); if (!x.keep){ n.classList.add('fade'); await this.sleep(500); n.remove(); } return;
+    case 'typing':
+      n = this.add(el('div','typ','<i></i><i></i><i></i>')); await this.sleep(x.ms || 1100); n.remove(); return;
+    case 'in': case 'out':
+      this.add(el('div','m' + (x.t === 'out' ? ' o' : ''), md(x.v) + '<span class="hm">'+esc(x.h || '')+(x.t === 'out' ? ' ✓✓' : '')+'</span>'));
+      return this.sleep(x.ms || 1000);
+    case 'block':
+      var inner = x.kind === 'hero' ? md(x.v) + (x.sub ? '<small>'+md(x.sub)+'</small>' : '') :
+                  x.kind === 'price' ? '<span>'+md(x.v)+'</span><span>'+md(x.sub || '')+'</span>' : md(x.v);
+      this.add(el('div','blk k-' + x.kind, inner)); return this.sleep(x.ms || 700);
+  }
+};
+Player.prototype.loop = async function(){
+  if (this.running) return; this.running = true;
+  var g = this.gen;
+  try {
+    while (g === this.gen){
+      this.build(); this.mv.classList.remove('parado');
+      for (var i = 0; i < this.a.steps.length; i++) await this.act(this.a.steps[i]);
+      await this.sleep(3200);
+    }
+  } catch(e){ /* reset */ }
+  if (g === this.gen) this.running = false;
+};
+Player.prototype.restart = function(){ this.gen++; this.running = false; this.visible = true; this.loop(); };
+Player.prototype.staticFinal = function(){       // sin animación: dejamos el final a la vista
+  this.build(); var self = this;
+  this.visible = true; SPEED = 1000;
+  (async function(){ try { for (var i = 0; i < self.a.steps.length; i++) await self.act(self.a.steps[i]); } catch(e){} })();
+};
+
+/* pantallas reales: se reproducen solas (mudas) al verlas y se pausan al salir */
+(function(){
+  var vs = document.querySelectorAll('.real video'); if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target;
+    if (e.isIntersecting && !REDUCE){ var pr = v.play(); if (pr && pr.catch) pr.catch(function(){}); } else v.pause(); }); }, {threshold: .45});
+  vs.forEach(function(v){ io.observe(v); });
+})();
+var players = [];
+document.querySelectorAll('.mv').forEach(function(mv){ players.push(new Player(mv)); });
+if (REDUCE || !('IntersectionObserver' in window)){
+  players.forEach(function(p){ p.staticFinal(); });
+} else {
+  var io = new IntersectionObserver(function(ents){
+    ents.forEach(function(en){
+      var p = en.target._player; p.visible = en.isIntersecting;
+      p.mv.classList.toggle('parado', !en.isIntersecting);
+      if (en.isIntersecting && !p.running) p.loop();
+    });
+  }, {threshold: 0.35});
+  players.forEach(function(p){ p.mv._player = p; p.build(); io.observe(p.mv); });
+}
+})();
+</script>
+</body>
+</html>
