@@ -1,0 +1,3 @@
+fecha,tipo,concepto,canal,producto_o_servicio,cliente,monto,moneda,forma_de_pago,comprobante,nota
+2026-01-12,ingreso,Verkauf,Laden,[Leistung 1],[Beispielname],100,EUR,Überweisung,Rechnung 0001-00000001,"tipo: ingreso (Einnahme) | egreso (Ausgabe) | devolucion (Erstattung) | aporte (Einlage des Inhabers); diese Beispielzeile löschen"
+2026-01-12,egreso,Material,Lieferant,,[Beispiellieferant],25,EUR,bar,keiner,"eine Ausgabe ohne Beleg wird trotzdem eingetragen und kommt für den Steuerberater nach pendientes.md"

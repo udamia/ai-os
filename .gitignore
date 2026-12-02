@@ -1,0 +1,42 @@
+# Was NIE zu GitHub hochgeladen wird, auch wenn das Repository privat ist.
+# Diese Datei nicht löschen.
+
+# Schlüssel, Passwörter und Tokens
+.env
+.env.*
+!.env.ejemplo
+*.key
+*.pem
+*.p12
+*.pfx
+secretos/
+credenciales*.json
+token*.txt
+# Google-Berechtigungen (OAuth): Das sind Schlüssel, auch wenn sie wie normale Dateien aussehen
+credentials*.json
+token*.json
+client_secret*.json
+
+# Echte Daten von Kunden, Patienten oder Mitarbeitern
+clientes-privado/
+
+# Persönliche Notizen von Claude Code, die nicht ins Repository gehören
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+# Entwürfe an Kunden: Sie enthalten Namen und E-Mail-Adressen
+trabajos/borradores/
+
+# Schwere Dateien
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+
+# System- und Python-Reste
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
