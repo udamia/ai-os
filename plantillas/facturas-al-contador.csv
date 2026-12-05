@@ -1,2 +1,0 @@
-fecha,tipo,numero,proveedor_o_cliente,concepto,neto,impuestos,total,moneda,forma_de_pago,archivo,categoria,observaciones
-2026-01-05,compra,0001-00001234,[supplier],[example supplies],82.64,17.36,100,USD,bank transfer,facturas/2026-01-05-proveedor.pdf,supplies,"delete this example row; tipo: compra (purchase) | venta (sale) | gasto sin factura (expense without invoice)"

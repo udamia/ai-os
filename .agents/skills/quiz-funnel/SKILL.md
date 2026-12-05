@@ -5,7 +5,7 @@ description: Builds a sales quiz (15 to 25 screens that diagnose and end in your
 
 # Quiz funnel
 
-A quiz converts better than a page when the customer's problem «can be diagnosed» (what skin type do you have?, what holds you back with the computer?, which plan suits you?), the product is explained inside the quiz and the price is low. If those three are not met, it is a page with questions, and `landing-de-venta` is the better choice.
+A quiz converts better than a page when the customer's problem «can be diagnosed» (what skin type do you have?, what holds you back with the computer?, which plan suits you?), the product is explained inside the quiz and the price is low. If those three are not met, it is a page with questions, and `sales-landing` is the better choice.
 
 ## The two architectures
 
@@ -20,9 +20,9 @@ Default: 1 if you sell something digital or standard; 2 if you sell a profession
 
 | 🛑 | What is approved | What is sent |
 |---|---|---|
-| Q0 💲 | Offer brief: what, to whom, price, what is NOT promised, the voice | The brief in the message (`brief-angulo-oferta`) |
+| Q0 💲 | Offer brief: what, to whom, price, what is NOT promised, the voice | The brief in the message (`brief-angle-offer`) |
 | Q1 | The angle, with the customer's voice and the breakdown of a quiz that already works in your field | 5 lines and the file |
-| Q2 | The screen script, as text | `trabajos/<quiz>/guion.md` |
+| Q2 | The screen script, as text | `work/<quiz>/script.md` |
 | Q3 | The screens seen at phone width, by movement | Screenshots or PDF |
 | Q4 | The images for the options: one as a sample, then all of them | Image and sheet |
 | Q5 💲 | The offer aligned with the payment: names, bonuses, guarantee and price the same in the quiz and at checkout | Short table |
@@ -66,4 +66,4 @@ Copy: a single, real social proof figure; no emojis in authority, diagnosis and 
 | Result → payment button | ≥ 25% |
 | Payment → purchase | ≥ 10% |
 
-Decision rules, in order: optimize sales per visit, not completion · drop on screen 1 → rewrite screen 1 · drop in the middle → that question is not needed · high completion and low sales → diagnosis and offer · from email to purchase under 3% → the offer, not the traffic. **One variable per test**, noted in `trabajos/<quiz>/pruebas.csv` (date, what A, what B, metric, result, decision). Wait 2 or 3 days of traffic before touching anything.
+Decision rules, in order: optimize sales per visit, not completion · drop on screen 1 → rewrite screen 1 · drop in the middle → that question is not needed · high completion and low sales → diagnosis and offer · from email to purchase under 3% → the offer, not the traffic. **One variable per test**, noted in `work/<quiz>/tests.csv` (date, what A, what B, metric, result, decision). Wait 2 or 3 days of traffic before touching anything.

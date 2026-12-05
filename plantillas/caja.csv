@@ -1,3 +1,0 @@
-fecha,tipo,concepto,canal,producto_o_servicio,cliente,monto,moneda,forma_de_pago,comprobante,nota
-2026-01-12,ingreso,sale,shop,[service 1],[Example name],100,USD,bank transfer,invoice 0001-00000001,"tipo: ingreso (income) | egreso (expense) | devolucion (refund) | aporte (owner's contribution); delete this example row"
-2026-01-12,egreso,supplies,supplier,,[Example supplier],25,USD,cash,none,"an expense without a receipt is still entered and goes to pendientes.md for the accountant"

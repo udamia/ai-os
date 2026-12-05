@@ -4,12 +4,12 @@
 # Keys, passwords and tokens
 .env
 .env.*
-!.env.ejemplo
+!.env.example
 *.key
 *.pem
 *.p12
 *.pfx
-secretos/
+secrets/
 credenciales*.json
 token*.txt
 # Google permissions (OAuth): they are keys, even if they look like ordinary files
@@ -18,14 +18,14 @@ token*.json
 client_secret*.json
 
 # Real data about clients, patients or employees
-clientes-privado/
+private-clients/
 
 # Personal Claude Code notes that do not go into the repository
 CLAUDE.local.md
 .claude/settings.local.json
 .claude/scheduled_tasks.json
 # Drafts to clients: they contain names and emails
-trabajos/borradores/
+work/drafts/
 
 # Heavy files
 *.mp4
