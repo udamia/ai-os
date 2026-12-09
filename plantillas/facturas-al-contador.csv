@@ -1,0 +1,2 @@
+fecha,tipo,numero,proveedor_o_cliente,concepto,neto,impuestos,total,moneda,forma_de_pago,archivo,categoria,observaciones
+2026-01-05,compra,0001-00001234,[fournisseur],[fournitures d'exemple],83.33,16.67,100,EUR,virement,facturas/2026-01-05-proveedor.pdf,fournitures,"supprimez cette ligne d'exemple ; neto = HT, impuestos = TVA, total = TTC ; tipo : compra (achat) | venta (vente) | gasto sin factura (dépense sans facture)"

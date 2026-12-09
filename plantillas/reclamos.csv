@@ -1,0 +1,2 @@
+fecha,codigo,cliente,pedido_o_pago,monto,moneda,motivo,estado,resuelto_el,nota
+2026-01-12,R1,[Nom d'exemple],commande 1234,100,EUR,attendait autre chose,abierto,,"estado : abierto (ouvert) | esperando al dueño (en attente du responsable) | devuelto (remboursé) | cerrado sin devolver (clos sans remboursement) ; supprimez cette ligne d'exemple"

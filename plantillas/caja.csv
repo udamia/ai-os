@@ -1,0 +1,3 @@
+fecha,tipo,concepto,canal,producto_o_servicio,cliente,monto,moneda,forma_de_pago,comprobante,nota
+2026-01-12,ingreso,vente,boutique,[prestation 1],[Nom d'exemple],100,EUR,virement,facture 2026-0001,"tipo : ingreso (recette) | egreso (dépense) | devolucion (remboursement) | aporte (apport de l'exploitant) ; supprimez cette ligne d'exemple"
+2026-01-12,egreso,fournitures,fournisseur,,[Fournisseur d'exemple],25,EUR,espèces,aucun,"une dépense sans justificatif est quand même saisie et va dans pendientes.md pour l'expert-comptable"

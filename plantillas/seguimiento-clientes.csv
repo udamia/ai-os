@@ -1,0 +1,2 @@
+cliente,ultimo_contacto,proximo_paso,fecha_proximo,estado,notas
+[Nom d'exemple],2026-01-10,demander s'il a vu le devis,2026-01-13,abierto,"devis n° 1 pour [prestation] ; estado : abierto (ouvert) | cerrado (clos) ; supprimez cette ligne d'exemple"

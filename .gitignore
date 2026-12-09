@@ -1,0 +1,42 @@
+# Ce qui n'est JAMAIS envoyé sur GitHub, même si le dépôt est privé.
+# Ne supprimez pas ce fichier.
+
+# Clés, mots de passe et jetons
+.env
+.env.*
+!.env.ejemplo
+*.key
+*.pem
+*.p12
+*.pfx
+secretos/
+credenciales*.json
+token*.txt
+# Autorisations Google (OAuth) : ce sont des clés, même si elles ressemblent à des fichiers ordinaires
+credentials*.json
+token*.json
+client_secret*.json
+
+# Vraies données des clients, des patients ou des salariés
+clientes-privado/
+
+# Notes personnelles de Claude Code qui ne vont pas dans le dépôt
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+# Brouillons pour les clients : ils contiennent des noms et des e-mails
+trabajos/borradores/
+
+# Fichiers lourds
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+
+# Fichiers parasites du système et de Python
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc

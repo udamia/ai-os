@@ -1,0 +1,2 @@
+cliente,concepto,monto,moneda,vence,estado,notas
+[Nom d'exemple],solde du devis n° 1,100,EUR,2026-01-20,pendiente,"estado : pendiente (en attente) | pagado (payé) | cancelado (annulé) ; supprimez cette ligne d'exemple"
