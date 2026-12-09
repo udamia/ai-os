@@ -1,0 +1,2 @@
+fecha,codigo,cliente,pedido_o_pago,monto,moneda,motivo,estado,resuelto_el,nota
+2026-01-12,R1,[Örnek ad],sipariş 1234,1000,TL,başka bir şey bekliyordu,abierto,,"estado: abierto (açık) | esperando al dueño (işletme sahibini bekliyor) | devuelto (iade edildi) | cerrado sin devolver (iadesiz kapandı); bu örnek satırı silin"

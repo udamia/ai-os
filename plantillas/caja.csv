@@ -1,0 +1,3 @@
+fecha,tipo,concepto,canal,producto_o_servicio,cliente,monto,moneda,forma_de_pago,comprobante,nota
+2026-01-12,ingreso,satış,dükkân,[hizmet 1],[Örnek ad],1000,TL,havale/EFT,fatura 0001-00000001,"tipo: ingreso (gelir) | egreso (gider) | devolucion (iade) | aporte (işletme sahibinin koyduğu para); bu örnek satırı silin"
+2026-01-12,egreso,malzeme,tedarikçi,,[Örnek tedarikçi],250,TL,nakit,yok,"belgesiz bir gider de kaydedilir ve muhasebeci için pendientes.md dosyasına gider"

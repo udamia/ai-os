@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="{{idioma}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{nombre_comercial}} · {{promesa_corta}}</title>
+<meta name="description" content="{{descripcion_meta}}">
+<style>
+  :root{
+    --fondo:#ffffff; --texto:#1f2328; --suave:#5b6470; --marca:{{color_marca}}; --marca-oscuro:{{color_marca_oscuro}};
+    --claro:#f5f7fa; --borde:#e5e8ec; --ok:#1f8a4c; --radio:14px; --ancho:720px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--texto);background:var(--fondo);line-height:1.55;font-size:17px}
+  .b{max-width:var(--ancho);margin:0 auto;padding:40px 20px}
+  .b.claro{background:var(--claro)} .claro-full{background:var(--claro)}
+  h1{font-size:clamp(28px,6vw,42px);line-height:1.15;margin:0 0 14px}
+  h2{font-size:clamp(22px,5vw,30px);line-height:1.2;margin:0 0 18px}
+  h3{font-size:19px;margin:0 0 6px}
+  p{margin:0 0 14px} .suave{color:var(--suave)} .centro{text-align:center}
+  .boton{display:inline-block;background:var(--marca);color:#fff;text-decoration:none;font-weight:700;padding:16px 26px;border-radius:999px;font-size:18px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+  .boton:hover{background:var(--marca-oscuro)}
+  .nota{font-size:14px;color:var(--suave);margin-top:10px}
+  .etiqueta{display:inline-block;background:var(--claro);border:1px solid var(--borde);border-radius:999px;padding:6px 12px;font-size:14px;color:var(--suave);margin-bottom:14px}
+  ul.lista{padding:0;list-style:none;margin:0 0 16px} ul.lista li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid var(--borde)}
+  ul.lista li::before{content:"✓";position:absolute;left:4px;top:9px;color:var(--ok);font-weight:700}
+  .pasos{display:grid;gap:14px} .paso{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:18px}
+  .paso .n{display:inline-flex;width:32px;height:32px;border-radius:50%;background:var(--marca);color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:8px}
+  .prueba{display:grid;gap:14px} .testimonio{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:18px}
+  .testimonio p{margin:0 0 8px} .testimonio .quien{font-size:14px;color:var(--suave)}
+  .numeros{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin:18px 0}
+  .numero{min-width:120px;text-align:center} .numero b{display:block;font-size:30px;color:var(--marca)}
+  .oferta{border:2px solid var(--marca);border-radius:var(--radio);padding:22px;background:#fff}
+  .precio{font-size:28px;font-weight:800;margin:6px 0}
+  details{border-bottom:1px solid var(--borde);padding:12px 0} summary{cursor:pointer;font-weight:600;list-style:none} summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;color:var(--marca);font-weight:700} details[open] summary::after{content:"–"}
+  footer{font-size:14px;color:var(--suave);text-align:center;padding:30px 20px 90px}
+  .flotante{position:fixed;left:0;right:0;bottom:0;padding:12px 16px;background:rgba(255,255,255,.96);border-top:1px solid var(--borde);text-align:center;backdrop-filter:blur(6px)}
+  .flotante .boton{padding:13px 22px;font-size:16px;box-shadow:none}
+  .oculto{display:none}
+  @media (min-width:640px){.pasos{grid-template-columns:repeat(3,1fr)} .prueba{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+
+<!-- B1 · Vaat -->
+<section class="b centro" id="arriba">
+  <span class="etiqueta">{{etiqueta_arriba}}</span>
+  <h1>{{titulo_promesa}}</h1>
+  <p class="suave" style="font-size:19px">{{subtitulo}}</p>
+  <p><a class="boton" href="{{link_whatsapp}}">{{texto_boton}}</a></p>
+  <p class="nota">{{nota_bajo_boton}}</p>
+</section>
+
+<!-- B2 · Sorun -->
+<div class="claro-full"><section class="b" id="problema">
+  <h2>{{titulo_problema}}</h2>
+  <p>{{parrafo_problema_1}}</p>
+  <p>{{parrafo_problema_2}}</p>
+</section></div>
+
+<!-- B3 · Çözüm, 3 adımda -->
+<section class="b" id="como">
+  <h2>{{titulo_solucion}}</h2>
+  <p class="suave">{{intro_solucion}}</p>
+  <div class="pasos">
+    <div class="paso"><span class="n">1</span><h3>{{paso_1_titulo}}</h3><p>{{paso_1_texto}}</p></div>
+    <div class="paso"><span class="n">2</span><h3>{{paso_2_titulo}}</h3><p>{{paso_2_texto}}</p></div>
+    <div class="paso"><span class="n">3</span><h3>{{paso_3_titulo}}</h3><p>{{paso_3_texto}}</p></div>
+  </div>
+  <p class="centro" style="margin-top:22px"><a class="boton" href="{{link_whatsapp}}">{{texto_boton}}</a></p>
+</section>
+
+<!-- B4 · Kanıt -->
+<div class="claro-full"><section class="b" id="prueba">
+  <h2>{{titulo_prueba}}</h2>
+  <div class="numeros">
+    <div class="numero"><b>{{numero_1}}</b><span class="suave">{{numero_1_texto}}</span></div>
+    <div class="numero"><b>{{numero_2}}</b><span class="suave">{{numero_2_texto}}</span></div>
+    <div class="numero"><b>{{numero_3}}</b><span class="suave">{{numero_3_texto}}</span></div>
+  </div>
+  <div class="prueba {{clase_testimonios}}">
+    <div class="testimonio"><p>“{{testimonio_1}}”</p><div class="quien">{{testimonio_1_quien}}</div></div>
+    <div class="testimonio"><p>“{{testimonio_2}}”</p><div class="quien">{{testimonio_2_quien}}</div></div>
+    <div class="testimonio"><p>“{{testimonio_3}}”</p><div class="quien">{{testimonio_3_quien}}</div></div>
+  </div>
+  <p class="nota centro">{{nota_prueba}}</p>
+</section></div>
+
+<!-- B5 · Teklif -->
+<section class="b" id="oferta">
+  <h2>{{titulo_oferta}}</h2>
+  <div class="oferta">
+    <h3>{{servicio_principal}}</h3>
+    <ul class="lista">
+      <li>{{incluye_1}}</li>
+      <li>{{incluye_2}}</li>
+      <li>{{incluye_3}}</li>
+      <li>{{incluye_4}}</li>
+    </ul>
+    <div class="precio">{{precio_texto}}</div>
+    <p class="suave">{{condiciones_precio}}</p>
+    <p class="centro"><a class="boton" href="{{link_whatsapp}}">{{texto_boton}}</a></p>
+  </div>
+</section>
+
+<!-- B6 · Garanti ya da taahhüt -->
+<div class="claro-full"><section class="b centro" id="garantia">
+  <h2>{{titulo_garantia}}</h2>
+  <p>{{texto_garantia}}</p>
+</section></div>
+
+<!-- B7 · Arkasında kim var -->
+<section class="b" id="quien">
+  <h2>{{titulo_quien}}</h2>
+  <p>{{texto_quien}}</p>
+</section>
+
+<!-- B8 · Sıkça sorulan sorular -->
+<div class="claro-full"><section class="b" id="preguntas">
+  <h2>Sıkça sorulan sorular</h2>
+  <details><summary>{{faq_1_p}}</summary><p>{{faq_1_r}}</p></details>
+  <details><summary>{{faq_2_p}}</summary><p>{{faq_2_r}}</p></details>
+  <details><summary>{{faq_3_p}}</summary><p>{{faq_3_r}}</p></details>
+  <details><summary>{{faq_4_p}}</summary><p>{{faq_4_r}}</p></details>
+  <details><summary>{{faq_5_p}}</summary><p>{{faq_5_r}}</p></details>
+</section></div>
+
+<!-- B9 · Kapanış -->
+<section class="b centro" id="cierre">
+  <h2>{{titulo_cierre}}</h2>
+  <p class="suave">{{texto_cierre}}</p>
+  <p><a class="boton" href="{{link_whatsapp}}">{{texto_boton}}</a></p>
+  <p class="nota">{{horarios_texto}} · {{zona_texto}}</p>
+</section>
+
+<footer>
+  {{nombre_comercial}} · {{ciudad}} · <a href="mailto:{{correo}}" style="color:inherit">{{correo}}</a><br>
+  {{pie_legal}}
+</footer>
+
+<div class="flotante"><a class="boton" href="{{link_whatsapp}}">{{texto_boton_corto}}</a></div>
+
+</body>
+</html>

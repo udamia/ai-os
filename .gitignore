@@ -1,0 +1,42 @@
+# Depo gizli olsa bile GitHub'a ASLA yüklenmeyenler.
+# Bu dosyayı silmeyin.
+
+# Anahtarlar, şifreler ve token'lar
+.env
+.env.*
+!.env.ejemplo
+*.key
+*.pem
+*.p12
+*.pfx
+secretos/
+credenciales*.json
+token*.txt
+# Google izinleri (OAuth): sıradan dosyalara benzeseler de anahtardırlar
+credentials*.json
+token*.json
+client_secret*.json
+
+# Müşterilerin, hastaların ya da çalışanların gerçek bilgileri
+clientes-privado/
+
+# Depoya girmeyen kişisel Claude Code notları
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+# Müşterilere giden taslaklar: ad ve e-posta içerirler
+trabajos/borradores/
+
+# Ağır dosyalar
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+
+# Sistem ve Python artıkları
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc

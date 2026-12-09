@@ -1,0 +1,2 @@
+fecha,tipo,numero,proveedor_o_cliente,concepto,neto,impuestos,total,moneda,forma_de_pago,archivo,categoria,observaciones
+2026-01-05,compra,0001-00001234,[tedarikçi],[örnek malzeme],833.33,166.67,1000,TL,havale/EFT,facturas/2026-01-05-proveedor.pdf,malzeme,"bu örnek satırı silin; tipo: compra (alış) | venta (satış) | gasto sin factura (faturasız gider)"

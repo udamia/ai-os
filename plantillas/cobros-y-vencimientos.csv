@@ -1,0 +1,2 @@
+cliente,concepto,monto,moneda,vence,estado,notas
+[Örnek ad],1 numaralı teklifin kalanı,1000,TL,2026-01-20,pendiente,"estado: pendiente (bekliyor) | pagado (ödendi) | cancelado (iptal); bu örnek satırı silin"
