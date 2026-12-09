@@ -1,0 +1,2 @@
+﻿cliente,concepto,monto,moneda,vence,estado,notas
+[見本の名前],見積書No.1の残金,10000,JPY,2026-01-20,pendiente,"estado: pendiente（未払い） | pagado（支払い済み） | cancelado（取り消し）。この見本の行は消してください"

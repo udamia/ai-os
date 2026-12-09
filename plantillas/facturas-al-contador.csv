@@ -1,0 +1,2 @@
+﻿fecha,tipo,numero,proveedor_o_cliente,concepto,neto,impuestos,total,moneda,forma_de_pago,archivo,categoria,observaciones
+2026-01-05,compra,0001-00001234,[仕入れ先],[見本の消耗品],10000,1000,11000,JPY,銀行振込,facturas/2026-01-05-proveedor.pdf,消耗品,"この見本の行は消してください。tipo: compra（仕入れ） | venta（売上） | gasto sin factura（請求書のない経費）"

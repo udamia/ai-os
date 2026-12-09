@@ -1,0 +1,3 @@
+﻿fecha,tipo,concepto,canal,producto_o_servicio,cliente,monto,moneda,forma_de_pago,comprobante,nota
+2026-01-12,ingreso,売上,店頭,[サービス1],[見本の名前],10000,JPY,銀行振込,請求書 0001-00000001,"tipo: ingreso（収入） | egreso（支出） | devolucion（返金） | aporte（事業主の持ち出し）。この見本の行は消してください"
+2026-01-12,egreso,消耗品,仕入れ先,,[見本の仕入れ先],2500,JPY,現金,なし,"領収書のない支出も記録し、税理士のためにpendientes.mdに回します"

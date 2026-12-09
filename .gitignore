@@ -1,0 +1,42 @@
+# GitHubには絶対にアップロードしないもの。リポジトリが非公開でも同じです。
+# このファイルは削除しないでください。
+
+# キー、パスワード、トークン
+.env
+.env.*
+!.env.ejemplo
+*.key
+*.pem
+*.p12
+*.pfx
+secretos/
+credenciales*.json
+token*.txt
+# Googleの許可（OAuth）: ふつうのファイルに見えても、キーです
+credentials*.json
+token*.json
+client_secret*.json
+
+# お客様、患者さん、従業員の実際のデータ
+clientes-privado/
+
+# リポジトリに入れない、Claude Code用の個人的なメモ
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+# お客様への下書き: 名前とメールアドレスが入っています
+trabajos/borradores/
+
+# 重いファイル
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+
+# システムとPythonの不要なファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc

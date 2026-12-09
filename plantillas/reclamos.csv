@@ -1,0 +1,2 @@
+﻿fecha,codigo,cliente,pedido_o_pago,monto,moneda,motivo,estado,resuelto_el,nota
+2026-01-12,R1,[見本の名前],注文1234,10000,JPY,思っていたものと違った,abierto,,"estado: abierto（対応中） | esperando al dueño（持ち主の判断待ち） | devuelto（返金済み） | cerrado sin devolver（返金なしで完了）。この見本の行は消してください"
