@@ -1,0 +1,2 @@
+fecha,codigo,cliente,pedido_o_pago,monto,moneda,motivo,estado,resuelto_el,nota
+2026-01-12,R1,[Όνομα παραδείγματος],παραγγελία 1234,100,EUR,περίμενε κάτι άλλο,abierto,,"estado: abierto (ανοιχτό) | esperando al dueño (περιμένει τον ιδιοκτήτη) | devuelto (επιστράφηκαν τα χρήματα) | cerrado sin devolver (κλειστό χωρίς επιστροφή); σβήστε αυτή τη γραμμή παραδείγματος"

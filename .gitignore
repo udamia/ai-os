@@ -1,0 +1,42 @@
+# Ό,τι δεν ανεβαίνει ΠΟΤΕ στο GitHub, ακόμη κι αν το αποθετήριο είναι ιδιωτικό.
+# Μη σβήσετε αυτό το αρχείο.
+
+# Κλειδιά, κωδικοί και tokens
+.env
+.env.*
+!.env.ejemplo
+*.key
+*.pem
+*.p12
+*.pfx
+secretos/
+credenciales*.json
+token*.txt
+# Άδειες της Google (OAuth): είναι κλειδιά, ακόμη κι αν μοιάζουν με κοινά αρχεία
+credentials*.json
+token*.json
+client_secret*.json
+
+# Πραγματικά στοιχεία πελατών, ασθενών ή εργαζομένων
+clientes-privado/
+
+# Προσωπικές σημειώσεις του Claude Code που δεν μπαίνουν στο αποθετήριο
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+# Πρόχειρα προς πελάτες: έχουν ονόματα και email
+trabajos/borradores/
+
+# Βαριά αρχεία
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+
+# Σκουπίδια του συστήματος και της Python
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
