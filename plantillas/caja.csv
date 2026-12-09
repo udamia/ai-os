@@ -1,0 +1,3 @@
+fecha,tipo,concepto,canal,producto_o_servicio,cliente,monto,moneda,forma_de_pago,comprobante,nota
+2026-01-12,ingreso,prodej,provozovna,[služba 1],[Ukázkové jméno],1000,Kč,převodem,faktura 2026-0001,"tipo: ingreso (příjem) | egreso (výdaj) | devolucion (vrácení peněz) | aporte (vklad majitele); tento ukázkový řádek smažte"
+2026-01-12,egreso,materiál,dodavatel,,[Ukázkový dodavatel],250,Kč,hotově,žádný,"výdaj bez dokladu se zapisuje také a jde do pendientes.md pro účetního"

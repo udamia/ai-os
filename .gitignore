@@ -1,0 +1,42 @@
+# Co se NIKDY nenahrává na GitHub, ani když je repozitář soukromý.
+# Tento soubor nemažte.
+
+# Klíče, hesla a tokeny
+.env
+.env.*
+!.env.ejemplo
+*.key
+*.pem
+*.p12
+*.pfx
+secretos/
+credenciales*.json
+token*.txt
+# Oprávnění Google (OAuth): jsou to klíče, i když vypadají jako obyčejné soubory
+credentials*.json
+token*.json
+client_secret*.json
+
+# Skutečné údaje o zákaznících, pacientech nebo zaměstnancích
+clientes-privado/
+
+# Osobní poznámky pro Claude Code, které nepatří do repozitáře
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+# Koncepty pro zákazníky: obsahují jména a e-maily
+trabajos/borradores/
+
+# Velké soubory
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+
+# Systémové a pythonovské smetí
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc

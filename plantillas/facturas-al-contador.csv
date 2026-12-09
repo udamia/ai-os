@@ -1,0 +1,2 @@
+fecha,tipo,numero,proveedor_o_cliente,concepto,neto,impuestos,total,moneda,forma_de_pago,archivo,categoria,observaciones
+2026-01-05,compra,0001-00001234,[dodavatel],[ukázkový materiál],1000,210,1210,Kč,převodem,facturas/2026-01-05-proveedor.pdf,materiál,"tento ukázkový řádek smažte; tipo: compra (nákup) | venta (prodej) | gasto sin factura (výdaj bez faktury); impuestos = DPH, pokud jste plátce"

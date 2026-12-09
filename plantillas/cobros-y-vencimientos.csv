@@ -1,0 +1,2 @@
+cliente,concepto,monto,moneda,vence,estado,notas
+[Ukázkové jméno],doplatek nabídky č. 1,1000,Kč,2026-01-20,pendiente,"estado: pendiente (nezaplaceno) | pagado (zaplaceno) | cancelado (zrušeno); tento ukázkový řádek smažte"

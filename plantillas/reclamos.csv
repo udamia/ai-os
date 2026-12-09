@@ -1,0 +1,2 @@
+fecha,codigo,cliente,pedido_o_pago,monto,moneda,motivo,estado,resuelto_el,nota
+2026-01-12,R1,[Ukázkové jméno],objednávka 1234,1000,Kč,čekal něco jiného,abierto,,"estado: abierto (otevřeno) | esperando al dueño (čeká na majitele) | devuelto (peníze vráceny) | cerrado sin devolver (uzavřeno bez vrácení); tento ukázkový řádek smažte"
