@@ -1,0 +1,3 @@
+fecha,tipo,concepto,canal,producto_o_servicio,cliente,monto,moneda,forma_de_pago,comprobante,nota
+2026-01-12,ingreso,vendita,negozio,[servizio 1],[Nome di esempio],100,EUR,bonifico,fattura 1/2026,"tipo: ingreso (entrata) | egreso (uscita) | devolucion (rimborso) | aporte (apporto del titolare); cancella questa riga di esempio"
+2026-01-12,egreso,materiali,fornitore,,[Fornitore di esempio],25,EUR,contanti,nessuna,"una spesa senza ricevuta si registra lo stesso e va in pendientes.md per il commercialista"

@@ -1,0 +1,2 @@
+fecha,tipo,numero,proveedor_o_cliente,concepto,neto,impuestos,total,moneda,forma_de_pago,archivo,categoria,observaciones
+2026-01-05,compra,0001-00001234,[fornitore],[materiali di esempio],81.97,18.03,100,EUR,bonifico,facturas/2026-01-05-proveedor.pdf,materiali,"cancella questa riga di esempio; tipo: compra (acquisto) | venta (vendita) | gasto sin factura (spesa senza fattura); impuestos = IVA"

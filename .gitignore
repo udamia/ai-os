@@ -1,0 +1,42 @@
+# Ciò che NON si carica MAI su GitHub, anche se il repository è privato.
+# Non cancellare questo file.
+
+# Chiavi, password e token
+.env
+.env.*
+!.env.ejemplo
+*.key
+*.pem
+*.p12
+*.pfx
+secretos/
+credenciales*.json
+token*.txt
+# Permessi di Google (OAuth): sono chiavi, anche se sembrano file normali
+credentials*.json
+token*.json
+client_secret*.json
+
+# Dati reali di clienti, pazienti o dipendenti
+clientes-privado/
+
+# Note personali di Claude Code che non vanno nel repository
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+# Bozze ai clienti: contengono nomi ed e-mail
+trabajos/borradores/
+
+# File pesanti
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+
+# Spazzatura di sistema e di Python
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
