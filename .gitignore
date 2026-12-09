@@ -1,0 +1,42 @@
+# O que NUNCA sobe para o GitHub, mesmo que o repositório seja privado.
+# Não apague este arquivo.
+
+# Chaves, senhas e tokens
+.env
+.env.*
+!.env.ejemplo
+*.key
+*.pem
+*.p12
+*.pfx
+secretos/
+credenciales*.json
+token*.txt
+# Permissões do Google (OAuth): são chaves, mesmo que pareçam arquivos comuns
+credentials*.json
+token*.json
+client_secret*.json
+
+# Dados reais de clientes, pacientes ou funcionários
+clientes-privado/
+
+# Anotações pessoais do Claude Code que não vão para o repositório
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+# Rascunhos para clientes: têm nomes e e-mails
+trabajos/borradores/
+
+# Arquivos pesados
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+
+# Lixo do sistema e do Python
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc

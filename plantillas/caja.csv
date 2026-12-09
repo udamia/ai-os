@@ -1,0 +1,3 @@
+fecha,tipo,concepto,canal,producto_o_servicio,cliente,monto,moneda,forma_de_pago,comprobante,nota
+2026-01-12,ingreso,venda,loja,[serviço 1],[Nome de exemplo],100,BRL,Pix,NF-e 1234,"tipo: ingreso (entrada) | egreso (saída) | devolucion (devolução) | aporte (dinheiro que o dono coloca); apague esta linha de exemplo"
+2026-01-12,egreso,insumos,fornecedor,,[Fornecedor de exemplo],25,BRL,dinheiro,sem nota,"uma saída sem comprovante também se anota e vai para pendientes.md para o contador"

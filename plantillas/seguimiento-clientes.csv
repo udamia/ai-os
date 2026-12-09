@@ -1,0 +1,2 @@
+cliente,ultimo_contacto,proximo_paso,fecha_proximo,estado,notas
+[Nome de exemplo],2026-01-10,perguntar se viu o orçamento,2026-01-13,abierto,"orçamento nº 1 de [serviço]; estado: abierto (aberto) | cerrado (fechado); apague esta linha de exemplo"

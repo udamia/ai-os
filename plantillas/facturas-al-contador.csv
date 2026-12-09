@@ -1,0 +1,2 @@
+fecha,tipo,numero,proveedor_o_cliente,concepto,neto,impuestos,total,moneda,forma_de_pago,archivo,categoria,observaciones
+2026-01-05,compra,1234,[fornecedor],[insumos de exemplo],90,10,100,BRL,boleto,facturas/2026-01-05-proveedor.pdf,insumos,"apague esta linha de exemplo; tipo: compra (compra) | venta (venda) | gasto sin factura (gasto sem nota fiscal)"

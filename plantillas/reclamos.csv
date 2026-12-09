@@ -1,0 +1,2 @@
+fecha,codigo,cliente,pedido_o_pago,monto,moneda,motivo,estado,resuelto_el,nota
+2026-01-12,R1,[Nome de exemplo],pedido 1234,100,BRL,esperava outra coisa,abierto,,"estado: abierto (aberto) | esperando al dueño (esperando o dono) | devuelto (devolvido) | cerrado sin devolver (fechado sem devolução); apague esta linha de exemplo"
