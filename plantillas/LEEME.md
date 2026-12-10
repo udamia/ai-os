@@ -23,4 +23,4 @@ Ce sont des tableaux vides, au format que votre assistant sait lire. Vous les co
 
 **Les fichiers CSV** s'ouvrent avec Excel, Google Sheets ou Numbers. Enregistrez-les toujours au format CSV, avec la première ligne exactement comme elle est. Le format d'Excel en français (« CSV séparateur point-virgule ») est accepté aussi.
 
-**Les mots que lisent les programmes :** les noms des colonnes de la première ligne et quelques mots d'état restent en espagnol, parce que les programmes les cherchent. Dans `cobros.csv`, estado vaut `pendiente` (en attente), `pagado` (payé) ou `cancelado` (annulé). Dans `seguimiento.csv`, estado vaut `abierto` (ouvert) ou `cerrado` (clos). Dans `tareas.md`, l'échéance s'écrit « · vence AAAA-MM-JJ » (vence = échéance).
+**Les mots que lisent les programmes :** les noms des colonnes de la première ligne et quelques mots d'état restent tels quels, parce que les programmes les cherchent. Dans `cobros.csv`, estado vaut `pendiente` (en attente), `pagado` (payé) ou `cancelado` (annulé). Dans `seguimiento.csv`, estado vaut `abierto` (ouvert) ou `cerrado` (clos). Dans `tareas.md`, l'échéance s'écrit « · vence AAAA-MM-JJ » (vence = échéance).
