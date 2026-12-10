@@ -23,4 +23,4 @@ Sono fogli vuoti, nel formato che il tuo assistente sa leggere. Li copi, li comp
 
 **I file CSV** si aprono con Excel, Google Sheets o Numbers. Salvali sempre come CSV, con la prima riga esattamente com'è. Se l'Excel italiano li salva con il punto e virgola invece della virgola, va bene lo stesso: l'avviso del mattino li legge comunque.
 
-**Parole che leggono i programmi:** i nomi delle colonne della prima riga e alcune parole di stato restano in spagnolo perché i programmi le cercano. In `cobros.csv`, estado è `pendiente` (da pagare), `pagado` (pagato) o `cancelado` (annullato). In `seguimiento.csv`, estado è `abierto` (aperto) o `cerrado` (chiuso). In `tareas.md`, la scadenza si scrive «· vence AAAA-MM-GG» (vence = scade).
+**Parole che leggono i programmi:** i nomi delle colonne della prima riga e alcune parole di stato restano così come sono perché i programmi le cercano. In `cobros.csv`, estado è `pendiente` (da pagare), `pagado` (pagato) o `cancelado` (annullato). In `seguimiento.csv`, estado è `abierto` (aperto) o `cerrado` (chiuso). In `tareas.md`, la scadenza si scrive «· vence AAAA-MM-GG» (vence = scade).
