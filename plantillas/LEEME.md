@@ -23,4 +23,4 @@ Asistanınızın okumayı bildiği biçimde boş tablolardır. Kopyalarsınız, 
 
 **CSV dosyaları** Excel, Google E-Tablolar ya da Numbers ile açılır. Her zaman CSV (virgülle ayrılmış) olarak kaydedin, ilk satır tam olarak olduğu gibi kalsın.
 
-**Programların okuduğu kelimeler:** ilk satırdaki sütun adları ve birkaç durum kelimesi programlar onları aradığı için İspanyolca kalır. `cobros.csv` içinde estado `pendiente` (bekliyor), `pagado` (ödendi) ya da `cancelado` (iptal) olur. `seguimiento.csv` içinde estado `abierto` (açık) ya da `cerrado` (kapalı) olur. `tareas.md` içinde son tarih “· vence YYYY-AA-GG” biçiminde yazılır (vence = vadesi).
+**Programların okuduğu kelimeler:** ilk satırdaki sütun adları ve birkaç durum kelimesi programlar onları aradığı için olduğu gibi kalır. `cobros.csv` içinde estado `pendiente` (bekliyor), `pagado` (ödendi) ya da `cancelado` (iptal) olur. `seguimiento.csv` içinde estado `abierto` (açık) ya da `cerrado` (kapalı) olur. `tareas.md` içinde son tarih “· vence YYYY-AA-GG” biçiminde yazılır (vence = vadesi).
