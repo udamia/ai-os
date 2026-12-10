@@ -23,4 +23,4 @@ Jsou to prázdné listy ve formátu, který váš asistent umí číst. Zkopíru
 
 **Soubory CSV** se otevírají v Excelu, Tabulkách Google nebo Numbers. Ukládejte je vždycky jako CSV a první řádek nechte přesně tak, jak je. Když je český Excel uloží se středníky místo čárek, nevadí: ranní upozornění je přečte i tak.
 
-**Slova, která čtou programy:** názvy sloupců v prvním řádku a několik slov pro stav zůstávají ve španělštině, protože je programy hledají. V `cobros.csv` je estado `pendiente` (nezaplaceno), `pagado` (zaplaceno) nebo `cancelado` (zrušeno). V `seguimiento.csv` je estado `abierto` (otevřeno) nebo `cerrado` (uzavřeno). V `tareas.md` se termín píše „· vence RRRR-MM-DD“ (vence = splatné).
+**Slova, která čtou programy:** názvy sloupců v prvním řádku a několik slov pro stav zůstávají tak, jak jsou, protože je programy hledají. V `cobros.csv` je estado `pendiente` (nezaplaceno), `pagado` (zaplaceno) nebo `cancelado` (zrušeno). V `seguimiento.csv` je estado `abierto` (otevřeno) nebo `cerrado` (uzavřeno). V `tareas.md` se termín píše „· vence RRRR-MM-DD“ (vence = splatné).
