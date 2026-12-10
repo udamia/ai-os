@@ -137,7 +137,7 @@ Claude Codeでは`/`と名前。Codexでは「Xのスキルを使って」か`$X
 
 ## GitHubでのバックアップ（任意）
 
-セカンドブレインのバックアップを取りたいときは、GitHubのアカウントを作り、**GitHub Desktop**をインストールします。画面は英語です。**File > Add local repository**で`mi-cerebro`フォルダを追加し、**Private**にチェックを入れて**Publish repository**を押します。それからは、保存したいときに`ordenar`のSkillがやってくれます（先に確認も実行します）。
+セカンドブレインのバックアップを取りたいときは、GitHubのアカウントを作り、**GitHub Desktop**をインストールします。**File > Add local repository**で`mi-cerebro`フォルダを追加し、**Private**にチェックを入れて**Publish repository**を押します。それからは、保存したいときに`ordenar`のSkillがやってくれます（先に確認も実行します）。
 
 ```
 python herramientas/revisar_repo.py

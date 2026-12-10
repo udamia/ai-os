@@ -23,4 +23,4 @@
 
 **CSVファイル**は、Excel、Googleスプレッドシート、Numbersで開けます。保存するときはいつもCSVで、1行目はそのままにしてください。Excelでは「**CSV UTF-8（コンマ区切り）**」を選びます（ふつうの「CSV」だと、日本語が文字化けすることがあります）。
 
-**プログラムが読む言葉:** 1行目の列の名前と、いくつかの状態を表す言葉は、プログラムが探すのでスペイン語のままです。`cobros.csv`のestadoは`pendiente`（未払い）、`pagado`（支払い済み）、`cancelado`（取り消し）。`seguimiento.csv`のestadoは`abierto`（対応中）か`cerrado`（完了）。`tareas.md`では、期日を「· vence YYYY-MM-DD」と書きます（vence = 期日。「期限」と書いても読めます）。
+**プログラムが読む言葉:** 1行目の列の名前と、いくつかの状態を表す言葉は、プログラムが探すのでそのままにしてください。`cobros.csv`のestadoは`pendiente`（未払い）、`pagado`（支払い済み）、`cancelado`（取り消し）。`seguimiento.csv`のestadoは`abierto`（対応中）か`cerrado`（完了）。`tareas.md`では、期日を「· vence YYYY-MM-DD」と書きます（vence = 期日。「期限」と書いても読めます）。
