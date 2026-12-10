@@ -23,4 +23,4 @@ São planilhas vazias, no formato que o seu assistente sabe ler. Você copia, pr
 
 **Os arquivos CSV** abrem no Excel, no Planilhas Google ou no Numbers. Salve sempre como CSV, com a primeira linha exatamente como está. Se o Excel salvar com ponto e vírgula (é o normal no Brasil), o aviso da manhã lê do mesmo jeito.
 
-**Palavras que os programas leem:** os nomes das colunas da primeira linha e algumas palavras de situação ficam em espanhol porque os programas procuram por elas. Em `cobros.csv`, estado é `pendiente` (a receber), `pagado` (pago) ou `cancelado` (cancelado). Em `seguimiento.csv`, estado é `abierto` (aberto) ou `cerrado` (fechado). Em `tareas.md`, o vencimento se escreve «· vence AAAA-MM-DD».
+**Palavras que os programas leem:** os nomes das colunas da primeira linha e algumas palavras de situação ficam como estão porque os programas procuram por elas. Em `cobros.csv`, estado é `pendiente` (a receber), `pagado` (pago) ou `cancelado` (cancelado). Em `seguimiento.csv`, estado é `abierto` (aberto) ou `cerrado` (fechado). Em `tareas.md`, o vencimento se escreve «· vence AAAA-MM-DD».
