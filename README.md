@@ -33,7 +33,7 @@ Claude Code works **inside a folder**: first you choose the folder, and only the
 **1b · Paste this message:**
 
 ```
-Download the «en» branch of the repository https://github.com/udamia/ai-os (the English version) into a new folder called my-brain, here inside Documents. If I don't have git installed, download the zip of the «en» branch (https://github.com/udamia/ai-os/archive/refs/heads/en.zip) and unzip it with that name. When you're done, tell me «done: now close and open Claude Code inside my-brain» and do nothing else.
+Download the «en» branch of the repository https://github.com/udamia/ai-os into a new folder called my-brain, here inside Documents. If I don't have git installed, download the zip of the «en» branch (https://github.com/udamia/ai-os/archive/refs/heads/en.zip) and unzip it with that name. When you're done, tell me «done: now close and open Claude Code inside my-brain» and do nothing else.
 ```
 
 **1c · Close and open again inside `my-brain`.** This is the important part: the Skills (`/start` and the other 52) only exist when Claude Code is open **inside** that folder. Go back to the Code tab, «open folder», and choose `Documents > my-brain`. Type:

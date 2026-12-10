@@ -23,4 +23,4 @@ They are empty sheets, in the format your assistant knows how to read. You copy 
 
 **The CSV files** open with Excel, Google Sheets or Numbers. Always save them as CSV (comma separated), with the first row exactly as it is.
 
-**Words the programs read:** the column names in the first row and a few status words stay in Spanish because the programs look for them. In `payments.csv`, estado is `pendiente` (pending), `pagado` (paid) or `cancelado` (cancelled). In `follow-up.csv`, estado is `abierto` (open) or `cerrado` (closed). In `tasks.md`, the due date is written «· vence YYYY-MM-DD» (vence = due).
+**Words the programs read:** the column names in the first row and a few status words stay as they are because the programs look for them. In `payments.csv`, estado is `pendiente` (pending), `pagado` (paid) or `cancelado` (cancelled). In `follow-up.csv`, estado is `abierto` (open) or `cerrado` (closed). In `tasks.md`, the due date is written «· vence YYYY-MM-DD» (vence = due).
