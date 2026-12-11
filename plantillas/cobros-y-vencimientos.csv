@@ -1,0 +1,2 @@
+cliente,concepto,monto,moneda,vence,estado,notas
+[Példa név],az 1. sz. árajánlat fennmaradó összege,30000,HUF,2026-01-20,pendiente,"estado: pendiente (függőben) | pagado (kifizetve) | cancelado (törölve); töröld ezt a példasort"

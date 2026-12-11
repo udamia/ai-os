@@ -1,0 +1,2 @@
+fecha,codigo,cliente,pedido_o_pago,monto,moneda,motivo,estado,resuelto_el,nota
+2026-01-12,R1,[Példa név],rendelés 1234,10000,HUF,mást várt,abierto,,"estado: abierto (nyitott) | esperando al dueño (a tulajdonosra vár) | devuelto (visszatérítve) | cerrado sin devolver (lezárva visszatérítés nélkül); töröld ezt a példasort"

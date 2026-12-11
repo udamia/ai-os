@@ -1,0 +1,42 @@
+# Amit SOHA nem töltünk fel a GitHubra, akkor sem, ha a tároló privát.
+# Ezt a fájlt ne töröld.
+
+# Kulcsok, jelszavak
+.env
+.env.*
+!.env.ejemplo
+*.key
+*.pem
+*.p12
+*.pfx
+secretos/
+credenciales*.json
+token*.txt
+# Google-engedélyek (OAuth): ezek is kulcsok, még ha sima fájlnak látszanak is
+credentials*.json
+token*.json
+client_secret*.json
+
+# Ügyfelek, páciensek vagy alkalmazottak valódi adatai
+clientes-privado/
+
+# A Claude Code személyes jegyzetei, amelyek nem kerülnek a tárolóba
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+# Ügyfeleknek szóló piszkozatok: nevek és e-mail-címek vannak bennük
+trabajos/borradores/
+
+# Nagy méretű fájlok
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+
+# A rendszer és a Python szemetei
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc

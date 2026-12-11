@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Második Agyad · Lehetőségek</title><style>
+:root{--fondo:#f6f4ef;--ficha:#fff;--tinta:#1f2328;--suave:#5b6470;--linea:#e3dfd6;--verde:#0f7a5a;--verdef:#e4f3ed}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:20px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:40px 20px 60px}h1{font-size:38px;line-height:1.15;margin:0 0 10px}
+.guia{font-size:22px;color:var(--suave);margin:0 0 30px;max-width:44em}
+.fichas{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.ficha{background:var(--ficha);border:1px solid var(--linea);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.ficha h2{font-size:26px;line-height:1.2;margin:0 0 10px}.ficha h2 span{margin-right:8px}.ficha p{margin:0 0 12px}
+.ej{color:var(--suave);font-size:18px}.datos{margin-top:auto!important;color:var(--suave);font-size:17px}
+.escribi{background:var(--verdef);border-radius:12px;padding:12px 16px;margin:0!important;font-size:17px}
+.escribi b{display:block;color:var(--verde);font-size:21px;overflow-wrap:anywhere}
+h2.sub{font-size:28px;margin:44px 0 16px}.listas{display:grid;gap:12px 20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));margin:0;padding:0;list-style:none}
+.listas li{background:var(--ficha);border:1px solid var(--linea);border-radius:12px;padding:12px 18px}.listas b{display:block;color:var(--verde)}.pie{margin-top:32px;color:var(--suave)}
+</style></head><body><main>
+<h1>AI Második Agyad</h1>
+<p class="guia">Mindez a rendelkezésedre áll. Nyisd meg a Claude-ot a <b>mi-cerebro</b> mappádban, másold be, ami a kártyán áll, az elején a perjellel együtt, és az asszisztensed lépésről lépésre végigcsinálja veled.</p>
+<div class="fichas">
+<section class="ficha"><h2><span>🏠</span>Értékesítési oldal</h2><p>Egy saját oldal arról, mivel foglalkozol, az áraiddal és egy gombbal, ami megnyitja a WhatsAppodat.</p><p class="ej">Például: Valaki érdeklődik: elég egyetlen linket elküldened neki.</p><p class="datos">Egy délután · Könnyű</p><p class="escribi">A beállításhoz írd be:<b>/configurar-pagina</b></p></section>
+<section class="ficha"><h2><span>💬</span>WhatsApp</h2><p>A WhatsAppod a saját szavaiddal válaszol az árakra, a nyitvatartásra és arra, amit mindig kérdeznek.</p><p class="ej">Például: Este megkérdezik, mennyibe kerül, és a válasz már el is ment.</p><p class="datos">Egy kis idő · Könnyű</p><p class="escribi">A beállításhoz írd be:<b>/configurar-whatsapp</b></p></section>
+<section class="ficha"><h2><span>📱</span>Telegram</h2><p>A telefonodról írhatsz az asszisztensednek, bárhol is vagy.</p><p class="ej">Például: Útközben: „ki tartozik nekem?”</p><p class="datos">Egy kis idő · Közepes</p><p class="escribi">A beállításhoz írd be:<b>/configurar-telegram</b></p></section>
+<section class="ficha"><h2><span>📸</span>Instagram</h2><p>Elkészíti a bejegyzést, megmutatja neked, és ha rábólintasz, fel is teszi.</p><p class="ej">Például: A mai munka fotója a szöveggel együtt, már kint is van.</p><p class="datos">Egy kis idő · Közepes</p><p class="escribi">A beállításhoz írd be:<b>/configurar-instagram</b></p></section>
+<section class="ficha"><h2><span>⏰</span>Emlékeztetők</h2><p>Időben szól a fizetésekről, a hívásokról és a határidőkről.</p><p class="ej">Például: „Emlékeztess 10-én a bérleti díjra.”</p><p class="datos">Pár perc · Könnyű</p><p class="escribi">A beállításhoz írd be:<b>/configurar-recordatorios</b></p></section>
+<section class="ficha"><h2><span>📧</span>E-mail és naptár</h2><p>Átnézi a leveleidet és a naptáradat, és minden reggel megmondja, kinek kell válaszolni és kivel találkozol.</p><p class="ej">Például: „Ma 10-kor jön Kovács Mária, és van egy megválaszolatlan e-mailed.”</p><p class="datos">Pár perc · Könnyű</p><p class="escribi">A beállításhoz írd be:<b>/configurar-correo</b></p></section>
+<section class="ficha"><h2><span>🤖</span>Ügynökök</h2><p>Maguktól elvégeznek egy feladatot a kiválasztott napon, és jóváhagyásra előkészítve hagyják neked a munkát.</p><p class="ej">Például: Minden hétfőn a lista azokról az árajánlatokról, amelyekre senki nem válaszolt.</p><p class="datos">Egy kis idő · Közepes</p><p class="escribi">A beállításhoz írd be:<b>/configurar-agentes</b></p></section>
+<section class="ficha"><h2><span>🧑‍💼</span>Asszisztensek</h2><p>Minden témára egy segítő: levelek, eladás, ügyintézés, heti menü, utazás.</p><p class="ej">Például: Továbbítod neki a bank furcsa üzenetét, és segít eldönteni, nem csalás-e.</p><p class="datos">Pár perc · Könnyű</p><p class="escribi">A beállításhoz írd be:<b>/configurar-asistentes</b></p></section>
+<section class="ficha"><h2><span>🤳</span>A telefonod</h2><p>A Claude alkalmazásból követheted, mit csinál az asszisztensed a számítógépen.</p><p class="ej">Például: Elküldöd neki egy számla fotóját, és rögzíti.</p><p class="datos">Pár perc · Könnyű</p><p class="escribi">A beállításhoz írd be:<b>/configurar-celular</b></p></section>
+<section class="ficha"><h2><span>💾</span>Biztonsági mentés</h2><p>A mappádat egy privát helyre menti, ami csak a tiéd.</p><p class="ej">Például: Gépet cserélsz, és az asszisztensed továbbra is ismer.</p><p class="datos">Egy kis idő · Közepes</p><p class="escribi">A beállításhoz írd be:<b>/configurar-copia</b></p></section>
+<section class="ficha"><h2><span>📘</span>Digitális termék eladása</h2><p>Az ötletedtől az eladható könyvig vagy útmutatóig: tartalom, borító, oldal és indulás.</p><p class="ej">Például: Amit nap mint nap elmagyarázol, rendezett, eladható útmutatóba szedve.</p><p class="datos">Több délután · Haladó</p><p class="escribi">A beállításhoz írd be:<b>/configurar-producto</b></p></section>
+<section class="ficha"><h2><span>🔑</span>Meta-alkalmazás</h2><p>Összeköti a WhatsAppodat és az Instagramodat az asszisztenseddel. Egyszer kell elkészíteni, és mindkettőhöz jó.</p><p class="ej">Például: Ezzel a WhatsAppod magától válaszol, éjjel-nappal.</p><p class="datos">Egy délután · Haladó</p><p class="escribi">A beállításhoz írd be:<b>/configurar-meta</b></p></section>
+<section class="ficha"><h2><span>🖥️</span>Szakértő mód</h2><p>Ugyanaz a mappád a VS Code-ban: egy képernyő, ahol egyszerre több munkát is vihetsz.</p><p class="ej">Például: Amíg egy árajánlatot készít, egy másik fülön az oldaladat írja.</p><p class="datos">Egy kis idő · Haladó</p><p class="escribi">A beállításhoz írd be:<b>/configurar-experto</b></p></section>
+</div>
+<h2 class="sub">Már használatra kész</h2>
+<ul class="listas">
+<li>Mi a dolgom ma<b>/manana</b></li>
+<li>Egy árajánlat<b>/presupuesto-rapido</b></li>
+<li>Kassza és beérkező fizetések<b>/profit-y-caja</b></li>
+<li>A heti terv<b>/resumen-semanal</b></li>
+<li>A hónap lezárása<b>/cierre-del-mes</b></li>
+<li>Vélemények és hozzászólások<b>/comentarios-y-dms</b></li>
+<li>Panaszok<b>/reclamos-y-devoluciones</b></li>
+<li>Bejegyzések<b>/contenido-organico</b></li>
+<li>A mai nap elmentése<b>/ordenar</b></li>
+</ul>
+<p class="pie">Ha a csevegőből szeretnéd látni ezt a listát, írd be: <b>/ver-opciones</b></p>
+</main></body></html>

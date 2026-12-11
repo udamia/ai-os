@@ -1,0 +1,3 @@
+fecha,tipo,concepto,canal,producto_o_servicio,cliente,monto,moneda,forma_de_pago,comprobante,nota
+2026-01-12,ingreso,venta,local,[1. szolgáltatás],[Minta Anna],10000,HUF,átutalás,számla 2026/0001,"tipo: ingreso (bevétel) | egreso (kiadás) | devolucion (visszatérítés) | aporte (saját befizetés); ezt a minta sort töröld ki"
+2026-01-12,egreso,insumos,proveedor,,[Minta Beszállító Kft.],2500,HUF,készpénz,nincs,"a bizonylat nélküli kiadást is írd be, ez bekerül a pendientes.md fájlba a könyvelőnek"
