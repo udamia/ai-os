@@ -30,6 +30,7 @@ except (AttributeError, ValueError):
 RAIZ = Path(__file__).resolve().parent.parent
 PRIVADO = RAIZ / "clientes-privado"
 TRABAJOS = RAIZ / "trabajos"
+PIE = "Ekleyebileceğiniz her şeyi görmek için /ver-opciones yazın."
 DIAS = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
 
 
@@ -112,6 +113,16 @@ def tareas(hoy):
     return salida
 
 
+def recordatorios(hoy):
+    """/configurar-recordatorios ile kaydettikleriniz. Hatırlatma kullanmıyorsanız bildirim yine aynı şekilde çıkar."""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import recordatorios as r
+        return r.para_hoy(hoy)
+    except ImportError:
+        return None
+
+
 def armar(hoy):
     c = cobros(hoy)
     s = seguimientos(hoy)
@@ -132,6 +143,9 @@ def armar(hoy):
     lineas += ["", f"💰 Tahsilatlar: {len(vencidos)} gecikmiş · {len(pronto)} tanesinin vadesi bugün ya da yarın",
                f"📞 Takipler: bugün için {len(s)}", f"☐ Görevler: bu hafta {len(t)} açık",
                "📧 E-postalar ve 📅 takvim: bağlayıcınız varsa asistanınız ekler (manana Skill'i, Adım 2)"]
+    r = recordatorios(hoy)
+    if r is not None:
+        lineas.insert(lineas.index(next(x for x in lineas if x.startswith("📧"))), f"⏰ Hatırlatmalar: bugün için {len(r)}")
     if faltan:
         lineas += ["", "Eksik: " + ", ".join(faltan) + " (clientes-privado/ içinde; şablonu plantillas/ klasöründen kopyalayın)."]
     if vencidos or pronto:
@@ -140,6 +154,9 @@ def armar(hoy):
         lineas += ["", "Takipler:"] + [f"- 📞 {x}" for x in s]
     if t:
         lineas += ["", "Görevler:"] + [f"- ☐ {x}" for x in t]
+    if r:
+        lineas += ["", "Hatırlatmalar:"] + [f"- ⏰ {x}" for x in r]
+    lineas += ["", PIE]
     resumen = (f"☀️ {DIAS[hoy.weekday()]} {hoy.strftime('%d/%m')}: {len(vencidos)} gecikmiş tahsilat, {len(pronto)} tanesinin vadesi bugün ya da yarın, "
                f"{len(s)} takip, {len(t)} görev. Ayrıntılar trabajos/manana-{hoy.isoformat()}.md içinde")
     return "\n".join(lineas), resumen, primero

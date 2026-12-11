@@ -1,5 +1,7 @@
 # Fiyatlarınızla, saatlerinizle ve konuşma tarzınızla cevap veren bir WhatsApp
 
+Bunu asistanınız yanınızdayken, adım adım yapmak için `/configurar-whatsapp` yazın: içe aktarılmaya hazır akışı da getirir.
+
 Üç seviye. 1. seviyeyle başlayın: yarım saat sürer ve tekrar eden mesajların %80'ini karşılar. 2. ve 3. seviyeler mesaj hacmi bunu gerektirdiğinde içindir.
 
 | Seviye | Ne yapar | Neye ihtiyaç duyar | Ne kadar sürer |

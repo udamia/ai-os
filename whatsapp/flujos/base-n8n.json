@@ -1,0 +1,1196 @@
+{
+ "name": "Cevap veren WhatsApp hesabım",
+ "nodes": [
+  {
+   "parameters": {
+    "content": "## 1 · Deneyin\n“Örneklerle dene” üzerinde **Çalıştır**’a tıklayın. Müşteri listenizi oluşturur; “Giden cevap” içinde her mesaja ne cevap vereceğini görürsünüz.",
+    "width": 560,
+    "height": 300,
+    "color": 5
+   },
+   "id": "f5812bdb-e94d-5cf6-a87f-7748760c241a",
+   "name": "Nota 1",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -620,
+    260
+   ]
+  },
+  {
+   "parameters": {},
+   "id": "f6a73512-6af0-53ab-8acd-c70f1c4e23f1",
+   "name": "Örneklerle dene",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    -580,
+    400
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "table",
+    "operation": "create",
+    "tableName": "WhatsApp müşterileri",
+    "columns": {
+     "column": [
+      {
+       "name": "cliente_id",
+       "type": "string"
+      },
+      {
+       "name": "nombre",
+       "type": "string"
+      },
+      {
+       "name": "telefono",
+       "type": "string"
+      },
+      {
+       "name": "primer_contacto",
+       "type": "date"
+      },
+      {
+       "name": "ultimo_contacto",
+       "type": "date"
+      },
+      {
+       "name": "tema",
+       "type": "string"
+      },
+      {
+       "name": "ultimo_mensaje",
+       "type": "string"
+      },
+      {
+       "name": "estado",
+       "type": "string"
+      },
+      {
+       "name": "bot_pausado_hasta",
+       "type": "string"
+      }
+     ]
+    },
+    "options": {
+     "createIfNotExists": true
+    }
+   },
+   "id": "e333f3c1-b680-5493-89ab-af8f3acdf9ed",
+   "name": "Müşteri listemi oluştur",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    -380,
+    400
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// WhatsApp’ınızın ne cevap verdiğini görmek için hayalî mesajlar. Size gelenlerle değiştirin.\nconst MENSAJES = __EJEMPLOS__;\nreturn MENSAJES.map((texto, i) => ({ json: {\n  es_prueba: true,\n  metadata: { phone_number_id: 'prueba' },\n  contacts: [{ profile: { name: `Örnek ${i + 1}` }, user_id: `XX.prueba${i + 1}` }],\n  messages: [{ id: `prueba-${i + 1}`, from_user_id: `XX.prueba${i + 1}`, type: 'text', text: { body: texto } }],\n} }));\n"
+   },
+   "id": "7d562afe-92c2-506c-a733-837c9d5bdf18",
+   "name": "Örnek mesajlar",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    -200,
+    400
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 2 · WhatsApp’ınız\nBurada WhatsApp kimlik bilgisini seçin (Meta uygulamanızın App ID ve App Secret bilgileri).",
+    "width": 560,
+    "height": 300,
+    "color": 4
+   },
+   "id": "665ab440-4396-5fc7-b7e9-99e421d4fde7",
+   "name": "Nota 2",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -620,
+    -60
+   ]
+  },
+  {
+   "parameters": {
+    "updates": [
+     "messages"
+    ],
+    "options": {}
+   },
+   "id": "39d7a3e3-213b-5a47-be0e-fb26820e6430",
+   "name": "Bir WhatsApp gelir",
+   "type": "n8n-nodes-base.whatsAppTrigger",
+   "typeVersion": 1,
+   "position": [
+    -380,
+    80
+   ],
+   "webhookId": "5cde32ed-c638-5ecb-ac8d-a0fe05a98428"
+  },
+  {
+   "parameters": {
+    "content": "## Neye karar verir\nMesajı okur, cevabı kartınızda arar ve karar verir: cevap vermek ya da size aktarmak.",
+    "width": 1300,
+    "height": 620,
+    "color": 7
+   },
+   "id": "bc8d3d60-2bdc-567e-9943-b3a7151f44f5",
+   "name": "Nota 3",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -20,
+    -60
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// KARTINIZ: WhatsApp’ınızın bildiği her şey burada. Asistanınız onu “akışımı kur” deyince hazırlar.\n// Fiyatlarınız değişirse bu metnin tamamını whatsapp/flujos/mi-ficha-para-pegar.txt dosyasındakiyle değiştirin\nconst FICHA = __FICHA__;\n\nreturn $input.all().map((item) => ({ json: { ...item.json, ficha: FICHA } }));\n"
+   },
+   "id": "7ccf9936-702f-56fe-bcb8-0ac3fb3cc70d",
+   "name": "Kartım",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    40,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// WhatsApp’ın gönderdiklerini alır ve her mesaj için bir satır bırakır. “İletildi” ve “okundu” bildirimleri geçmez.\nconst memoria = $getWorkflowStaticData('global');\nmemoria.vistos = memoria.vistos || [];\nconst salida = [];\nfor (const item of $input.all()) {\n  const v = item.json;\n  for (const m of v.messages || []) {\n    if (m.id && memoria.vistos.includes(m.id)) continue; // WhatsApp bazen aynı şeyi iki kez gönderir\n    if (m.id && !v.es_prueba) memoria.vistos = [...memoria.vistos, m.id].slice(-500);\n    const c = (v.contacts || []).find((x) => (m.from_user_id && x.user_id === m.from_user_id) || (m.from && x.wa_id === m.from)) || (v.contacts || [])[0] || {};\n    const boton = m.interactive && (m.interactive.button_reply || m.interactive.list_reply);\n    salida.push({ json: {\n      cliente_id: m.from_user_id || m.from,\n      telefono: m.from || '',\n      nombre: (c.profile && (c.profile.name || c.profile.username)) || 'Adsız',\n      tipo: m.type,\n      texto: (m.text && m.text.body) || (boton && boton.title) || (m.button && m.button.text) || '',\n      numero_id: (v.metadata && v.metadata.phone_number_id) || '',\n      es_prueba: v.es_prueba === true,\n    } });\n  }\n}\nreturn salida;\n"
+   },
+   "id": "a51c2947-3991-5a5a-ac81-dfcb438fdf4e",
+   "name": "Mesajı oku",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    220,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "row",
+    "operation": "get",
+    "dataTableId": {
+     "__rl": true,
+     "mode": "name",
+     "value": "WhatsApp müşterileri"
+    },
+    "matchType": "allConditions",
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "cliente_id",
+       "condition": "eq",
+       "keyValue": "={{ $json.cliente_id }}"
+      }
+     ]
+    },
+    "returnAll": true
+   },
+   "id": "d8753e2f-d130-5ae0-8198-4a924616c289",
+   "name": "Müşteriyi bul",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    400,
+    240
+   ],
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "jsCode": "// Her mesajla ne yapılacağına karar verir. Yalnızca kartınızda olanı cevaplar; gerisi size ulaşır.\nconst F = $('Kartım').first().json.ficha;\nconst filas = {};\nfor (const x of $('Müşteriyi bul').all()) if (x.json.cliente_id) filas[x.json.cliente_id] = x.json;\n\nconst limpiar = (t) => ' ' + String(t || '').toLowerCase().replace(/ı/g, 'i').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').normalize('NFC')\n  .replace(/[^\\p{L}\\p{N}]+/gu, ' ').trim() + ' ';\nconst tiene = (texto, palabra) => { const p = limpiar(palabra); return texto.includes(p) || (p.trim().length >= 4 && texto.includes(p.trimEnd())); };\nconst ahora = new Date();\n\nreturn $('Mesajı oku').all().map(({ json: m }, i) => {\n  const fila = filas[m.cliente_id] || {};\n  const nuevo = !fila.cliente_id;\n  const t = limpiar(m.texto);\n  const r = { ...m, tema: '', respuesta: '', avisar: false, urgente: false, pensar: false, motivo: '' };\n  const pausa = fila.bot_pausado_hasta && new Date(fila.bot_pausado_hasta) > ahora;\n\n  if (pausa) {\n    Object.assign(r, { tema: 'siz ilgileniyorsunuz', avisar: true, motivo: 'pausa' });\n  } else if (F.lista_roja.some((p) => tiene(t, p))) {\n    Object.assign(r, { tema: 'size, öncelikli', respuesta: F.reclamo, avisar: true, urgente: true });\n  } else if (!m.texto) {\n    Object.assign(r, { tema: 'ses, fotoğraf ya da başka', respuesta: F.no_se, avisar: true });\n  } else {\n    const temas = F.respuestas\n      .map((x, orden) => ({ ...x, orden, puntos: x.palabras.filter((p) => tiene(t, p)).reduce((s, p) => s + p.length, 0) }))\n      .filter((x) => x.puntos > 0).sort((a, b) => b.puntos - a.puntos).slice(0, 2).sort((a, b) => a.orden - b.orden);\n    const palabras = t.trim().split(' ').length;\n    const saludo = F.saludos.some((p) => tiene(t, p));\n    const gracias = F.gracias.some((p) => tiene(t, p));\n    if (temas.length) {\n      r.tema = temas.map((x) => x.tema).join(' + ');\n      r.respuesta = temas.map((x) => x.texto).join('\\n\\n');\n    } else if (gracias && palabras <= 6) {\n      Object.assign(r, { tema: 'teşekkür', respuesta: F.de_nada });\n    } else if (saludo && palabras <= 6) {\n      Object.assign(r, { tema: 'selamlama', respuesta: F.bienvenida });\n    } else if (F.usar_claude) {\n      Object.assign(r, { tema: 'Claude düşünüyor', pensar: true });\n    } else {\n      Object.assign(r, { tema: 'size', respuesta: F.no_se, avisar: true });\n    }\n  }\n  r.primer_contacto = fila.primer_contacto || ahora.toISOString();\n  r.es_nuevo = nuevo;\n  return { json: r, pairedItem: i };\n});\n"
+   },
+   "id": "391a1452-b985-52bc-8f99-0efd6b046f85",
+   "name": "Karar ver",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    580,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "b4132887-fad5-58d1-98b8-4f9864a15906",
+       "leftValue": "={{ $json.pensar }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "56c4be4d-42c6-5a2f-8950-71bdc5898801",
+   "name": "Claude düşünsün mü?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    760,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.anthropic.com/v1/messages",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "anthropicApi",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "anthropic-version",
+       "value": "2023-06-01"
+      }
+     ]
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ model: $('Kartım').first().json.ficha.modelo, max_tokens: 400, system: $('Kartım').first().json.ficha.lo_que_sabe, messages: [{ role: 'user', content: $json.texto }] }) }}",
+    "options": {
+     "timeout": 30000
+    }
+   },
+   "id": "f47a47e1-c93f-50ef-8dec-adfe237e62cd",
+   "name": "Claude yazılımına sor",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    940,
+    60
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "// Claude’un yazdığını gitmeden önce kontrol eder: kartınızda olmayan bir sayı geçiyorsa mesajı size aktarır.\nconst F = $('Kartım').first().json.ficha;\nconst pedidos = $('Claude düşünsün mü?').all(0);\nconst numeros = (t) => (String(t).match(/\\d[\\d.,:]*/g) || []).map((n) => n.replace(/\\D/g, '')).filter(Boolean);\nconst conocidos = new Set(numeros(F.lo_que_sabe));\n\nreturn $input.all().map((item, i) => {\n  const m = { ...pedidos[i].json };\n  const partes = item.json.content || [];\n  const texto = partes.filter((x) => x.type === 'text').map((x) => x.text).join('').trim();\n  const inventa = numeros(texto).some((n) => !conocidos.has(n));\n  if (!texto || /DERIVAR/.test(texto) || inventa || texto.length > 900) {\n    Object.assign(m, { tema: 'size', respuesta: F.no_se, avisar: true });\n  } else {\n    Object.assign(m, { respuesta: texto });\n  }\n  return { json: m, pairedItem: i };\n});\n"
+   },
+   "id": "458744cb-66ae-5d91-aefe-10f41f556fe4",
+   "name": "Yazdığını kontrol et",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1100,
+    60
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// WhatsApp’tan gidecekleri ve Telegram’dan size gelecekleri hazırlar.\nconst F = $('Kartım').first().json.ficha;\nconst h = (t) => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n\nreturn $input.all().map(({ json: m }, i) => {\n  const mirando = F.modo !== 'solo'; // “mirando”: müşteriye hiçbir şey gitmez, ne cevap vereceği size gösterilir\n  const destino = m.telefono ? { to: m.telefono } : { recipient: m.cliente_id };\n  const r = { ...m,\n    enviar: !!m.respuesta && !mirando && !m.es_prueba,\n    avisar: (m.avisar || mirando) && !m.es_prueba,\n    envio: { messaging_product: 'whatsapp', recipient_type: 'individual', ...destino, type: 'text', text: { body: m.respuesta } },\n    estado: m.avisar ? 'para responder' : 'contestado',\n    ahora: new Date().toISOString(),\n  };\n  const lineas = [`${m.urgente ? '🔴 Önce cevaplanacak' : '💬'} <b>${h(m.nombre)}</b> size yazdı:`,\n    m.texto ? `“${h(m.texto.slice(0, 900))}”` : `(size gönderdi: ${h(m.tipo)})`, ''];\n  if (m.motivo === 'pausa') lineas.push('Bu sohbetle siz ilgileniyorsunuz. Asistan devam etsin diye şöyle cevap verin: sen devam et');\n  else if (mirando) lineas.push(m.respuesta ? `👀 Ben olsam şöyle cevap verirdim: “${h(m.respuesta)}”` : '👀 Bunu size aktarırdım.');\n  else if (m.respuesta) lineas.push(`🤖 Şöyle cevap verdim: “${h(m.respuesta)}”`);\n  lineas.push('', '✍️ Cevap vermek için bu mesajı kaydırın ve cevabınızı yazın.', `Ref: ${h(m.cliente_id)}|${h(m.numero_id)}|${h(m.telefono)}`);\n  r.aviso = lineas.join('\\n');\n  delete r.ficha;\n  return { json: r, pairedItem: i };\n});\n"
+   },
+   "id": "124cb999-e9c4-54b1-b165-7559c7965019",
+   "name": "Giden cevap",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1100,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 3 · Sonra ne olur\nWhatsApp’tan cevap verir, Telegram’dan size haber verir ve kişiyi listenize yazar.",
+    "width": 820,
+    "height": 620,
+    "color": 3
+   },
+   "id": "cf2a0486-420d-5d8f-88dd-bf00a457695e",
+   "name": "Nota 4",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    1320,
+    -60
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "a25ce1ea-8380-5686-98cb-f028d92b1456",
+       "leftValue": "={{ !$json.es_prueba }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "f9199040-3ffb-58b3-9532-317d08171f94",
+   "name": "Gerçek bir mesaj mı?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1360,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "4d3c50aa-7c50-5e93-90b7-2fce932dadf0",
+       "leftValue": "={{ $json.enviar }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "5b61093d-4699-5feb-ba2b-1c9dd975afdc",
+   "name": "Cevap vereyim mi?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1560,
+    60
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "=https://graph.facebook.com/v27.0/{{ $json.numero_id }}/messages",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "whatsAppApi",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.envio) }}",
+    "options": {
+     "timeout": 20000
+    }
+   },
+   "id": "8ce12785-e505-5ed4-8f56-0cb57b702afd",
+   "name": "WhatsApp ile cevapla",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1760,
+    60
+   ],
+   "onError": "continueErrorOutput",
+   "retryOnFail": true,
+   "maxTries": 2
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "78edeab6-b263-52a2-869f-d522d8624ceb",
+       "leftValue": "={{ $json.avisar }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "57ebafe8-654d-5185-8bab-df4ebf1012cc",
+   "name": "Size haber vereyim mi?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1560,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "__CHAT__",
+    "text": "={{ $json.aviso }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML",
+     "disable_web_page_preview": true
+    }
+   },
+   "id": "5504d2c6-54b9-5083-a11c-03cb6f051c79",
+   "name": "Telegram ile haber ver",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    1760,
+    240
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "resource": "row",
+    "operation": "upsert",
+    "dataTableId": {
+     "__rl": true,
+     "mode": "name",
+     "value": "WhatsApp müşterileri"
+    },
+    "matchType": "allConditions",
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "cliente_id",
+       "condition": "eq",
+       "keyValue": "={{ $json.cliente_id }}"
+      }
+     ]
+    },
+    "columns": {
+     "mappingMode": "defineBelow",
+     "value": {
+      "cliente_id": "={{ $json.cliente_id }}",
+      "nombre": "={{ $json.nombre }}",
+      "telefono": "={{ $json.telefono }}",
+      "primer_contacto": "={{ $json.primer_contacto }}",
+      "ultimo_contacto": "={{ $json.ahora }}",
+      "tema": "={{ $json.tema }}",
+      "ultimo_mensaje": "={{ ($json.texto || '').slice(0, 300) }}",
+      "estado": "={{ $json.estado }}"
+     },
+     "matchingColumns": [],
+     "schema": [
+      {
+       "id": "cliente_id",
+       "displayName": "cliente_id",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "nombre",
+       "displayName": "nombre",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "telefono",
+       "displayName": "telefono",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "primer_contacto",
+       "displayName": "primer_contacto",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "dateTime",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "ultimo_contacto",
+       "displayName": "ultimo_contacto",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "dateTime",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "tema",
+       "displayName": "tema",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "ultimo_mensaje",
+       "displayName": "ultimo_mensaje",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "estado",
+       "displayName": "estado",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      }
+     ],
+     "attemptToConvertTypes": false,
+     "convertFieldsToString": false
+    },
+    "options": {}
+   },
+   "id": "de863428-0da4-53e8-937b-26931ca2a18f",
+   "name": "Müşteriyi not et",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    1560,
+    420
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "__CHAT__",
+    "text": "=Cevabı şu kişiye gönderemedim: {{ $('Giden cevap').first().json.nombre }}. WhatsApp’ın açıklaması: {{ ($json.error && ($json.error.message || $json.error.description) || 'ayrıntı yok').toString().replace(/[<>&]/g, ' ').slice(0, 300) }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML",
+     "disable_web_page_preview": true
+    }
+   },
+   "id": "3357789c-6d84-5c97-b257-7cb9488c6fa6",
+   "name": "Gitmediğini haber ver",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    1960,
+    160
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "content": "## 4 · Siz cevap verirsiniz\nTelegram’da kişinin mesajını kaydırıp yazarsınız, ona WhatsApp’tan ulaşır. Burada botunuzun kimlik bilgisini seçin.",
+    "width": 1760,
+    "height": 420,
+    "color": 6
+   },
+   "id": "d56a4079-daae-5099-aca3-4f325c49fb05",
+   "name": "Nota 5",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -620,
+    600
+   ]
+  },
+  {
+   "parameters": {
+    "updates": [
+     "message"
+    ],
+    "additionalFields": {}
+   },
+   "id": "5e783420-b01f-5fb8-a224-27b84446e31e",
+   "name": "Telegram üzerinden cevabınız",
+   "type": "n8n-nodes-base.telegramTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    -380,
+    760
+   ],
+   "webhookId": "c1a13833-2fb6-5c94-b23e-201954bc77d0"
+  },
+  {
+   "parameters": {
+    "jsCode": "// Telegram’da verdiğiniz cevabı okur ve WhatsApp için hazırlar. Yalnızca sizi dinler.\nconst DUENIO = '__CHAT__';\nconst PAUSA_HORAS = __PAUSA__;\nconst salida = [];\nfor (const { json } of $input.all()) {\n  const m = json.message || {};\n  if (String((m.chat || {}).id) !== DUENIO || String((m.from || {}).id) !== DUENIO) continue;\n  const texto = (m.text || '').trim();\n  const ref = /Ref: ([^|\\s]+)\\|(\\d*)\\|(\\d*)/.exec((m.reply_to_message || {}).text || '');\n  if (!ref || !texto) {\n    salida.push({ json: { hacer: 'decir', aviso: 'Birine cevap vermek için o kişinin mesajını kaydırın ve cevabınızı metin olarak yazın.' } });\n    continue;\n  }\n  const [, cliente_id, numero_id, telefono] = ref;\n  if (/^sen devam et\\W*$/i.test(texto)) {\n    salida.push({ json: { hacer: 'reanudar', cliente_id, pausa: '', estado: 'contestado', aviso: '🤖 Tamam, bu kişiyle ben devam ediyorum.' } });\n    continue;\n  }\n  const destino = telefono ? { to: telefono } : { recipient: cliente_id };\n  salida.push({ json: { hacer: 'mandar', cliente_id, numero_id, telefono,\n    envio: { messaging_product: 'whatsapp', recipient_type: 'individual', ...destino, type: 'text', text: { body: texto } },\n    pausa: new Date(Date.now() + PAUSA_HORAS * 3600000).toISOString(), estado: 'contestado',\n    aviso: `✅ Gönderildi. Bu sohbeti sizinle birlikte izlemeye devam ediyorum: yazacağı bir sonraki mesaj size burada ulaşır.` } });\n}\nreturn salida;\n"
+   },
+   "id": "e86ed99e-1d2e-58ae-ada8-4afdc2c1e292",
+   "name": "Cevabımı oku",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    -180,
+    760
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "a3a0c6a1-0d30-5853-82d6-adabae578f09",
+       "leftValue": "={{ $json.hacer === 'mandar' }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "b0c3c865-bb5e-5a36-8419-c956e35b214c",
+   "name": "Gönderilecek mi?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    20,
+    760
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "=https://graph.facebook.com/v27.0/{{ $json.numero_id }}/messages",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "whatsAppApi",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.envio) }}",
+    "options": {
+     "timeout": 20000
+    }
+   },
+   "id": "9767bff4-1e8c-51bb-ab90-e32dd5ba28b9",
+   "name": "Cevabımı gönder",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    240,
+    680
+   ],
+   "onError": "continueErrorOutput",
+   "retryOnFail": true,
+   "maxTries": 2
+  },
+  {
+   "parameters": {
+    "jsCode": "// WhatsApp kabul ettiğine göre, yazdığınız metni geri getirir.\nreturn $input.all().map((_, i) => ({ json: $('Gönderilecek mi?').all(0)[i].json }));\n"
+   },
+   "id": "79f9b81f-ccd2-5db0-a7ee-4177919ce2d0",
+   "name": "Başarılı oldu",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    440,
+    620
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "cb815cc6-bff1-5329-9f2c-1f97a38cb4a3",
+       "leftValue": "={{ $json.hacer !== 'decir' }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "f7a68aec-93d2-504d-9f85-4c6896996f16",
+   "name": "Cevaplayan değişiyor mu?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    660,
+    760
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "row",
+    "operation": "upsert",
+    "dataTableId": {
+     "__rl": true,
+     "mode": "name",
+     "value": "WhatsApp müşterileri"
+    },
+    "matchType": "allConditions",
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "cliente_id",
+       "condition": "eq",
+       "keyValue": "={{ $json.cliente_id }}"
+      }
+     ]
+    },
+    "columns": {
+     "mappingMode": "defineBelow",
+     "value": {
+      "cliente_id": "={{ $json.cliente_id }}",
+      "bot_pausado_hasta": "={{ $json.pausa }}",
+      "estado": "={{ $json.estado }}"
+     },
+     "matchingColumns": [],
+     "schema": [
+      {
+       "id": "cliente_id",
+       "displayName": "cliente_id",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "bot_pausado_hasta",
+       "displayName": "bot_pausado_hasta",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "estado",
+       "displayName": "estado",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      }
+     ],
+     "attemptToConvertTypes": false,
+     "convertFieldsToString": false
+    },
+    "options": {}
+   },
+   "id": "342ba08e-7c0d-55d1-860a-fe6b1c06d7d3",
+   "name": "Cevaplayanı not et",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    880,
+    840
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "__CHAT__",
+    "text": "={{ $json.aviso }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML",
+     "disable_web_page_preview": true
+    }
+   },
+   "id": "14ebf002-1143-5903-9b2b-0755cfbc12d9",
+   "name": "Size onay gönder",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    880,
+    680
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "__CHAT__",
+    "text": "=Bu mesaj gitmedi. WhatsApp, kişinin son mesajından sonraki 24 saat içinde cevap vermeye izin verir.{{ $('Gönderilecek mi?').first().json.telefono ? ' Ona telefonunuzdan yazın: https://wa.me/' + $('Gönderilecek mi?').first().json.telefono : '' }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML",
+     "disable_web_page_preview": true
+    }
+   },
+   "id": "0ee32d0b-39ac-57cd-a405-2aabceddf8ea",
+   "name": "Gitmediğini söyle",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    440,
+    820
+   ],
+   "onError": "continueRegularOutput"
+  }
+ ],
+ "connections": {
+  "Örneklerle dene": {
+   "main": [
+    [
+     {
+      "node": "Müşteri listemi oluştur",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Müşteri listemi oluştur": {
+   "main": [
+    [
+     {
+      "node": "Örnek mesajlar",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Örnek mesajlar": {
+   "main": [
+    [
+     {
+      "node": "Kartım",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Bir WhatsApp gelir": {
+   "main": [
+    [
+     {
+      "node": "Kartım",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Kartım": {
+   "main": [
+    [
+     {
+      "node": "Mesajı oku",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Mesajı oku": {
+   "main": [
+    [
+     {
+      "node": "Müşteriyi bul",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Müşteriyi bul": {
+   "main": [
+    [
+     {
+      "node": "Karar ver",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Karar ver": {
+   "main": [
+    [
+     {
+      "node": "Claude düşünsün mü?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claude düşünsün mü?": {
+   "main": [
+    [
+     {
+      "node": "Claude yazılımına sor",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Giden cevap",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claude yazılımına sor": {
+   "main": [
+    [
+     {
+      "node": "Yazdığını kontrol et",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Yazdığını kontrol et": {
+   "main": [
+    [
+     {
+      "node": "Giden cevap",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Giden cevap": {
+   "main": [
+    [
+     {
+      "node": "Gerçek bir mesaj mı?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Gerçek bir mesaj mı?": {
+   "main": [
+    [
+     {
+      "node": "Cevap vereyim mi?",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Size haber vereyim mi?",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Müşteriyi not et",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Cevap vereyim mi?": {
+   "main": [
+    [
+     {
+      "node": "WhatsApp ile cevapla",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "WhatsApp ile cevapla": {
+   "main": [
+    [],
+    [
+     {
+      "node": "Gitmediğini haber ver",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Size haber vereyim mi?": {
+   "main": [
+    [
+     {
+      "node": "Telegram ile haber ver",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Telegram üzerinden cevabınız": {
+   "main": [
+    [
+     {
+      "node": "Cevabımı oku",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Cevabımı oku": {
+   "main": [
+    [
+     {
+      "node": "Gönderilecek mi?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Gönderilecek mi?": {
+   "main": [
+    [
+     {
+      "node": "Cevabımı gönder",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Cevaplayan değişiyor mu?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Cevabımı gönder": {
+   "main": [
+    [
+     {
+      "node": "Başarılı oldu",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Gitmediğini söyle",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Başarılı oldu": {
+   "main": [
+    [
+     {
+      "node": "Cevaplayan değişiyor mu?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Cevaplayan değişiyor mu?": {
+   "main": [
+    [
+     {
+      "node": "Cevaplayanı not et",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Size onay gönder",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Size onay gönder",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "pinData": {}
+}

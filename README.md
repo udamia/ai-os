@@ -147,6 +147,42 @@ python herramientas/revisar_repo.py
 
 ---
 
+## Daha ileri gitmek istediğinizde
+
+İkinci Beyniniz 4 adımla zaten çalışıyor. İstediğiniz zaman için elinizin altında daha fazlası da var. Şunu yazın:
+
+```
+/ver-opciones
+```
+
+Her olanağı; size ne kazandırdığı, bir örnek ve ne yazacağınızla birlikte görürsünüz. Klasörünüzdeki **`opciones.html`** dosyasında da var: çift tıkla açılır.
+
+| Şuna sahip olmak için… | Yazın |
+|---|---|
+| Yayında olan satış sayfanız | `/configurar-pagina` |
+| Sizin fiyatlarınızla cevap veren WhatsApp'ınız | `/configurar-whatsapp` |
+| Telefondan ulaştığınız, Telegram'daki asistanınız | `/configurar-telegram` |
+| Instagram'ınız: gönderiyi görürsünüz, evet dersiniz, yayınlanır | `/configurar-instagram` |
+| Ödeme, telefon görüşmesi ve son tarih hatırlatmaları | `/configurar-recordatorios` |
+| Sabah bildiriminde e-postanız ve takviminiz | `/configurar-correo` |
+| İşi hazır bırakan ajanlar | `/configurar-agentes` |
+| Her konu için bir asistan | `/configurar-asistentes` |
+| Telefondaki Claude uygulaması, bağlı halde | `/configurar-celular` |
+| Klasörünüzün özel bir kopyası | `/configurar-copia` |
+| Satıştaki kitabınız ya da rehberiniz | `/configurar-producto` |
+| WhatsApp ve Instagram için Meta uygulamanız | `/configurar-meta` |
+| VS Code'da aynı anda birkaç iş | `/configurar-experto` |
+
+Asistanınız sizinle birlikte, adım adım ilerler. Codex'te `$` ile: `$configurar-telegram`.
+
+**Klasörünüzün son sürümünü getirmek için** ona şunu söyleyin: “beynimi güncelle”. Bilgileriniz olduğu gibi kalır. Asistanınız bunu bilmiyorsa ona şunu yapıştırın:
+
+```
+https://raw.githubusercontent.com/udamia/ai-os/tr/herramientas/actualizar.py dosyasını beynimin herramientas klasörüne indir, python herramientas/actualizar.py çalıştır, ne getirdiğini bana anlat ve onayımla --hacer ekleyerek yeniden çalıştır.
+```
+
+---
+
 ## Bir şey çalışmazsa
 
 | Şu olursa… | Şunu deneyin |

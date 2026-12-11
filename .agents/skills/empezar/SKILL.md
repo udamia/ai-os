@@ -86,6 +86,7 @@ Bunu göster ve kabul ettiği her şeyi, birer birer yap:
 1. Neyin kurulduğunu ve neyin hâlâ [köşeli parantez] ile beklediğini 8 satırda göster.
 2. `decisiones/registro.md` dosyasına bir satır eklemeyi öner: “[tarih] · Asistan kuruldu · meslek X, öncelikler Y”.
 3. Nasıl deneyeceğini söyle: “Kapatıp yeniden açın. Şunu yazın: Nasıl gidiyoruz? Sonra şunu deneyin: [hizmet 1] için yeni bir müşteriye teklif hazırla.”
+   Altında `python herramientas/opciones.py` çalıştır ve üstünde şu satırla kartları göster: “Her şey kullanıma hazır. İstediğiniz zaman için elinizin altında bunlar var. /ver-opciones yazarak her zaman görebilirsiniz.” Hangisini istediğini sorma: kurulum burada biter.
 4. Claude Code'daysa hatırlat: ilk haftalarda Manual ya da Plan modunu kullansın ve GitHub'a yüklemeden önce `python herramientas/revisar_repo.py`.
 
 ## Bu Skill'in yapmadıkları

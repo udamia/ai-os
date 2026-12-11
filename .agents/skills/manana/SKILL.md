@@ -21,6 +21,7 @@ python herramientas/aviso_manana.py
 - 🟡 Vadesi bugün ya da yarın olanlar.
 - 📞 `fecha_proximo` tarihi bugün ya da daha önce olan takipler.
 - ☐ Bu hafta vadesi gelen açık görevler.
+- ⏰ Kaydettiyse bugünün hatırlatmaları (`/configurar-recordatorios`).
 
 Üç dosyadan biri eksikse betik bunu söyler: şablonu gösterdiği adla `plantillas/` klasöründen kopyala (`empezar` Skill'inde, Adım 3'te yazıyor). Boşluğu doldurmak için veri uydurma.
 
@@ -54,6 +55,8 @@ Sabit biçim, sohbette ve `trabajos/manana-YYYY-MM-DD.md` içine kaydedilmiş ol
 
 İncelemeniz için hazır taslaklar: [N, trabajos/borradores/ içinde]
 ```
+
+En altta, her zaman, betiğin getirdiği satır: “Ekleyebileceğiniz her şeyi görmek için /ver-opciones yazın.”
 
 Altında bloklara göre ayrıntı, her kalem için bir satır. Toplamda en fazla 25 satır: daha fazlası varsa grupla (“ve [tutar] altında 6 tahsilat daha”).
 

@@ -1,5 +1,7 @@
 # Telegram: telefonunuzdan beyninizle konuşun
 
+Bunu asistanınız yanınızdayken, adım adım yapmak için `/configurar-telegram` yazın.
+
 İki yol var. Birincisiyle başlayın.
 
 | | Ne için | Neye ihtiyaç duyar |

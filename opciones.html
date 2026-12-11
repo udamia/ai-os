@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>İkinci Beyniniz · Seçenekler</title><style>
+:root{--fondo:#f6f4ef;--ficha:#fff;--tinta:#1f2328;--suave:#5b6470;--linea:#e3dfd6;--verde:#0f7a5a;--verdef:#e4f3ed}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--tinta);font:20px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:40px 20px 60px}h1{font-size:38px;line-height:1.15;margin:0 0 10px}
+.guia{font-size:22px;color:var(--suave);margin:0 0 30px;max-width:44em}
+.fichas{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.ficha{background:var(--ficha);border:1px solid var(--linea);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.ficha h2{font-size:26px;line-height:1.2;margin:0 0 10px}.ficha h2 span{margin-right:8px}.ficha p{margin:0 0 12px}
+.ej{color:var(--suave);font-size:18px}.datos{margin-top:auto!important;color:var(--suave);font-size:17px}
+.escribi{background:var(--verdef);border-radius:12px;padding:12px 16px;margin:0!important;font-size:17px}
+.escribi b{display:block;color:var(--verde);font-size:21px;overflow-wrap:anywhere}
+h2.sub{font-size:28px;margin:44px 0 16px}.listas{display:grid;gap:12px 20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));margin:0;padding:0;list-style:none}
+.listas li{background:var(--ficha);border:1px solid var(--linea);border-radius:12px;padding:12px 18px}.listas b{display:block;color:var(--verde)}.pie{margin-top:32px;color:var(--suave)}
+</style></head><body><main>
+<h1>İkinci Beyniniz</h1>
+<p class="guia">Bunların hepsi elinizin altında. Claude’u <b>mi-cerebro</b> klasörünüzde açın, kartta yazanı başındaki eğik çizgiyle birlikte kopyalayın; asistanınız bunu sizinle adım adım yapar.</p>
+<div class="fichas">
+<section class="ficha"><h2><span>🏠</span>Satış sayfası</h2><p>Yaptıklarınız, fiyatlarınız ve WhatsApp&#x27;ınızı açan bir düğmeyle size ait bir sayfa.</p><p class="ej">Örneğin: Biri bilgi ister: tek bir bağlantı gönderirsiniz.</p><p class="datos">Bir öğleden sonra · Kolay</p><p class="escribi">Ayarlamak için şunu yazın:<b>/configurar-pagina</b></p></section>
+<section class="ficha"><h2><span>💬</span>WhatsApp</h2><p>WhatsApp&#x27;ınız fiyatları, saatleri ve size hep sorulanları sizin sözlerinizle cevaplar.</p><p class="ej">Örneğin: Gece ne kadar olduğunu sorarlar, cevap çoktan gitmiştir.</p><p class="datos">Yarım saat ya da biraz fazlası · Kolay</p><p class="escribi">Ayarlamak için şunu yazın:<b>/configurar-whatsapp</b></p></section>
+<section class="ficha"><h2><span>📱</span>Telegram</h2><p>Nerede olursanız olun, asistanınıza telefondan yazarsınız.</p><p class="ej">Örneğin: Yoldayken: “Bana kimin borcu var?”.</p><p class="datos">Yarım saat ya da biraz fazlası · Orta</p><p class="escribi">Ayarlamak için şunu yazın:<b>/configurar-telegram</b></p></section>
+<section class="ficha"><h2><span>📸</span>Instagram</h2><p>Gönderiyi hazırlar, size gösterir ve evet dediğinizde yayınlar.</p><p class="ej">Örneğin: Bugünkü işin fotoğrafı, metniyle birlikte, çoktan yayında.</p><p class="datos">Yarım saat ya da biraz fazlası · Orta</p><p class="escribi">Ayarlamak için şunu yazın:<b>/configurar-instagram</b></p></section>
+<section class="ficha"><h2><span>⏰</span>Hatırlatmalar</h2><p>Ödemeleri, telefon görüşmelerini ve son tarihleri size zamanında bildirir.</p><p class="ej">Örneğin: “Ayın 10&#x27;unda kirayı ödemeyi hatırlat”.</p><p class="datos">Birkaç dakika · Kolay</p><p class="escribi">Ayarlamak için şunu yazın:<b>/configurar-recordatorios</b></p></section>
+<section class="ficha"><h2><span>📧</span>E-posta ve takvim</h2><p>E-postanıza ve takviminize bakar; her sabah neye cevap vereceğinizi ve kiminle görüşeceğinizi söyler.</p><p class="ej">Örneğin: “Bugün saat 10&#x27;da Merve ile randevunuz ve cevaplanmamış bir e-postanız var”.</p><p class="datos">Birkaç dakika · Kolay</p><p class="escribi">Ayarlamak için şunu yazın:<b>/configurar-correo</b></p></section>
+<section class="ficha"><h2><span>🤖</span>Ajanlar</h2><p>Seçtiğiniz günde bir işi kendi başlarına yapar ve onaylamanız için hazır bırakırlar.</p><p class="ej">Örneğin: Her pazartesi, kimsenin cevap vermediği tekliflerin listesi.</p><p class="datos">Yarım saat ya da biraz fazlası · Orta</p><p class="escribi">Ayarlamak için şunu yazın:<b>/configurar-agentes</b></p></section>
+<section class="ficha"><h2><span>🧑‍💼</span>Asistanlar</h2><p>Her konu için bir yardımcı: e-postalar, satış, resmî işler, haftanın menüsü, seyahatler.</p><p class="ej">Örneğin: Bankadan gelen tuhaf bir mesajı gösterirsiniz, dolandırıcılık olup olmadığını anlamanıza yardım eder.</p><p class="datos">Birkaç dakika · Kolay</p><p class="escribi">Ayarlamak için şunu yazın:<b>/configurar-asistentes</b></p></section>
+<section class="ficha"><h2><span>🤳</span>Telefonunuz</h2><p>Asistanınızın bilgisayarda yaptıklarını Claude uygulamasından izlersiniz.</p><p class="ej">Örneğin: Bir faturanın fotoğrafını gönderirsiniz, o da kaydeder.</p><p class="datos">Birkaç dakika · Kolay</p><p class="escribi">Ayarlamak için şunu yazın:<b>/configurar-celular</b></p></section>
+<section class="ficha"><h2><span>💾</span>Yedek kopya</h2><p>Klasörünüzü yalnızca size ait, özel bir yerde saklar.</p><p class="ej">Örneğin: Bilgisayar değiştirirsiniz, asistanınız sizi tanımaya devam eder.</p><p class="datos">Yarım saat ya da biraz fazlası · Orta</p><p class="escribi">Ayarlamak için şunu yazın:<b>/configurar-copia</b></p></section>
+<section class="ficha"><h2><span>📘</span>Dijital ürün satmak</h2><p>Fikrinizden satıştaki bir kitaba ya da rehbere: içerik, kapak, sayfa ve lansman.</p><p class="ej">Örneğin: Her gün anlattıklarınız, satılacak bir rehberde derli toplu.</p><p class="datos">Birkaç öğleden sonra · İleri</p><p class="escribi">Ayarlamak için şunu yazın:<b>/configurar-producto</b></p></section>
+<section class="ficha"><h2><span>🔑</span>Meta uygulaması</h2><p>WhatsApp&#x27;ınızı ve Instagram&#x27;ınızı asistanınıza bağlar. Bir kez kurarsınız, ikisinde de işe yarar.</p><p class="ej">Örneğin: Bununla WhatsApp&#x27;ınız gece gündüz kendi kendine cevap verir.</p><p class="datos">Bir öğleden sonra · İleri</p><p class="escribi">Ayarlamak için şunu yazın:<b>/configurar-meta</b></p></section>
+<section class="ficha"><h2><span>🖥️</span>Uzman modu</h2><p>Aynı klasörünüz VS Code&#x27;da: birden çok işi aynı anda yürütmek için tek ekran.</p><p class="ej">Örneğin: Bir teklif hazırlarken başka bir sekmede sayfanızı yazar.</p><p class="datos">Yarım saat ya da biraz fazlası · İleri</p><p class="escribi">Ayarlamak için şunu yazın:<b>/configurar-experto</b></p></section>
+</div>
+<h2 class="sub">Kullanıma hazır</h2>
+<ul class="listas">
+<li>Bugün ne yapmam gerekiyor<b>/manana</b></li>
+<li>Bir teklif<b>/presupuesto-rapido</b></li>
+<li>Kasa ve tahsilat<b>/profit-y-caja</b></li>
+<li>Haftanın planı<b>/resumen-semanal</b></li>
+<li>Ay sonu kapanışı<b>/cierre-del-mes</b></li>
+<li>Değerlendirmeler ve yorumlar<b>/comentarios-y-dms</b></li>
+<li>Şikâyetler<b>/reclamos-y-devoluciones</b></li>
+<li>Gönderiler<b>/contenido-organico</b></li>
+<li>Bugünün işini kaydetmek<b>/ordenar</b></li>
+</ul>
+<p class="pie">Bu listeyi sohbetten görmek için şunu yazın: <b>/ver-opciones</b></p>
+</main></body></html>
