@@ -32,7 +32,7 @@
    "parameters": {
     "resource": "table",
     "operation": "create",
-    "tableName": "Πελάτες WhatsApp",
+    "tableName": "WhatsApp πελάτες",
     "columns": {
      "column": [
       {
@@ -181,7 +181,7 @@
     "dataTableId": {
      "__rl": true,
      "mode": "name",
-     "value": "Πελάτες WhatsApp"
+     "value": "WhatsApp πελάτες"
     },
     "matchType": "allConditions",
     "filters": {
@@ -486,7 +486,7 @@
     "dataTableId": {
      "__rl": true,
      "mode": "name",
-     "value": "Πελάτες WhatsApp"
+     "value": "WhatsApp πελάτες"
     },
     "matchType": "allConditions",
     "filters": {
@@ -790,7 +790,7 @@
     "dataTableId": {
      "__rl": true,
      "mode": "name",
-     "value": "Πελάτες WhatsApp"
+     "value": "WhatsApp πελάτες"
     },
     "matchType": "allConditions",
     "filters": {

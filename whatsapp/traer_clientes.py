@@ -4,7 +4,7 @@
     python whatsapp/traer_clientes.py <αρχείο.csv>          τα προσθέτει στο clientes-privado/seguimiento.csv
     python whatsapp/traer_clientes.py <αρχείο.csv> --ver    δείχνει τι θα πρόσθετε, χωρίς να αλλάξει τίποτα
 
-Το αρχείο βγαίνει από το n8n: Data tables > Πελάτες WhatsApp > ⋯ > Download CSV.
+Το αρχείο βγαίνει από το n8n: Data tables > WhatsApp πελάτες > ⋯ > Download CSV.
 Σε όποιον είναι ήδη στη λίστα σας ανανεώνει την ημερομηνία και τίποτα άλλο. Κρατά αντίγραφο πριν γράψει.
 Χρησιμοποιεί μόνο ό,τι έχει η Python: δεν χρειάζεται να εγκαταστήσετε τίποτα.
 """
@@ -47,7 +47,7 @@ def main(args):
         return 1
     personas, columnas = leer(origen)
     if "cliente_id" not in columnas:
-        print("Αυτό το αρχείο δεν είναι του n8n. Κατεβάστε το από το Data tables > Πελάτες WhatsApp > Download CSV.")
+        print("Αυτό το αρχείο δεν είναι του n8n. Κατεβάστε το από το Data tables > WhatsApp πελάτες > Download CSV.")
         return 1
     actuales, cols = leer(SEGUIMIENTO) if SEGUIMIENTO.exists() else ([], COLUMNAS)
     cols = cols + [c for c in COLUMNAS if c not in cols]
