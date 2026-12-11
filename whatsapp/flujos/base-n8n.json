@@ -1,0 +1,1196 @@
+{
+ "name": "Můj WhatsApp, který odpovídá",
+ "nodes": [
+  {
+   "parameters": {
+    "content": "## 1 · Vyzkoušet\nKlikněte na **Spustit** u „Vyzkoušet na příkladech“. Vytvoří váš seznam zákazníků a v bloku „Co odejde“ uvidíte, co by na každou zprávu odpověděl.",
+    "width": 560,
+    "height": 300,
+    "color": 5
+   },
+   "id": "f5812bdb-e94d-5cf6-a87f-7748760c241a",
+   "name": "Nota 1",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -620,
+    260
+   ]
+  },
+  {
+   "parameters": {},
+   "id": "f6a73512-6af0-53ab-8acd-c70f1c4e23f1",
+   "name": "Vyzkoušet na příkladech",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    -580,
+    400
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "table",
+    "operation": "create",
+    "tableName": "Zákazníci z WhatsAppu",
+    "columns": {
+     "column": [
+      {
+       "name": "cliente_id",
+       "type": "string"
+      },
+      {
+       "name": "nombre",
+       "type": "string"
+      },
+      {
+       "name": "telefono",
+       "type": "string"
+      },
+      {
+       "name": "primer_contacto",
+       "type": "date"
+      },
+      {
+       "name": "ultimo_contacto",
+       "type": "date"
+      },
+      {
+       "name": "tema",
+       "type": "string"
+      },
+      {
+       "name": "ultimo_mensaje",
+       "type": "string"
+      },
+      {
+       "name": "estado",
+       "type": "string"
+      },
+      {
+       "name": "bot_pausado_hasta",
+       "type": "string"
+      }
+     ]
+    },
+    "options": {
+     "createIfNotExists": true
+    }
+   },
+   "id": "e333f3c1-b680-5493-89ab-af8f3acdf9ed",
+   "name": "Vytvořit můj seznam zákazníků",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    -380,
+    400
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// Vymyšlené zprávy, abyste viděli, co váš WhatsApp odpoví. Vyměňte je za ty, které chodí vám.\nconst MENSAJES = __EJEMPLOS__;\nreturn MENSAJES.map((texto, i) => ({ json: {\n  es_prueba: true,\n  metadata: { phone_number_id: 'prueba' },\n  contacts: [{ profile: { name: `Příklad ${i + 1}` }, user_id: `XX.prueba${i + 1}` }],\n  messages: [{ id: `prueba-${i + 1}`, from_user_id: `XX.prueba${i + 1}`, type: 'text', text: { body: texto } }],\n} }));\n"
+   },
+   "id": "7d562afe-92c2-506c-a733-837c9d5bdf18",
+   "name": "Ukázkové zprávy",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    -200,
+    400
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 2 · Váš WhatsApp\nVyberte tady přihlašovací údaje pro WhatsApp (App ID a App Secret vaší aplikace Meta).",
+    "width": 560,
+    "height": 300,
+    "color": 4
+   },
+   "id": "665ab440-4396-5fc7-b7e9-99e421d4fde7",
+   "name": "Nota 2",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -620,
+    -60
+   ]
+  },
+  {
+   "parameters": {
+    "updates": [
+     "messages"
+    ],
+    "options": {}
+   },
+   "id": "39d7a3e3-213b-5a47-be0e-fb26820e6430",
+   "name": "Přijde WhatsApp",
+   "type": "n8n-nodes-base.whatsAppTrigger",
+   "typeVersion": 1,
+   "position": [
+    -380,
+    80
+   ],
+   "webhookId": "5cde32ed-c638-5ecb-ac8d-a0fe05a98428"
+  },
+  {
+   "parameters": {
+    "content": "## Co rozhoduje\nPřečte zprávu, hledá odpověď na vaší kartě a rozhodne: odpovědět, nebo předat vám.",
+    "width": 1300,
+    "height": 620,
+    "color": 7
+   },
+   "id": "bc8d3d60-2bdc-567e-9943-b3a7151f44f5",
+   "name": "Nota 3",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -20,
+    -60
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// VAŠE KARTA: tady je všechno, co váš WhatsApp ví. Připraví ji asistent, když řeknete „sestav mi tok“.\n// Když se změní ceny, nahraďte celý tento text tím z whatsapp/flujos/mi-ficha-para-pegar.txt\nconst FICHA = __FICHA__;\n\nreturn $input.all().map((item) => ({ json: { ...item.json, ficha: FICHA } }));\n"
+   },
+   "id": "7ccf9936-702f-56fe-bcb8-0ac3fb3cc70d",
+   "name": "Moje karta",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    40,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// Vezme, co pošle WhatsApp, a nechá jeden řádek na zprávu. Oznámení „doručeno“ a „přečteno“ neprojdou.\nconst memoria = $getWorkflowStaticData('global');\nmemoria.vistos = memoria.vistos || [];\nconst salida = [];\nfor (const item of $input.all()) {\n  const v = item.json;\n  for (const m of v.messages || []) {\n    if (m.id && memoria.vistos.includes(m.id)) continue; // WhatsApp někdy pošle totéž dvakrát\n    if (m.id && !v.es_prueba) memoria.vistos = [...memoria.vistos, m.id].slice(-500);\n    const c = (v.contacts || []).find((x) => (m.from_user_id && x.user_id === m.from_user_id) || (m.from && x.wa_id === m.from)) || (v.contacts || [])[0] || {};\n    const boton = m.interactive && (m.interactive.button_reply || m.interactive.list_reply);\n    salida.push({ json: {\n      cliente_id: m.from_user_id || m.from,\n      telefono: m.from || '',\n      nombre: (c.profile && (c.profile.name || c.profile.username)) || 'Beze jména',\n      tipo: m.type,\n      texto: (m.text && m.text.body) || (boton && boton.title) || (m.button && m.button.text) || '',\n      numero_id: (v.metadata && v.metadata.phone_number_id) || '',\n      es_prueba: v.es_prueba === true,\n    } });\n  }\n}\nreturn salida;\n"
+   },
+   "id": "a51c2947-3991-5a5a-ac81-dfcb438fdf4e",
+   "name": "Přečíst zprávu",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    220,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "row",
+    "operation": "get",
+    "dataTableId": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Zákazníci z WhatsAppu"
+    },
+    "matchType": "allConditions",
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "cliente_id",
+       "condition": "eq",
+       "keyValue": "={{ $json.cliente_id }}"
+      }
+     ]
+    },
+    "returnAll": true
+   },
+   "id": "d8753e2f-d130-5ae0-8198-4a924616c289",
+   "name": "Najít zákazníka",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    400,
+    240
+   ],
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "jsCode": "// Rozhodne, co s každou zprávou. Odpovídá jen na to, co je na vaší kartě; zbytek přijde vám.\nconst F = $('Moje karta').first().json.ficha;\nconst filas = {};\nfor (const x of $('Najít zákazníka').all()) if (x.json.cliente_id) filas[x.json.cliente_id] = x.json;\n\nconst limpiar = (t) => ' ' + String(t || '').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '')\n  .replace(/[^a-z0-9ñ]+/g, ' ').trim() + ' ';\nconst tiene = (texto, palabra) => { const p = limpiar(palabra); return texto.includes(p) || (p.trim().length >= 4 && texto.includes(p.trimEnd())); };\nconst ahora = new Date();\n\nreturn $('Přečíst zprávu').all().map(({ json: m }, i) => {\n  const fila = filas[m.cliente_id] || {};\n  const nuevo = !fila.cliente_id;\n  const t = limpiar(m.texto);\n  const r = { ...m, tema: '', respuesta: '', avisar: false, urgente: false, pensar: false, motivo: '' };\n  const pausa = fila.bot_pausado_hasta && new Date(fila.bot_pausado_hasta) > ahora;\n\n  if (pausa) {\n    Object.assign(r, { tema: 'vyřizujete vy', avisar: true, motivo: 'pausa' });\n  } else if (F.lista_roja.some((p) => tiene(t, p))) {\n    Object.assign(r, { tema: 'pro vás, přednostně', respuesta: F.reclamo, avisar: true, urgente: true });\n  } else if (!m.texto) {\n    Object.assign(r, { tema: 'zvuk, fotka nebo jiné', respuesta: F.no_se, avisar: true });\n  } else {\n    const temas = F.respuestas\n      .map((x, orden) => ({ ...x, orden, puntos: x.palabras.filter((p) => tiene(t, p)).reduce((s, p) => s + p.length, 0) }))\n      .filter((x) => x.puntos > 0).sort((a, b) => b.puntos - a.puntos).slice(0, 2).sort((a, b) => a.orden - b.orden);\n    const palabras = t.trim().split(' ').length;\n    const saludo = F.saludos.some((p) => tiene(t, p));\n    const gracias = F.gracias.some((p) => tiene(t, p));\n    if (temas.length) {\n      r.tema = temas.map((x) => x.tema).join(' + ');\n      r.respuesta = temas.map((x) => x.texto).join('\\n\\n');\n    } else if (gracias && palabras <= 6) {\n      Object.assign(r, { tema: 'poděkování', respuesta: F.de_nada });\n    } else if (saludo && palabras <= 6) {\n      Object.assign(r, { tema: 'pozdrav', respuesta: F.bienvenida });\n    } else if (F.usar_claude) {\n      Object.assign(r, { tema: 'přemýšlí Claude', pensar: true });\n    } else {\n      Object.assign(r, { tema: 'pro vás', respuesta: F.no_se, avisar: true });\n    }\n  }\n  r.primer_contacto = fila.primer_contacto || ahora.toISOString();\n  r.es_nuevo = nuevo;\n  return { json: r, pairedItem: i };\n});\n"
+   },
+   "id": "391a1452-b985-52bc-8f99-0efd6b046f85",
+   "name": "Rozhodnout",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    580,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "b4132887-fad5-58d1-98b8-4f9864a15906",
+       "leftValue": "={{ $json.pensar }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "56c4be4d-42c6-5a2f-8950-71bdc5898801",
+   "name": "Přemýšlí Claude?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    760,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.anthropic.com/v1/messages",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "anthropicApi",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "anthropic-version",
+       "value": "2023-06-01"
+      }
+     ]
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ model: $('Moje karta').first().json.ficha.modelo, max_tokens: 400, system: $('Moje karta').first().json.ficha.lo_que_sabe, messages: [{ role: 'user', content: $json.texto }] }) }}",
+    "options": {
+     "timeout": 30000
+    }
+   },
+   "id": "f47a47e1-c93f-50ef-8dec-adfe237e62cd",
+   "name": "Zeptat se Clauda",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    940,
+    60
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "// Zkontroluje, co napsal Claude, než to odejde: když zmíní číslo, které na vaší kartě není, předá to vám.\nconst F = $('Moje karta').first().json.ficha;\nconst pedidos = $('Přemýšlí Claude?').all(0);\nconst numeros = (t) => (String(t).match(/\\d[\\d.,:]*/g) || []).map((n) => n.replace(/\\D/g, '')).filter(Boolean);\nconst conocidos = new Set(numeros(F.lo_que_sabe));\n\nreturn $input.all().map((item, i) => {\n  const m = { ...pedidos[i].json };\n  const partes = item.json.content || [];\n  const texto = partes.filter((x) => x.type === 'text').map((x) => x.text).join('').trim();\n  const inventa = numeros(texto).some((n) => !conocidos.has(n));\n  if (!texto || /DERIVAR/.test(texto) || inventa || texto.length > 900) {\n    Object.assign(m, { tema: 'pro vás', respuesta: F.no_se, avisar: true });\n  } else {\n    Object.assign(m, { respuesta: texto });\n  }\n  return { json: m, pairedItem: i };\n});\n"
+   },
+   "id": "458744cb-66ae-5d91-aefe-10f41f556fe4",
+   "name": "Zkontrolovat, co napsal",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1100,
+    60
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// Připraví, co odejde přes WhatsApp a co přijde vám na Telegram.\nconst F = $('Moje karta').first().json.ficha;\nconst h = (t) => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n\nreturn $input.all().map(({ json: m }, i) => {\n  const mirando = F.modo !== 'solo'; // „mirando“: zákazníkovi neodejde nic, ukáže vám, co by odpověděl\n  const destino = m.telefono ? { to: m.telefono } : { recipient: m.cliente_id };\n  const r = { ...m,\n    enviar: !!m.respuesta && !mirando && !m.es_prueba,\n    avisar: (m.avisar || mirando) && !m.es_prueba,\n    envio: { messaging_product: 'whatsapp', recipient_type: 'individual', ...destino, type: 'text', text: { body: m.respuesta } },\n    estado: m.avisar ? 'para responder' : 'contestado',\n    ahora: new Date().toISOString(),\n  };\n  const lineas = [`${m.urgente ? '🔴 Odpovědět přednostně' : '💬'} <b>${h(m.nombre)}</b> vám píše:`,\n    m.texto ? `„${h(m.texto.slice(0, 900))}“` : `(poslal vám: ${h(m.tipo)})`, ''];\n  if (m.motivo === 'pausa') lineas.push('Tento chat vedete vy. Aby pokračoval asistent, odpovězte: pokračuj ty');\n  else if (mirando) lineas.push(m.respuesta ? `👀 Já bych odpověděl: „${h(m.respuesta)}“` : '👀 Tohle bych předal vám.');\n  else if (m.respuesta) lineas.push(`🤖 Odpověděl jsem: „${h(m.respuesta)}“`);\n  lineas.push('', '✍️ Chcete-li odpovědět, přejeďte po této zprávě prstem a napište odpověď.', `Ref: ${h(m.cliente_id)}|${h(m.numero_id)}|${h(m.telefono)}`);\n  r.aviso = lineas.join('\\n');\n  delete r.ficha;\n  return { json: r, pairedItem: i };\n});\n"
+   },
+   "id": "124cb999-e9c4-54b1-b165-7559c7965019",
+   "name": "Co odejde",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1100,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 3 · Co se stane pak\nOdpoví přes WhatsApp, upozorní vás na Telegramu a zapíše člověka do vašeho seznamu.",
+    "width": 820,
+    "height": 620,
+    "color": 3
+   },
+   "id": "cf2a0486-420d-5d8f-88dd-bf00a457695e",
+   "name": "Nota 4",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    1320,
+    -60
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "a25ce1ea-8380-5686-98cb-f028d92b1456",
+       "leftValue": "={{ !$json.es_prueba }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "f9199040-3ffb-58b3-9532-317d08171f94",
+   "name": "Je to skutečná zpráva?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1360,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "4d3c50aa-7c50-5e93-90b7-2fce932dadf0",
+       "leftValue": "={{ $json.enviar }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "5b61093d-4699-5feb-ba2b-1c9dd975afdc",
+   "name": "Mám odpovědět?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1560,
+    60
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "=https://graph.facebook.com/v27.0/{{ $json.numero_id }}/messages",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "whatsAppApi",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.envio) }}",
+    "options": {
+     "timeout": 20000
+    }
+   },
+   "id": "8ce12785-e505-5ed4-8f56-0cb57b702afd",
+   "name": "Odpovědět přes WhatsApp",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1760,
+    60
+   ],
+   "onError": "continueErrorOutput",
+   "retryOnFail": true,
+   "maxTries": 2
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "78edeab6-b263-52a2-869f-d522d8624ceb",
+       "leftValue": "={{ $json.avisar }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "57ebafe8-654d-5185-8bab-df4ebf1012cc",
+   "name": "Mám vás upozornit?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1560,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "__CHAT__",
+    "text": "={{ $json.aviso }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML",
+     "disable_web_page_preview": true
+    }
+   },
+   "id": "5504d2c6-54b9-5083-a11c-03cb6f051c79",
+   "name": "Upozornit na Telegramu",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    1760,
+    240
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "resource": "row",
+    "operation": "upsert",
+    "dataTableId": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Zákazníci z WhatsAppu"
+    },
+    "matchType": "allConditions",
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "cliente_id",
+       "condition": "eq",
+       "keyValue": "={{ $json.cliente_id }}"
+      }
+     ]
+    },
+    "columns": {
+     "mappingMode": "defineBelow",
+     "value": {
+      "cliente_id": "={{ $json.cliente_id }}",
+      "nombre": "={{ $json.nombre }}",
+      "telefono": "={{ $json.telefono }}",
+      "primer_contacto": "={{ $json.primer_contacto }}",
+      "ultimo_contacto": "={{ $json.ahora }}",
+      "tema": "={{ $json.tema }}",
+      "ultimo_mensaje": "={{ ($json.texto || '').slice(0, 300) }}",
+      "estado": "={{ $json.estado }}"
+     },
+     "matchingColumns": [],
+     "schema": [
+      {
+       "id": "cliente_id",
+       "displayName": "cliente_id",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "nombre",
+       "displayName": "nombre",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "telefono",
+       "displayName": "telefono",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "primer_contacto",
+       "displayName": "primer_contacto",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "dateTime",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "ultimo_contacto",
+       "displayName": "ultimo_contacto",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "dateTime",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "tema",
+       "displayName": "tema",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "ultimo_mensaje",
+       "displayName": "ultimo_mensaje",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "estado",
+       "displayName": "estado",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      }
+     ],
+     "attemptToConvertTypes": false,
+     "convertFieldsToString": false
+    },
+    "options": {}
+   },
+   "id": "de863428-0da4-53e8-937b-26931ca2a18f",
+   "name": "Zapsat zákazníka",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    1560,
+    420
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "__CHAT__",
+    "text": "=Odpověď se nepodařilo poslat na: {{ $('Co odejde').first().json.nombre }}. WhatsApp odpověděl: {{ ($json.error && ($json.error.message || $json.error.description) || 'bez podrobností').toString().replace(/[<>&]/g, ' ').slice(0, 300) }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML",
+     "disable_web_page_preview": true
+    }
+   },
+   "id": "3357789c-6d84-5c97-b257-7cb9488c6fa6",
+   "name": "Upozornit, že to neodešlo",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    1960,
+    160
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "content": "## 4 · Odpovídáte vy\nNa Telegramu přejedete prstem po zprávě daného člověka, napíšete a jemu to přijde na WhatsApp. Vyberte tady přihlašovací údaje svého bota.",
+    "width": 1760,
+    "height": 420,
+    "color": 6
+   },
+   "id": "d56a4079-daae-5099-aca3-4f325c49fb05",
+   "name": "Nota 5",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -620,
+    600
+   ]
+  },
+  {
+   "parameters": {
+    "updates": [
+     "message"
+    ],
+    "additionalFields": {}
+   },
+   "id": "5e783420-b01f-5fb8-a224-27b84446e31e",
+   "name": "Odpovídáte na Telegramu",
+   "type": "n8n-nodes-base.telegramTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    -380,
+    760
+   ],
+   "webhookId": "c1a13833-2fb6-5c94-b23e-201954bc77d0"
+  },
+  {
+   "parameters": {
+    "jsCode": "// Přečte, co odpovíte na Telegramu, a připraví to pro WhatsApp. Poslouchá jen vás.\nconst DUENIO = '__CHAT__';\nconst PAUSA_HORAS = __PAUSA__;\nconst salida = [];\nfor (const { json } of $input.all()) {\n  const m = json.message || {};\n  if (String((m.chat || {}).id) !== DUENIO || String((m.from || {}).id) !== DUENIO) continue;\n  const texto = (m.text || '').trim();\n  const ref = /Ref: ([^|\\s]+)\\|(\\d*)\\|(\\d*)/.exec((m.reply_to_message || {}).text || '');\n  if (!ref || !texto) {\n    salida.push({ json: { hacer: 'decir', aviso: 'Chcete-li někomu odpovědět, přejeďte prstem po jeho zprávě a napište odpověď jako text.' } });\n    continue;\n  }\n  const [, cliente_id, numero_id, telefono] = ref;\n  if (/^pokra[cč]uj ty\\W*$/i.test(texto)) {\n    salida.push({ json: { hacer: 'reanudar', cliente_id, pausa: '', estado: 'contestado', aviso: '🤖 Dobře, s tímto člověkem pokračuji já.' } });\n    continue;\n  }\n  const destino = telefono ? { to: telefono } : { recipient: cliente_id };\n  salida.push({ json: { hacer: 'mandar', cliente_id, numero_id, telefono,\n    envio: { messaging_product: 'whatsapp', recipient_type: 'individual', ...destino, type: 'text', text: { body: texto } },\n    pausa: new Date(Date.now() + PAUSA_HORAS * 3600000).toISOString(), estado: 'contestado',\n    aviso: `✅ Odesláno. Sleduji tento chat dál s vámi: další zpráva od tohoto člověka přijde sem.` } });\n}\nreturn salida;\n"
+   },
+   "id": "e86ed99e-1d2e-58ae-ada8-4afdc2c1e292",
+   "name": "Přečíst moji odpověď",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    -180,
+    760
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "a3a0c6a1-0d30-5853-82d6-adabae578f09",
+       "leftValue": "={{ $json.hacer === 'mandar' }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "b0c3c865-bb5e-5a36-8419-c956e35b214c",
+   "name": "Má se to poslat?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    20,
+    760
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "=https://graph.facebook.com/v27.0/{{ $json.numero_id }}/messages",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "whatsAppApi",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.envio) }}",
+    "options": {
+     "timeout": 20000
+    }
+   },
+   "id": "9767bff4-1e8c-51bb-ab90-e32dd5ba28b9",
+   "name": "Poslat moji odpověď",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    240,
+    680
+   ],
+   "onError": "continueErrorOutput",
+   "retryOnFail": true,
+   "maxTries": 2
+  },
+  {
+   "parameters": {
+    "jsCode": "// Vrátí, co jste napsali, teď, když to WhatsApp přijal.\nreturn $input.all().map((_, i) => ({ json: $('Má se to poslat?').all(0)[i].json }));\n"
+   },
+   "id": "79f9b81f-ccd2-5db0-a7ee-4177919ce2d0",
+   "name": "Povedlo se",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    440,
+    620
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "cb815cc6-bff1-5329-9f2c-1f97a38cb4a3",
+       "leftValue": "={{ $json.hacer !== 'decir' }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "f7a68aec-93d2-504d-9f85-4c6896996f16",
+   "name": "Mění se, kdo odpovídá?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    660,
+    760
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "row",
+    "operation": "upsert",
+    "dataTableId": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Zákazníci z WhatsAppu"
+    },
+    "matchType": "allConditions",
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "cliente_id",
+       "condition": "eq",
+       "keyValue": "={{ $json.cliente_id }}"
+      }
+     ]
+    },
+    "columns": {
+     "mappingMode": "defineBelow",
+     "value": {
+      "cliente_id": "={{ $json.cliente_id }}",
+      "bot_pausado_hasta": "={{ $json.pausa }}",
+      "estado": "={{ $json.estado }}"
+     },
+     "matchingColumns": [],
+     "schema": [
+      {
+       "id": "cliente_id",
+       "displayName": "cliente_id",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "bot_pausado_hasta",
+       "displayName": "bot_pausado_hasta",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "estado",
+       "displayName": "estado",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      }
+     ],
+     "attemptToConvertTypes": false,
+     "convertFieldsToString": false
+    },
+    "options": {}
+   },
+   "id": "342ba08e-7c0d-55d1-860a-fe6b1c06d7d3",
+   "name": "Zapsat, kdo odpovídá",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    880,
+    840
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "__CHAT__",
+    "text": "={{ $json.aviso }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML",
+     "disable_web_page_preview": true
+    }
+   },
+   "id": "14ebf002-1143-5903-9b2b-0755cfbc12d9",
+   "name": "Potvrdit vám",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    880,
+    680
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "__CHAT__",
+    "text": "=Tato zpráva neodešla. WhatsApp dovoluje odpovídat 24 hodin od poslední zprávy daného člověka.{{ $('Má se to poslat?').first().json.telefono ? ' Napište mu ze svého telefonu: https://wa.me/' + $('Má se to poslat?').first().json.telefono : '' }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML",
+     "disable_web_page_preview": true
+    }
+   },
+   "id": "0ee32d0b-39ac-57cd-a405-2aabceddf8ea",
+   "name": "Říct, že to neodešlo",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    440,
+    820
+   ],
+   "onError": "continueRegularOutput"
+  }
+ ],
+ "connections": {
+  "Vyzkoušet na příkladech": {
+   "main": [
+    [
+     {
+      "node": "Vytvořit můj seznam zákazníků",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Vytvořit můj seznam zákazníků": {
+   "main": [
+    [
+     {
+      "node": "Ukázkové zprávy",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ukázkové zprávy": {
+   "main": [
+    [
+     {
+      "node": "Moje karta",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Přijde WhatsApp": {
+   "main": [
+    [
+     {
+      "node": "Moje karta",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Moje karta": {
+   "main": [
+    [
+     {
+      "node": "Přečíst zprávu",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Přečíst zprávu": {
+   "main": [
+    [
+     {
+      "node": "Najít zákazníka",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Najít zákazníka": {
+   "main": [
+    [
+     {
+      "node": "Rozhodnout",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Rozhodnout": {
+   "main": [
+    [
+     {
+      "node": "Přemýšlí Claude?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Přemýšlí Claude?": {
+   "main": [
+    [
+     {
+      "node": "Zeptat se Clauda",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Co odejde",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Zeptat se Clauda": {
+   "main": [
+    [
+     {
+      "node": "Zkontrolovat, co napsal",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Zkontrolovat, co napsal": {
+   "main": [
+    [
+     {
+      "node": "Co odejde",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Co odejde": {
+   "main": [
+    [
+     {
+      "node": "Je to skutečná zpráva?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Je to skutečná zpráva?": {
+   "main": [
+    [
+     {
+      "node": "Mám odpovědět?",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Mám vás upozornit?",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Zapsat zákazníka",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Mám odpovědět?": {
+   "main": [
+    [
+     {
+      "node": "Odpovědět přes WhatsApp",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Odpovědět přes WhatsApp": {
+   "main": [
+    [],
+    [
+     {
+      "node": "Upozornit, že to neodešlo",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Mám vás upozornit?": {
+   "main": [
+    [
+     {
+      "node": "Upozornit na Telegramu",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Odpovídáte na Telegramu": {
+   "main": [
+    [
+     {
+      "node": "Přečíst moji odpověď",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Přečíst moji odpověď": {
+   "main": [
+    [
+     {
+      "node": "Má se to poslat?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Má se to poslat?": {
+   "main": [
+    [
+     {
+      "node": "Poslat moji odpověď",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Mění se, kdo odpovídá?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Poslat moji odpověď": {
+   "main": [
+    [
+     {
+      "node": "Povedlo se",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Říct, že to neodešlo",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Povedlo se": {
+   "main": [
+    [
+     {
+      "node": "Mění se, kdo odpovídá?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Mění se, kdo odpovídá?": {
+   "main": [
+    [
+     {
+      "node": "Zapsat, kdo odpovídá",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "Potvrdit vám",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Potvrdit vám",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "pinData": {}
+}

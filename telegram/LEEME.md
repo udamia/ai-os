@@ -1,5 +1,7 @@
 # Telegram: mluvte se svým mozkem z telefonu
 
+Chcete-li to udělat s asistentem po boku, krok za krokem, napište `/configurar-telegram`.
+
 Jsou dvě cesty. Začněte první.
 
 | | K čemu | Co potřebuje |

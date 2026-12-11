@@ -147,6 +147,42 @@ python herramientas/revisar_repo.py
 
 ---
 
+## Až budete chtít dál
+
+Váš druhý mozek už se 4 kroky pracuje. A má po ruce ještě víc, kdykoli budete chtít. Napište:
+
+```
+/ver-opciones
+```
+
+Uvidíte každou možnost s tím, k čemu vám je, s příkladem a s tím, co napsat. Jsou také v souboru **`opciones.html`** ve vaší složce: otevře se dvojklikem.
+
+| Co chcete mít… | Napište |
+|---|---|
+| Svou prodejní stránku, zveřejněnou | `/configurar-pagina` |
+| WhatsApp, který odpovídá s vašimi cenami | `/configurar-whatsapp` |
+| Svého asistenta na Telegramu, z telefonu | `/configurar-telegram` |
+| Instagram: uvidíte příspěvek, řeknete ano a vyjde | `/configurar-instagram` |
+| Připomínky plateb, telefonátů a termínů | `/configurar-recordatorios` |
+| Svůj e-mail a kalendář v ranním upozornění | `/configurar-correo` |
+| Agenty, kteří vám nechají práci připravenou | `/configurar-agentes` |
+| Asistenta na každé téma | `/configurar-asistentes` |
+| Aplikaci Claude v telefonu, propojenou | `/configurar-celular` |
+| Soukromou kopii své složky | `/configurar-copia` |
+| Svou knihu nebo průvodce v prodeji | `/configurar-producto` |
+| Svou aplikaci Meta, pro WhatsApp a Instagram | `/configurar-meta` |
+| Víc úkolů najednou, ve VS Code | `/configurar-experto` |
+
+Asistent jde s vámi, krok za krokem. V Codexu s `$`: `$configurar-telegram`.
+
+**Chcete-li nejnovější verzi své složky**, řekněte mu: „aktualizuj můj mozek“. Vaše informace zůstanou, jak jsou. Když to váš asistent nezná, vložte mu tohle:
+
+```
+Stáhni https://raw.githubusercontent.com/udamia/ai-os/cs/herramientas/actualizar.py do složky herramientas mého mozku, spusť python herramientas/actualizar.py, řekni mi, co přináší, a s mým OK ho spusť znovu s --hacer.
+```
+
+---
+
 ## Když něco nefunguje
 
 | Když se stane tohle… | Zkuste tohle |

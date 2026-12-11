@@ -86,6 +86,7 @@ Ukaž mu tohle a udělej, co přijme, jedno po druhém:
 1. Ukaž v 8 řádcích, co je nastavené a co zůstává nevyřízené v [hranatých závorkách].
 2. Navrhni přidat jeden řádek do `decisiones/registro.md`: „[datum] · Asistent nastaven · profese X, priority Y“.
 3. Řekni mu, jak to vyzkoušet: „Zavřete a znovu otevřete. Napište: Jak na tom jsme? Potom zkuste: připrav cenovou nabídku pro nového zákazníka na [služba 1].“
+   Pod tím spusť `python herramientas/opciones.py` a ukaž mu karty, s tímto řádkem nahoře: „Všechno je připravené k použití. Tohle máte po ruce, kdykoli budete chtít. Vždycky to uvidíte, když napíšete /ver-opciones.“ Neptej se, kterou chce: tím úvodní nastavení končí.
 4. Pokud je v Claude Code, připomeň mu: první týdny používat režim Manual nebo Plan a před nahráním na GitHub `python herramientas/revisar_repo.py`.
 
 ## Co tento Skill nedělá

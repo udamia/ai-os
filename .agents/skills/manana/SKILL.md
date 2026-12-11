@@ -21,6 +21,7 @@ python herramientas/aviso_manana.py
 - 🟡 Splatné dnes nebo zítra.
 - 📞 Sledování zákazníků s `fecha_proximo` dnes nebo dřív.
 - ☐ Otevřené úkoly se splatností tento týden.
+- ⏰ Dnešní připomínky, pokud si nějaké zapsal (`/configurar-recordatorios`).
 
 Pokud jeden ze tří souborů chybí, skript to řekne: zkopíruj šablonu z `plantillas/` pod názvem, který ukáže (je to ve Skillu `empezar`, krok 3). Nevymýšlej si údaje, abys díru zaplnil.
 
@@ -54,6 +55,8 @@ Nejdřív tohle:
 
 Koncepty připravené ke kontrole: [N, v trabajos/borradores/]
 ```
+
+Dole vždycky řádek, který přináší skript: „Napište /ver-opciones a uvidíte všechno, co můžete přidat.“
 
 Pod tím podrobnosti po blocích, jedna položka na řádek. Celkem nejvýš 25 řádků: když je jich víc, seskup je („a dalších 6 plateb pod [částka]“).
 

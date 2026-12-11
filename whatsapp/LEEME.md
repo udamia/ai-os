@@ -1,5 +1,7 @@
 # WhatsApp, který odpovídá s vašimi cenami, otevírací dobou a vaším způsobem řeči
 
+Chcete-li to udělat s asistentem po boku, krok za krokem, napište `/configurar-whatsapp`: přinese i tok připravený k importu.
+
 Tři úrovně. Začněte úrovní 1: zabere půl hodiny a vyřeší 80 % opakovaných zpráv. Úrovně 2 a 3 jsou pro chvíli, kdy si to objem zpráv žádá.
 
 | Úroveň | Co dělá | Co potřebuje | Jak dlouho to trvá |
