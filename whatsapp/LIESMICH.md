@@ -1,5 +1,7 @@
 # Ein WhatsApp, das mit Ihren Preisen, Ihren Öffnungszeiten und Ihrer Art zu sprechen antwortet
 
+Um es mit Ihrem Assistenten an der Seite zu machen, einen Schritt nach dem anderen, schreiben Sie `/einrichten-whatsapp`: Der Ablauf ist dabei, fertig zum Importieren.
+
 Drei Stufen. Beginnen Sie mit Stufe 1: Sie dauert eine halbe Stunde und erledigt 80 % der wiederholten Nachrichten. Stufe 2 und 3 sind für den Fall, dass die Menge es verlangt.
 
 | Stufe | Was sie tut | Was sie braucht | Wie lange es dauert |

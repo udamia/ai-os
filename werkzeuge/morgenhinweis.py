@@ -30,6 +30,7 @@ except (AttributeError, ValueError):
 RAIZ = Path(__file__).resolve().parent.parent
 PRIVADO = RAIZ / "kunden-privat"
 TRABAJOS = RAIZ / "arbeiten"
+PIE = "Schreiben Sie /optionen-ansehen, um alles zu sehen, was Sie hinzufügen können."
 DIAS = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 
 
@@ -112,6 +113,16 @@ def aufgaben(hoy):
     return ausgabedatei
 
 
+def recordatorios(hoy):
+    """Die, die Sie mit /einrichten-erinnerungen eingetragen haben. Ohne Erinnerungen erscheint der Hinweis genauso."""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import erinnerungen as r
+        return r.para_hoy(hoy)
+    except ImportError:
+        return None
+
+
 def armar(hoy):
     c = zahlungen(hoy)
     s = seguimientos(hoy)
@@ -132,6 +143,9 @@ def armar(hoy):
     lineas += ["", f"💰 Zahlungen: {len(vencidos)} überfällig · {len(pronto)} heute oder morgen fällig",
                f"📞 Nachfassen: {len(s)} für heute", f"☐ Aufgaben: {len(t)} offen diese Woche",
                "📧 E-Mails und 📅 Kalender: Ihr Assistent ergänzt sie, wenn Sie den Konnektor haben (Skill morgen, Schritt 2)"]
+    r = recordatorios(hoy)
+    if r is not None:
+        lineas.insert(lineas.index(next(x for x in lineas if x.startswith("📧"))), f"⏰ Erinnerungen: {len(r)} für heute")
     if faltan:
         lineas += ["", "Fehlt: " + ", ".join(faltan) + " in kunden-privat/ (kopieren Sie die Vorlage aus vorlagen/)."]
     if vencidos or pronto:
@@ -140,6 +154,9 @@ def armar(hoy):
         lineas += ["", "Nachfassen:"] + [f"- 📞 {x}" for x in s]
     if t:
         lineas += ["", "Aufgaben:"] + [f"- ☐ {x}" for x in t]
+    if r:
+        lineas += ["", "Erinnerungen:"] + [f"- ⏰ {x}" for x in r]
+    lineas += ["", PIE]
     zusammenfassung = (f"☀️ {DIAS[hoy.weekday()]} {hoy.strftime('%d.%m.')}: {len(vencidos)} überfällige Zahlungen, {len(pronto)} heute oder morgen fällig, "
                f"{len(s)}-mal nachfassen, {len(t)} Aufgaben. Details in arbeiten/morgen-{hoy.isoformat()}.md")
     return "\n".join(lineas), zusammenfassung, primero

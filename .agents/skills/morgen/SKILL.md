@@ -21,6 +21,7 @@ python werkzeuge/morgenhinweis.py
 - 🟡 Heute oder morgen fällig.
 - 📞 Nachfassen mit `naechstes_datum` heute oder früher.
 - ☐ Offene Aufgaben, die diese Woche fällig sind.
+- ⏰ Erinnerungen für heute, falls welche eingetragen sind (`/einrichten-erinnerungen`).
 
 Wenn eine der drei Dateien fehlt, sagt das Skript es («Fehlt: …»): Kopieren Sie die Vorlage aus `vorlagen/` unter dem Namen, den es anzeigt (steht im Skill `anfangen`, Schritt 3). Keine Daten erfinden, um die Lücke zu füllen.
 
@@ -54,6 +55,8 @@ Zuerst das hier:
 
 Entwürfe zum Prüfen: [N, in arbeiten/entwuerfe/]
 ```
+
+Am Ende immer die Zeile, die das Skript mitbringt: «Schreiben Sie /optionen-ansehen, um alles zu sehen, was Sie hinzufügen können.»
 
 Darunter die Details nach Block, eine Zeile pro Punkt. Insgesamt höchstens 25 Zeilen: Wenn es mehr sind, gruppieren («und 6 weitere Zahlungen unter [Betrag]»).
 

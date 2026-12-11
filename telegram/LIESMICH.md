@@ -1,5 +1,7 @@
 # Telegram: mit Ihrem Gehirn vom Handy aus sprechen
 
+Um es mit Ihrem Assistenten an der Seite zu machen, einen Schritt nach dem anderen, schreiben Sie `/einrichten-telegram`.
+
 Es gibt zwei Wege. Beginnen Sie mit dem ersten.
 
 | | Wofür | Was es braucht |

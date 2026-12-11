@@ -86,6 +86,7 @@ Zeigen Sie das und machen Sie, was angenommen wird, eins nach dem anderen:
 1. Zeigen Sie in 8 Zeilen, was eingerichtet ist und was mit [Klammern] noch offen ist.
 2. Schlagen Sie vor, eine Zeile in `entscheidungen/protokoll.md` zu ergänzen: «[Datum] · Assistent eingerichtet · Beruf X, Prioritäten Y».
 3. Sagen Sie, wie man es testet: «Schließen und wieder öffnen. Tippen Sie: Wie stehen wir? Dann probieren Sie: Mach ein Angebot für einen neuen Kunden für [Leistung 1].»
+   Darunter führen Sie `python werkzeuge/optionen.py` aus und zeigen die Karten, mit dieser Zeile darüber: «Alles ist einsatzbereit. Das hier haben Sie zur Hand, wann immer Sie möchten. Sie sehen es jederzeit mit /optionen-ansehen.» Ohne zu fragen, welche gewünscht ist: Die Einrichtung endet hier.
 4. Wenn die Person in Claude Code ist, erinnern Sie: In den ersten Wochen den Modus Manuell oder Plan nutzen, und vor dem Hochladen zu GitHub `python werkzeuge/repo_pruefen.py`.
 
 ## Was dieser Skill nicht tut

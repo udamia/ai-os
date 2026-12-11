@@ -147,6 +147,42 @@ python werkzeuge/repo_pruefen.py
 
 ---
 
+## Wenn Sie weitergehen möchten
+
+Ihr Zweitgehirn arbeitet schon mit den 4 Schritten. Und es hat noch mehr zur Hand, wann immer Sie möchten. Schreiben Sie:
+
+```
+/optionen-ansehen
+```
+
+Sie sehen jede Möglichkeit mit ihrem Nutzen, einem Beispiel und dem, was Sie schreiben. Sie stehen auch in der Datei **`optionen.html`** in Ihrem Ordner: Sie öffnet sich per Doppelklick.
+
+| Für… | Schreiben Sie |
+|---|---|
+| Ihre Verkaufsseite, veröffentlicht | `/einrichten-seite` |
+| Ihr WhatsApp, das mit Ihren Preisen antwortet | `/einrichten-whatsapp` |
+| Ihren Assistenten in Telegram, vom Handy aus | `/einrichten-telegram` |
+| Ihr Instagram: Sie sehen den Beitrag, sagen Ja, und er erscheint | `/einrichten-instagram` |
+| Erinnerungen an Zahlungen, Anrufe und Fristen | `/einrichten-erinnerungen` |
+| Ihre E-Mail und Ihren Kalender im Morgenhinweis | `/einrichten-email` |
+| Agenten, die Ihnen fertige Arbeit hinlegen | `/einrichten-agenten` |
+| Einen Assistenten für jedes Thema | `/einrichten-assistenten` |
+| Die Claude-App auf dem Handy, verbunden | `/einrichten-handy` |
+| Eine private Kopie Ihres Ordners | `/einrichten-sicherung` |
+| Ihr Buch oder Ihren Ratgeber im Verkauf | `/einrichten-produkt` |
+| Ihre Meta-App, für WhatsApp und Instagram | `/einrichten-meta` |
+| Mehrere Aufgaben gleichzeitig, in VS Code | `/einrichten-experte` |
+
+Ihr Assistent geht mit Ihnen, einen Schritt nach dem anderen. In Codex mit `$`: `$einrichten-telegram`.
+
+**Um die neueste Version Ihres Ordners zu holen**, sagen Sie ihm: «aktualisiere mein Gehirn». Ihre Informationen bleiben, wie sie sind. Kennt Ihr Assistent das nicht, fügen Sie ihm das hier ein:
+
+```
+Lade https://raw.githubusercontent.com/udamia/ai-os/de/werkzeuge/aktualisieren.py in den Ordner werkzeuge meines Gehirns, führe python werkzeuge/aktualisieren.py aus, erzähl mir, was geholt wird, und führe es mit meinem OK noch einmal mit --hacer aus.
+```
+
+---
+
 ## Wenn etwas nicht funktioniert
 
 | Wenn das passiert … | Versuchen Sie das |
