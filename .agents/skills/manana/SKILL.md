@@ -21,6 +21,7 @@ python herramientas/aviso_manana.py
 - 🟡 In scadenza oggi o domani.
 - 📞 Follow-up con `fecha_proximo` oggi o prima.
 - ☐ Attività aperte che scadono questa settimana.
+- ⏰ Promemoria di oggi, se ne ha inserito qualcuno (`/configurar-recordatorios`).
 
 Se manca uno dei tre file, lo script lo dice: copia il modello da `plantillas/` con il nome che mostra (è nella Skill `empezar`, Passo 3). Non inventare dati per riempire il vuoto.
 
@@ -54,6 +55,8 @@ Prima di tutto:
 
 Bozze pronte da rivedere: [N, in trabajos/borradores/]
 ```
+
+In fondo, sempre, la riga che porta lo script: «Scrivi /ver-opciones per vedere tutto quello che puoi aggiungere.»
 
 Sotto, il dettaglio per blocco, una riga per voce. Al massimo 25 righe in tutto: se sono di più, raggruppa («e altri 6 pagamenti sotto [importo]»).
 

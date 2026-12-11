@@ -86,6 +86,7 @@ Mostra questo e fai quello che accetta, una cosa alla volta:
 1. Mostra in 8 righe cosa è pronto e cosa resta in sospeso con le [parentesi quadre].
 2. Proponi di aggiungere una riga a `decisiones/registro.md`: «[data] · Assistente configurato · professione X, priorità Y».
 3. Digli come provarlo: «Chiudi e riapri. Scrivi: Come siamo messi? Poi prova: fai un preventivo per un cliente nuovo per [servizio 1].»
+   Sotto, esegui `python herramientas/opciones.py` e mostrale le schede, con questa riga sopra: «È già tutto pronto da usare. Questo è quello che hai a portata di mano, per quando vuoi. Lo vedi sempre scrivendo /ver-opciones.» Senza chiedere quale vuole: la configurazione iniziale finisce lì.
 4. Se è in Claude Code, ricordagli: nelle prime settimane usa la modalità Manual o Plan e, prima di caricare su GitHub, `python herramientas/revisar_repo.py`.
 
 ## Cosa non fa questa Skill

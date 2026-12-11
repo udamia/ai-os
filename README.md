@@ -147,6 +147,42 @@ python herramientas/revisar_repo.py
 
 ---
 
+## Quando vuoi andare oltre
+
+Il tuo Secondo Cervello lavora già con i 4 passi. E ha altro a portata di mano, per quando lo vuoi. Scrivi:
+
+```
+/ver-opciones
+```
+
+Vedrai ogni possibilità con a cosa ti serve, un esempio e cosa scrivere. Le trovi anche nel file **`opciones.html`** della tua cartella: si apre con doppio clic.
+
+| Per avere… | Scrivi |
+|---|---|
+| La tua pagina di vendita, pubblicata | `/configurar-pagina` |
+| Il tuo WhatsApp che risponde con i tuoi prezzi | `/configurar-whatsapp` |
+| Il tuo assistente su Telegram, dal telefono | `/configurar-telegram` |
+| Il tuo Instagram: vedi il post, dici di sì ed esce | `/configurar-instagram` |
+| Promemoria di pagamenti, telefonate e scadenze | `/configurar-recordatorios` |
+| La tua e-mail e il tuo calendario nell'avviso del mattino | `/configurar-correo` |
+| Agenti che ti lasciano il lavoro pronto | `/configurar-agentes` |
+| Un assistente per ogni tema | `/configurar-asistentes` |
+| L'app di Claude del telefono, collegata | `/configurar-celular` |
+| Una copia privata della tua cartella | `/configurar-copia` |
+| Il tuo libro o la tua guida in vendita | `/configurar-producto` |
+| La tua applicazione di Meta, per WhatsApp e Instagram | `/configurar-meta` |
+| Più attività insieme, in VS Code | `/configurar-experto` |
+
+Il tuo assistente va avanti con te, un passo alla volta. In Codex, con `$`: `$configurar-telegram`.
+
+**Per portare qui l'ultima versione della tua cartella**, digli: «aggiorna il mio cervello». Le tue informazioni restano come sono. Se il tuo assistente non lo conosce, incollagli questo:
+
+```
+Scarica https://raw.githubusercontent.com/udamia/ai-os/it/herramientas/actualizar.py nella cartella herramientas del mio cervello, esegui python herramientas/actualizar.py, raccontami cosa porta e, con il mio OK, eseguilo di nuovo con --hacer.
+```
+
+---
+
 ## Se qualcosa non funziona
 
 | Se succede questo… | Prova così |
