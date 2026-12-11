@@ -86,6 +86,7 @@ Show this and do whatever they accept, one at a time:
 1. Show in 8 lines what is set up and what is still pending with [brackets].
 2. Suggest adding one line to `decisions/log.md`: «[date] · Assistant set up · profession X, priorities Y».
 3. Tell them how to try it: «Close and open it again. Type: How are we doing? Then try: make a quote for a new customer for [service 1].»
+   Below that, run `python tools/options.py` and show them the cards, with this line on top: «Everything is ready to use. This is what you have at hand, for whenever you like. You can always see it by typing /see-options.» Without asking which one they want: the setup ends there.
 4. If they are in Claude Code, remind them: for the first few weeks use Manual or Plan mode, and before uploading to GitHub, `python tools/check_repo.py`.
 
 ## What this Skill does not do

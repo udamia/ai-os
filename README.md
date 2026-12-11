@@ -151,6 +151,42 @@ python tools/check_repo.py
 
 ---
 
+## When you want to go further
+
+Your Second Brain already works with the 4 steps. And it has more at hand, for whenever you like. Type:
+
+```
+/see-options
+```
+
+You will see each possibility with what it does for you, an example and what to type. They are also in the **`options.html`** file in your folder: it opens with a double click.
+
+| To have… | Type |
+|---|---|
+| Your sales page, published | `/set-up-page` |
+| Your WhatsApp answering with your prices | `/set-up-whatsapp` |
+| Your assistant on Telegram, from your phone | `/set-up-telegram` |
+| Your Instagram: you see the post, say yes and it goes out | `/set-up-instagram` |
+| Reminders for payments, calls and due dates | `/set-up-reminders` |
+| Your email and your calendar in the morning alert | `/set-up-email` |
+| Agents that leave the work ready for you | `/set-up-agents` |
+| An assistant for each topic | `/set-up-assistants` |
+| The Claude app on your phone, connected | `/set-up-phone` |
+| A private copy of your folder | `/set-up-backup` |
+| Your book or guide on sale | `/set-up-product` |
+| Your Meta app, for WhatsApp and Instagram | `/set-up-meta` |
+| Several tasks at once, in VS Code | `/set-up-expert` |
+
+Your assistant goes with you, one step at a time. In Codex, with `$`: `$set-up-telegram`.
+
+**To bring the latest version of your folder**, say: «update my brain». Your information stays as it is. If your assistant doesn't know it, paste this:
+
+```
+Download https://raw.githubusercontent.com/udamia/ai-os/en/tools/update.py into the tools folder of my brain, run python tools/update.py, tell me what it brings and, with my OK, run it again with --hacer.
+```
+
+---
+
 ## If something doesn't work
 
 | If this happens… | Try this |

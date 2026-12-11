@@ -1,5 +1,7 @@
 # Telegram: talk to your brain from your phone
 
+To do it with your assistant beside you, one step at a time, type `/set-up-telegram`.
+
 There are two ways. Start with the first one.
 
 | | What for | What it needs |

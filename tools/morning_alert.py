@@ -30,6 +30,7 @@ except (AttributeError, ValueError):
 RAIZ = Path(__file__).resolve().parent.parent
 PRIVADO = RAIZ / "private-clients"
 TRABAJOS = RAIZ / "work"
+PIE = "Type /see-options to see everything you can add."
 DIAS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
 
@@ -112,6 +113,16 @@ def tareas(hoy):
     return salida
 
 
+def recordatorios(hoy):
+    """The ones you recorded with /set-up-reminders. If you don't use reminders, the alert comes out all the same."""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import reminders as r
+        return r.para_hoy(hoy)
+    except ImportError:
+        return None
+
+
 def armar(hoy):
     c = cobros(hoy)
     s = seguimientos(hoy)
@@ -132,6 +143,9 @@ def armar(hoy):
     lineas += ["", f"💰 Payments: {len(vencidos)} overdue · {len(pronto)} due today or tomorrow",
                f"📞 Follow-ups: {len(s)} for today", f"☐ Tasks: {len(t)} open this week",
                "📧 Emails and 📅 calendar: your assistant adds them if you have the connector (morning Skill, Step 2)"]
+    r = recordatorios(hoy)
+    if r is not None:
+        lineas.insert(lineas.index(next(x for x in lineas if x.startswith("📧"))), f"⏰ Reminders: {len(r)} for today")
     if faltan:
         lineas += ["", "Missing: " + ", ".join(faltan) + " in private-clients/ (copy the template from templates/)."]
     if vencidos or pronto:
@@ -140,6 +154,9 @@ def armar(hoy):
         lineas += ["", "Follow-ups:"] + [f"- 📞 {x}" for x in s]
     if t:
         lineas += ["", "Tasks:"] + [f"- ☐ {x}" for x in t]
+    if r:
+        lineas += ["", "Reminders:"] + [f"- ⏰ {x}" for x in r]
+    lineas += ["", PIE]
     resumen = (f"☀️ {DIAS[hoy.weekday()]} {hoy.strftime('%d/%m')}: {len(vencidos)} overdue payments, {len(pronto)} due today or tomorrow, "
                f"{len(s)} follow-ups, {len(t)} tasks. Details in work/morning-{hoy.isoformat()}.md")
     return "\n".join(lineas), resumen, primero

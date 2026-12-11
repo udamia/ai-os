@@ -1,5 +1,7 @@
 # A WhatsApp that answers with your prices, your hours and your way of talking
 
+To do it with your assistant beside you, one step at a time, type `/set-up-whatsapp`: it brings the flow ready to import.
+
 Three levels. Start with level 1: it takes half an hour and handles 80 % of repeated messages. Levels 2 and 3 are for when the volume calls for it.
 
 | Level | What it does | What it needs | How long it takes |

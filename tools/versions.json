@@ -1,0 +1,2740 @@
+{
+"numero": 2,
+"archivos": {
+".agents/skills/answer-on-telegram/SKILL.md": {
+"desde": 2,
+"huellas": [
+"a467bc0ce16223d0"
+]
+},
+".agents/skills/aprender/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ed83943b6c8b3876"
+]
+},
+".agents/skills/brief-angle-offer/SKILL.md": {
+"desde": 1,
+"huellas": [
+"2f46926c8c4efd88"
+]
+},
+".agents/skills/brief-angulo-oferta/SKILL.md": {
+"desde": 1,
+"huellas": [
+"8dbb35f7da2d4f95"
+]
+},
+".agents/skills/casilla-de-soporte/SKILL.md": {
+"desde": 1,
+"huellas": [
+"db34e140e6951c95"
+]
+},
+".agents/skills/check-my-brain/SKILL.md": {
+"desde": 1,
+"huellas": [
+"9f43119456f94f35"
+]
+},
+".agents/skills/cierre-del-mes/SKILL.md": {
+"desde": 1,
+"huellas": [
+"e18dc87eaac904c4"
+]
+},
+".agents/skills/comentarios-y-dms/SKILL.md": {
+"desde": 1,
+"huellas": [
+"0af5aed70345f9b7"
+]
+},
+".agents/skills/comments-and-dms/SKILL.md": {
+"desde": 1,
+"huellas": [
+"5d6973c57336342a"
+]
+},
+".agents/skills/complaints-and-refunds/SKILL.md": {
+"desde": 1,
+"huellas": [
+"6079972dc0a99a97"
+]
+},
+".agents/skills/contenido-organico/SKILL.md": {
+"desde": 1,
+"huellas": [
+"cae71e61339b5516"
+]
+},
+".agents/skills/covers-and-mockups/SKILL.md": {
+"desde": 1,
+"huellas": [
+"2a7d00fb7ebc5dcf"
+]
+},
+".agents/skills/ebook-de-cero/SKILL.md": {
+"desde": 1,
+"huellas": [
+"29e2f0af65fd52e4"
+]
+},
+".agents/skills/ebook-from-scratch/SKILL.md": {
+"desde": 1,
+"huellas": [
+"3910f568ac865a2e"
+]
+},
+".agents/skills/empezar/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ca183b19aff465d5"
+]
+},
+".agents/skills/entrevistame/SKILL.md": {
+"desde": 1,
+"huellas": [
+"63767ac96c031184"
+]
+},
+".agents/skills/evaluar-landing/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ed07ba6a9b7bc3c9"
+]
+},
+".agents/skills/evaluate-landing/SKILL.md": {
+"desde": 1,
+"huellas": [
+"91daaa015a2a8d9c"
+]
+},
+".agents/skills/formatos-de-video/SKILL.md": {
+"desde": 1,
+"huellas": [
+"3e5555af2e9d3a7c"
+]
+},
+".agents/skills/guiones-y-copys/SKILL.md": {
+"desde": 1,
+"huellas": [
+"6288a1ec31b08631"
+]
+},
+".agents/skills/improve-a-task/SKILL.md": {
+"desde": 1,
+"huellas": [
+"a254ead34460817e"
+]
+},
+".agents/skills/interview-me/SKILL.md": {
+"desde": 1,
+"huellas": [
+"010d8ab9f873e21f"
+]
+},
+".agents/skills/investigacion-y-contenido/SKILL.md": {
+"desde": 1,
+"huellas": [
+"f3572a39949fd31f"
+]
+},
+".agents/skills/landing-de-venta/SKILL.md": {
+"desde": 1,
+"huellas": [
+"d65b10211034a406"
+]
+},
+".agents/skills/lanzar-producto/SKILL.md": {
+"desde": 1,
+"huellas": [
+"2f90ce5c7d9993a4"
+]
+},
+".agents/skills/launch-product/SKILL.md": {
+"desde": 1,
+"huellas": [
+"cf306c4cfc57a2e6"
+]
+},
+".agents/skills/learn/SKILL.md": {
+"desde": 1,
+"huellas": [
+"b1af285246eef740"
+]
+},
+".agents/skills/lecciones-del-dia/SKILL.md": {
+"desde": 1,
+"huellas": [
+"e098c6dc4e40aa46"
+]
+},
+".agents/skills/lessons-of-the-day/SKILL.md": {
+"desde": 1,
+"huellas": [
+"f86306dc27445691"
+]
+},
+".agents/skills/manana/SKILL.md": {
+"desde": 1,
+"huellas": [
+"1e64c4acd555b1f1"
+]
+},
+".agents/skills/meeting-summary/SKILL.md": {
+"desde": 1,
+"huellas": [
+"7ca60f4e58cc9bcb"
+]
+},
+".agents/skills/mejorar-una-tarea/SKILL.md": {
+"desde": 1,
+"huellas": [
+"dec6f973119ae733"
+]
+},
+".agents/skills/memoria-y-skills/SKILL.md": {
+"desde": 1,
+"huellas": [
+"684a6acda186d2a8"
+]
+},
+".agents/skills/memory-and-skills/SKILL.md": {
+"desde": 1,
+"huellas": [
+"3c58e38be5f3d90d"
+]
+},
+".agents/skills/month-end-close/SKILL.md": {
+"desde": 1,
+"huellas": [
+"b5187241d7248597"
+]
+},
+".agents/skills/morning/SKILL.md": {
+"desde": 1,
+"huellas": [
+"dab7b8753ac005e6",
+"b8c494d6c67eaab1"
+]
+},
+".agents/skills/ordenar/SKILL.md": {
+"desde": 1,
+"huellas": [
+"9d1c8d4e899abfc9"
+]
+},
+".agents/skills/organic-content/SKILL.md": {
+"desde": 1,
+"huellas": [
+"68a0701676eff184"
+]
+},
+".agents/skills/presupuesto-rapido/SKILL.md": {
+"desde": 1,
+"huellas": [
+"686c3d921259a697"
+]
+},
+".agents/skills/profesion-abogado/SKILL.md": {
+"desde": 1,
+"huellas": [
+"0ab30fd0d39498ae"
+]
+},
+".agents/skills/profesion-arquitecto/SKILL.md": {
+"desde": 1,
+"huellas": [
+"97c38014d4118363"
+]
+},
+".agents/skills/profesion-comerciante/SKILL.md": {
+"desde": 1,
+"huellas": [
+"1468c113bb25f50f"
+]
+},
+".agents/skills/profesion-consultor/SKILL.md": {
+"desde": 1,
+"huellas": [
+"fa3eea18b599715e"
+]
+},
+".agents/skills/profesion-contador/SKILL.md": {
+"desde": 1,
+"huellas": [
+"7a03b4731cc3af59"
+]
+},
+".agents/skills/profesion-disenador/SKILL.md": {
+"desde": 1,
+"huellas": [
+"68189aed1e1bdb36"
+]
+},
+".agents/skills/profesion-docente/SKILL.md": {
+"desde": 1,
+"huellas": [
+"abbc371680484a4a"
+]
+},
+".agents/skills/profesion-emprendedor/SKILL.md": {
+"desde": 1,
+"huellas": [
+"622d091335366b3c"
+]
+},
+".agents/skills/profesion-gastronomia/SKILL.md": {
+"desde": 1,
+"huellas": [
+"19eb34352a5b363b"
+]
+},
+".agents/skills/profesion-inmobiliaria/SKILL.md": {
+"desde": 1,
+"huellas": [
+"fdb3b800c7b16ed1"
+]
+},
+".agents/skills/profesion-marketing/SKILL.md": {
+"desde": 1,
+"huellas": [
+"f806398adab9433e"
+]
+},
+".agents/skills/profesion-medico/SKILL.md": {
+"desde": 1,
+"huellas": [
+"a29f68e8e8d6664c"
+]
+},
+".agents/skills/profesion-nutricionista/SKILL.md": {
+"desde": 1,
+"huellas": [
+"15bd96ed61a579f9"
+]
+},
+".agents/skills/profesion-odontologo/SKILL.md": {
+"desde": 1,
+"huellas": [
+"0f0990af708c99d2"
+]
+},
+".agents/skills/profesion-oficios/SKILL.md": {
+"desde": 1,
+"huellas": [
+"4e0a025c58774f13"
+]
+},
+".agents/skills/profesion-psicologo/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ba38864126540f25"
+]
+},
+".agents/skills/profesion-recursos-humanos/SKILL.md": {
+"desde": 1,
+"huellas": [
+"706f1ec10ca552d2"
+]
+},
+".agents/skills/profesion-veterinario/SKILL.md": {
+"desde": 1,
+"huellas": [
+"8f8e4608a4db54a8"
+]
+},
+".agents/skills/profession-accountant/SKILL.md": {
+"desde": 1,
+"huellas": [
+"a19d42f632cf509d"
+]
+},
+".agents/skills/profession-architect/SKILL.md": {
+"desde": 1,
+"huellas": [
+"304b32ea90a29cfa"
+]
+},
+".agents/skills/profession-consultant/SKILL.md": {
+"desde": 1,
+"huellas": [
+"6afa697704fe7d9e"
+]
+},
+".agents/skills/profession-dentist/SKILL.md": {
+"desde": 1,
+"huellas": [
+"01014d022994199e"
+]
+},
+".agents/skills/profession-designer/SKILL.md": {
+"desde": 1,
+"huellas": [
+"979e03bb2d2526a7"
+]
+},
+".agents/skills/profession-doctor/SKILL.md": {
+"desde": 1,
+"huellas": [
+"f28b5c750a311ffe"
+]
+},
+".agents/skills/profession-entrepreneur/SKILL.md": {
+"desde": 1,
+"huellas": [
+"e642bbe0e16c6805"
+]
+},
+".agents/skills/profession-food-service/SKILL.md": {
+"desde": 1,
+"huellas": [
+"9405b316fdd9a13c"
+]
+},
+".agents/skills/profession-human-resources/SKILL.md": {
+"desde": 1,
+"huellas": [
+"c26ff6e63164146a"
+]
+},
+".agents/skills/profession-lawyer/SKILL.md": {
+"desde": 1,
+"huellas": [
+"cdffc5caac556247"
+]
+},
+".agents/skills/profession-marketing/SKILL.md": {
+"desde": 1,
+"huellas": [
+"acc38c87c5f94514"
+]
+},
+".agents/skills/profession-nutritionist/SKILL.md": {
+"desde": 1,
+"huellas": [
+"79e8ae1019f04f3a"
+]
+},
+".agents/skills/profession-psychologist/SKILL.md": {
+"desde": 1,
+"huellas": [
+"514a26439f0809aa"
+]
+},
+".agents/skills/profession-real-estate/SKILL.md": {
+"desde": 1,
+"huellas": [
+"c0e14cdfbcc7996c"
+]
+},
+".agents/skills/profession-shop-owner/SKILL.md": {
+"desde": 1,
+"huellas": [
+"0fe812f6d194bf29"
+]
+},
+".agents/skills/profession-teacher/SKILL.md": {
+"desde": 1,
+"huellas": [
+"5f7d56fb6c93358f"
+]
+},
+".agents/skills/profession-trades/SKILL.md": {
+"desde": 1,
+"huellas": [
+"33d7e88812c47bd0"
+]
+},
+".agents/skills/profession-veterinarian/SKILL.md": {
+"desde": 1,
+"huellas": [
+"b23947f9563d4b7c"
+]
+},
+".agents/skills/profit-and-cash/SKILL.md": {
+"desde": 1,
+"huellas": [
+"6c1dffecd545a87b"
+]
+},
+".agents/skills/profit-y-caja/SKILL.md": {
+"desde": 1,
+"huellas": [
+"3903b7bde1bbb69d"
+]
+},
+".agents/skills/quick-quote/SKILL.md": {
+"desde": 1,
+"huellas": [
+"fbd1f24d143a7dd4"
+]
+},
+".agents/skills/quiz-funnel/SKILL.md": {
+"desde": 1,
+"huellas": [
+"82f5bcf06937345a",
+"f477396c04111926"
+]
+},
+".agents/skills/reclamos-y-devoluciones/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ea5ce623e8143581"
+]
+},
+".agents/skills/reply-in-my-voice/SKILL.md": {
+"desde": 1,
+"huellas": [
+"86299a79b41260ee"
+]
+},
+".agents/skills/research-and-content/SKILL.md": {
+"desde": 1,
+"huellas": [
+"424f722107b16177"
+]
+},
+".agents/skills/responder-con-mi-voz/SKILL.md": {
+"desde": 1,
+"huellas": [
+"72397e7648064fa9"
+]
+},
+".agents/skills/resumen-de-reunion/SKILL.md": {
+"desde": 1,
+"huellas": [
+"b4267322f79d444c"
+]
+},
+".agents/skills/resumen-semanal/SKILL.md": {
+"desde": 1,
+"huellas": [
+"93014cb5b1c1aa96"
+]
+},
+".agents/skills/revisar-mi-cerebro/SKILL.md": {
+"desde": 1,
+"huellas": [
+"8edd183f405c0728"
+]
+},
+".agents/skills/sales-landing/SKILL.md": {
+"desde": 1,
+"huellas": [
+"30c043a2b9b6cd4a"
+]
+},
+".agents/skills/sales-video-and-testimonials/SKILL.md": {
+"desde": 1,
+"huellas": [
+"c92aa4c9b5c166e4"
+]
+},
+".agents/skills/scripts-and-copy/SKILL.md": {
+"desde": 1,
+"huellas": [
+"f2c603bde0138e7f"
+]
+},
+".agents/skills/see-options/SKILL.md": {
+"desde": 2,
+"huellas": [
+"c74996c5d5cb6119"
+]
+},
+".agents/skills/set-up-agents/SKILL.md": {
+"desde": 2,
+"huellas": [
+"2212c34446d9174b"
+]
+},
+".agents/skills/set-up-assistants/SKILL.md": {
+"desde": 2,
+"huellas": [
+"1411c61865576955"
+]
+},
+".agents/skills/set-up-backup/SKILL.md": {
+"desde": 2,
+"huellas": [
+"5efb9320cc3c114d"
+]
+},
+".agents/skills/set-up-email/SKILL.md": {
+"desde": 2,
+"huellas": [
+"f9ac93c84fca5072"
+]
+},
+".agents/skills/set-up-expert/SKILL.md": {
+"desde": 2,
+"huellas": [
+"e6736cb44f942c24"
+]
+},
+".agents/skills/set-up-instagram/SKILL.md": {
+"desde": 2,
+"huellas": [
+"9b3e9eff7eda389e"
+]
+},
+".agents/skills/set-up-meta/SKILL.md": {
+"desde": 2,
+"huellas": [
+"35690dfb5b9b65bc"
+]
+},
+".agents/skills/set-up-page/SKILL.md": {
+"desde": 2,
+"huellas": [
+"a785f3a52c62880e"
+]
+},
+".agents/skills/set-up-phone/SKILL.md": {
+"desde": 2,
+"huellas": [
+"9bb851e804eab9da"
+]
+},
+".agents/skills/set-up-product/SKILL.md": {
+"desde": 2,
+"huellas": [
+"5ac8991d84b26831"
+]
+},
+".agents/skills/set-up-reminders/SKILL.md": {
+"desde": 2,
+"huellas": [
+"a41adc87f25b1732"
+]
+},
+".agents/skills/set-up-telegram/SKILL.md": {
+"desde": 2,
+"huellas": [
+"4a44437048c58f9c"
+]
+},
+".agents/skills/set-up-whatsapp/SKILL.md": {
+"desde": 2,
+"huellas": [
+"bea5a4bbe53fb47c"
+]
+},
+".agents/skills/start/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ae697572f9445d0c",
+"cc333da0defd285b"
+]
+},
+".agents/skills/support-inbox/SKILL.md": {
+"desde": 1,
+"huellas": [
+"15e839699b9ac490"
+]
+},
+".agents/skills/tapas-y-mockups/SKILL.md": {
+"desde": 1,
+"huellas": [
+"b484634647f622aa"
+]
+},
+".agents/skills/tidy-up/SKILL.md": {
+"desde": 1,
+"huellas": [
+"56237892566180d9"
+]
+},
+".agents/skills/traducir-libro/SKILL.md": {
+"desde": 1,
+"huellas": [
+"8867b57ff0330ae8"
+]
+},
+".agents/skills/transcribe-video/SKILL.md": {
+"desde": 1,
+"huellas": [
+"e56d8c0abecde0bb"
+]
+},
+".agents/skills/transcribir-video/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ed4d099bcd775869"
+]
+},
+".agents/skills/translate-book/SKILL.md": {
+"desde": 1,
+"huellas": [
+"42a7fe696ddfd24f"
+]
+},
+".agents/skills/update-my-brain/SKILL.md": {
+"desde": 2,
+"huellas": [
+"28525071214c072d"
+]
+},
+".agents/skills/video-de-venta-y-testimonios/SKILL.md": {
+"desde": 1,
+"huellas": [
+"1b3c17837e0ab960"
+]
+},
+".agents/skills/video-formats/SKILL.md": {
+"desde": 1,
+"huellas": [
+"7e8493bb3b5721c3"
+]
+},
+".agents/skills/viralidad/SKILL.md": {
+"desde": 1,
+"huellas": [
+"06e01e3b33675eb2"
+]
+},
+".agents/skills/virality/SKILL.md": {
+"desde": 1,
+"huellas": [
+"2cc3e4d674368637"
+]
+},
+".agents/skills/weekly-summary/SKILL.md": {
+"desde": 1,
+"huellas": [
+"bac2b4a9feed44e3"
+]
+},
+".agents/skills/whatsapp/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ec55eb373a832d0a",
+"3bf86da0c41985d0"
+]
+},
+".claude/agents/auditor-de-contenido.md": {
+"desde": 1,
+"huellas": [
+"8e248954a06ad5bc"
+]
+},
+".claude/agents/content-auditor.md": {
+"desde": 1,
+"huellas": [
+"080f5ec5da628d73"
+]
+},
+".claude/agents/draft-reviewer.md": {
+"desde": 1,
+"huellas": [
+"06e7c44a5be8d368"
+]
+},
+".claude/agents/investigador.md": {
+"desde": 1,
+"huellas": [
+"1f401b78fef267af"
+]
+},
+".claude/agents/invoice-organizer.md": {
+"desde": 1,
+"huellas": [
+"f48a7b630ad26ee7"
+]
+},
+".claude/agents/landing-reviewer.md": {
+"desde": 1,
+"huellas": [
+"07636e3d56ef1a7f"
+]
+},
+".claude/agents/native-translator.md": {
+"desde": 1,
+"huellas": [
+"2441280ad3eab9e5"
+]
+},
+".claude/agents/ordenador-de-facturas.md": {
+"desde": 1,
+"huellas": [
+"d088254535ca8e99"
+]
+},
+".claude/agents/researcher.md": {
+"desde": 1,
+"huellas": [
+"02d3a0a4624633a1"
+]
+},
+".claude/agents/revisor-de-borradores.md": {
+"desde": 1,
+"huellas": [
+"4fe80d1367c58a25"
+]
+},
+".claude/agents/revisor-de-landing.md": {
+"desde": 1,
+"huellas": [
+"b1be11408b3ab725"
+]
+},
+".claude/agents/revisor-de-reglas.md": {
+"desde": 1,
+"huellas": [
+"d783b00ac2ca808c"
+]
+},
+".claude/agents/rules-reviewer.md": {
+"desde": 1,
+"huellas": [
+"373984ad406f7b7e"
+]
+},
+".claude/agents/traductor-nativo.md": {
+"desde": 1,
+"huellas": [
+"b3e34f5e6a932a04"
+]
+},
+".claude/settings.json": {
+"desde": 1,
+"huellas": [
+"5583806fdc951a52",
+"39917a13f52b7e7e"
+]
+},
+".claude/skills/answer-on-telegram/SKILL.md": {
+"desde": 2,
+"huellas": [
+"a467bc0ce16223d0"
+]
+},
+".claude/skills/aprender/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ed83943b6c8b3876"
+]
+},
+".claude/skills/brief-angle-offer/SKILL.md": {
+"desde": 1,
+"huellas": [
+"2f46926c8c4efd88"
+]
+},
+".claude/skills/brief-angulo-oferta/SKILL.md": {
+"desde": 1,
+"huellas": [
+"8dbb35f7da2d4f95"
+]
+},
+".claude/skills/casilla-de-soporte/SKILL.md": {
+"desde": 1,
+"huellas": [
+"db34e140e6951c95"
+]
+},
+".claude/skills/check-my-brain/SKILL.md": {
+"desde": 1,
+"huellas": [
+"9f43119456f94f35"
+]
+},
+".claude/skills/cierre-del-mes/SKILL.md": {
+"desde": 1,
+"huellas": [
+"e18dc87eaac904c4"
+]
+},
+".claude/skills/comentarios-y-dms/SKILL.md": {
+"desde": 1,
+"huellas": [
+"0af5aed70345f9b7"
+]
+},
+".claude/skills/comments-and-dms/SKILL.md": {
+"desde": 1,
+"huellas": [
+"5d6973c57336342a"
+]
+},
+".claude/skills/complaints-and-refunds/SKILL.md": {
+"desde": 1,
+"huellas": [
+"6079972dc0a99a97"
+]
+},
+".claude/skills/contenido-organico/SKILL.md": {
+"desde": 1,
+"huellas": [
+"cae71e61339b5516"
+]
+},
+".claude/skills/covers-and-mockups/SKILL.md": {
+"desde": 1,
+"huellas": [
+"2a7d00fb7ebc5dcf"
+]
+},
+".claude/skills/ebook-de-cero/SKILL.md": {
+"desde": 1,
+"huellas": [
+"29e2f0af65fd52e4"
+]
+},
+".claude/skills/ebook-from-scratch/SKILL.md": {
+"desde": 1,
+"huellas": [
+"3910f568ac865a2e"
+]
+},
+".claude/skills/empezar/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ca183b19aff465d5"
+]
+},
+".claude/skills/entrevistame/SKILL.md": {
+"desde": 1,
+"huellas": [
+"63767ac96c031184"
+]
+},
+".claude/skills/evaluar-landing/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ed07ba6a9b7bc3c9"
+]
+},
+".claude/skills/evaluate-landing/SKILL.md": {
+"desde": 1,
+"huellas": [
+"91daaa015a2a8d9c"
+]
+},
+".claude/skills/formatos-de-video/SKILL.md": {
+"desde": 1,
+"huellas": [
+"3e5555af2e9d3a7c"
+]
+},
+".claude/skills/guiones-y-copys/SKILL.md": {
+"desde": 1,
+"huellas": [
+"6288a1ec31b08631"
+]
+},
+".claude/skills/improve-a-task/SKILL.md": {
+"desde": 1,
+"huellas": [
+"a254ead34460817e"
+]
+},
+".claude/skills/interview-me/SKILL.md": {
+"desde": 1,
+"huellas": [
+"010d8ab9f873e21f"
+]
+},
+".claude/skills/investigacion-y-contenido/SKILL.md": {
+"desde": 1,
+"huellas": [
+"f3572a39949fd31f"
+]
+},
+".claude/skills/landing-de-venta/SKILL.md": {
+"desde": 1,
+"huellas": [
+"d65b10211034a406"
+]
+},
+".claude/skills/lanzar-producto/SKILL.md": {
+"desde": 1,
+"huellas": [
+"2f90ce5c7d9993a4"
+]
+},
+".claude/skills/launch-product/SKILL.md": {
+"desde": 1,
+"huellas": [
+"cf306c4cfc57a2e6"
+]
+},
+".claude/skills/learn/SKILL.md": {
+"desde": 1,
+"huellas": [
+"b1af285246eef740"
+]
+},
+".claude/skills/lecciones-del-dia/SKILL.md": {
+"desde": 1,
+"huellas": [
+"e098c6dc4e40aa46"
+]
+},
+".claude/skills/lessons-of-the-day/SKILL.md": {
+"desde": 1,
+"huellas": [
+"f86306dc27445691"
+]
+},
+".claude/skills/manana/SKILL.md": {
+"desde": 1,
+"huellas": [
+"1e64c4acd555b1f1"
+]
+},
+".claude/skills/meeting-summary/SKILL.md": {
+"desde": 1,
+"huellas": [
+"7ca60f4e58cc9bcb"
+]
+},
+".claude/skills/mejorar-una-tarea/SKILL.md": {
+"desde": 1,
+"huellas": [
+"dec6f973119ae733"
+]
+},
+".claude/skills/memoria-y-skills/SKILL.md": {
+"desde": 1,
+"huellas": [
+"684a6acda186d2a8"
+]
+},
+".claude/skills/memory-and-skills/SKILL.md": {
+"desde": 1,
+"huellas": [
+"3c58e38be5f3d90d"
+]
+},
+".claude/skills/month-end-close/SKILL.md": {
+"desde": 1,
+"huellas": [
+"b5187241d7248597"
+]
+},
+".claude/skills/morning/SKILL.md": {
+"desde": 1,
+"huellas": [
+"dab7b8753ac005e6",
+"b8c494d6c67eaab1"
+]
+},
+".claude/skills/ordenar/SKILL.md": {
+"desde": 1,
+"huellas": [
+"9d1c8d4e899abfc9"
+]
+},
+".claude/skills/organic-content/SKILL.md": {
+"desde": 1,
+"huellas": [
+"68a0701676eff184"
+]
+},
+".claude/skills/presupuesto-rapido/SKILL.md": {
+"desde": 1,
+"huellas": [
+"686c3d921259a697"
+]
+},
+".claude/skills/profesion-abogado/SKILL.md": {
+"desde": 1,
+"huellas": [
+"0ab30fd0d39498ae"
+]
+},
+".claude/skills/profesion-arquitecto/SKILL.md": {
+"desde": 1,
+"huellas": [
+"97c38014d4118363"
+]
+},
+".claude/skills/profesion-comerciante/SKILL.md": {
+"desde": 1,
+"huellas": [
+"1468c113bb25f50f"
+]
+},
+".claude/skills/profesion-consultor/SKILL.md": {
+"desde": 1,
+"huellas": [
+"fa3eea18b599715e"
+]
+},
+".claude/skills/profesion-contador/SKILL.md": {
+"desde": 1,
+"huellas": [
+"7a03b4731cc3af59"
+]
+},
+".claude/skills/profesion-disenador/SKILL.md": {
+"desde": 1,
+"huellas": [
+"68189aed1e1bdb36"
+]
+},
+".claude/skills/profesion-docente/SKILL.md": {
+"desde": 1,
+"huellas": [
+"abbc371680484a4a"
+]
+},
+".claude/skills/profesion-emprendedor/SKILL.md": {
+"desde": 1,
+"huellas": [
+"622d091335366b3c"
+]
+},
+".claude/skills/profesion-gastronomia/SKILL.md": {
+"desde": 1,
+"huellas": [
+"19eb34352a5b363b"
+]
+},
+".claude/skills/profesion-inmobiliaria/SKILL.md": {
+"desde": 1,
+"huellas": [
+"fdb3b800c7b16ed1"
+]
+},
+".claude/skills/profesion-marketing/SKILL.md": {
+"desde": 1,
+"huellas": [
+"f806398adab9433e"
+]
+},
+".claude/skills/profesion-medico/SKILL.md": {
+"desde": 1,
+"huellas": [
+"a29f68e8e8d6664c"
+]
+},
+".claude/skills/profesion-nutricionista/SKILL.md": {
+"desde": 1,
+"huellas": [
+"15bd96ed61a579f9"
+]
+},
+".claude/skills/profesion-odontologo/SKILL.md": {
+"desde": 1,
+"huellas": [
+"0f0990af708c99d2"
+]
+},
+".claude/skills/profesion-oficios/SKILL.md": {
+"desde": 1,
+"huellas": [
+"4e0a025c58774f13"
+]
+},
+".claude/skills/profesion-psicologo/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ba38864126540f25"
+]
+},
+".claude/skills/profesion-recursos-humanos/SKILL.md": {
+"desde": 1,
+"huellas": [
+"706f1ec10ca552d2"
+]
+},
+".claude/skills/profesion-veterinario/SKILL.md": {
+"desde": 1,
+"huellas": [
+"8f8e4608a4db54a8"
+]
+},
+".claude/skills/profession-accountant/SKILL.md": {
+"desde": 1,
+"huellas": [
+"a19d42f632cf509d"
+]
+},
+".claude/skills/profession-architect/SKILL.md": {
+"desde": 1,
+"huellas": [
+"304b32ea90a29cfa"
+]
+},
+".claude/skills/profession-consultant/SKILL.md": {
+"desde": 1,
+"huellas": [
+"6afa697704fe7d9e"
+]
+},
+".claude/skills/profession-dentist/SKILL.md": {
+"desde": 1,
+"huellas": [
+"01014d022994199e"
+]
+},
+".claude/skills/profession-designer/SKILL.md": {
+"desde": 1,
+"huellas": [
+"979e03bb2d2526a7"
+]
+},
+".claude/skills/profession-doctor/SKILL.md": {
+"desde": 1,
+"huellas": [
+"f28b5c750a311ffe"
+]
+},
+".claude/skills/profession-entrepreneur/SKILL.md": {
+"desde": 1,
+"huellas": [
+"e642bbe0e16c6805"
+]
+},
+".claude/skills/profession-food-service/SKILL.md": {
+"desde": 1,
+"huellas": [
+"9405b316fdd9a13c"
+]
+},
+".claude/skills/profession-human-resources/SKILL.md": {
+"desde": 1,
+"huellas": [
+"c26ff6e63164146a"
+]
+},
+".claude/skills/profession-lawyer/SKILL.md": {
+"desde": 1,
+"huellas": [
+"cdffc5caac556247"
+]
+},
+".claude/skills/profession-marketing/SKILL.md": {
+"desde": 1,
+"huellas": [
+"acc38c87c5f94514"
+]
+},
+".claude/skills/profession-nutritionist/SKILL.md": {
+"desde": 1,
+"huellas": [
+"79e8ae1019f04f3a"
+]
+},
+".claude/skills/profession-psychologist/SKILL.md": {
+"desde": 1,
+"huellas": [
+"514a26439f0809aa"
+]
+},
+".claude/skills/profession-real-estate/SKILL.md": {
+"desde": 1,
+"huellas": [
+"c0e14cdfbcc7996c"
+]
+},
+".claude/skills/profession-shop-owner/SKILL.md": {
+"desde": 1,
+"huellas": [
+"0fe812f6d194bf29"
+]
+},
+".claude/skills/profession-teacher/SKILL.md": {
+"desde": 1,
+"huellas": [
+"5f7d56fb6c93358f"
+]
+},
+".claude/skills/profession-trades/SKILL.md": {
+"desde": 1,
+"huellas": [
+"33d7e88812c47bd0"
+]
+},
+".claude/skills/profession-veterinarian/SKILL.md": {
+"desde": 1,
+"huellas": [
+"b23947f9563d4b7c"
+]
+},
+".claude/skills/profit-and-cash/SKILL.md": {
+"desde": 1,
+"huellas": [
+"6c1dffecd545a87b"
+]
+},
+".claude/skills/profit-y-caja/SKILL.md": {
+"desde": 1,
+"huellas": [
+"3903b7bde1bbb69d"
+]
+},
+".claude/skills/quick-quote/SKILL.md": {
+"desde": 1,
+"huellas": [
+"fbd1f24d143a7dd4"
+]
+},
+".claude/skills/quiz-funnel/SKILL.md": {
+"desde": 1,
+"huellas": [
+"82f5bcf06937345a",
+"f477396c04111926"
+]
+},
+".claude/skills/reclamos-y-devoluciones/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ea5ce623e8143581"
+]
+},
+".claude/skills/reply-in-my-voice/SKILL.md": {
+"desde": 1,
+"huellas": [
+"86299a79b41260ee"
+]
+},
+".claude/skills/research-and-content/SKILL.md": {
+"desde": 1,
+"huellas": [
+"424f722107b16177"
+]
+},
+".claude/skills/responder-con-mi-voz/SKILL.md": {
+"desde": 1,
+"huellas": [
+"72397e7648064fa9"
+]
+},
+".claude/skills/resumen-de-reunion/SKILL.md": {
+"desde": 1,
+"huellas": [
+"b4267322f79d444c"
+]
+},
+".claude/skills/resumen-semanal/SKILL.md": {
+"desde": 1,
+"huellas": [
+"93014cb5b1c1aa96"
+]
+},
+".claude/skills/revisar-mi-cerebro/SKILL.md": {
+"desde": 1,
+"huellas": [
+"8edd183f405c0728"
+]
+},
+".claude/skills/sales-landing/SKILL.md": {
+"desde": 1,
+"huellas": [
+"30c043a2b9b6cd4a"
+]
+},
+".claude/skills/sales-video-and-testimonials/SKILL.md": {
+"desde": 1,
+"huellas": [
+"c92aa4c9b5c166e4"
+]
+},
+".claude/skills/scripts-and-copy/SKILL.md": {
+"desde": 1,
+"huellas": [
+"f2c603bde0138e7f"
+]
+},
+".claude/skills/see-options/SKILL.md": {
+"desde": 2,
+"huellas": [
+"c74996c5d5cb6119"
+]
+},
+".claude/skills/set-up-agents/SKILL.md": {
+"desde": 2,
+"huellas": [
+"2212c34446d9174b"
+]
+},
+".claude/skills/set-up-assistants/SKILL.md": {
+"desde": 2,
+"huellas": [
+"1411c61865576955"
+]
+},
+".claude/skills/set-up-backup/SKILL.md": {
+"desde": 2,
+"huellas": [
+"5efb9320cc3c114d"
+]
+},
+".claude/skills/set-up-email/SKILL.md": {
+"desde": 2,
+"huellas": [
+"f9ac93c84fca5072"
+]
+},
+".claude/skills/set-up-expert/SKILL.md": {
+"desde": 2,
+"huellas": [
+"e6736cb44f942c24"
+]
+},
+".claude/skills/set-up-instagram/SKILL.md": {
+"desde": 2,
+"huellas": [
+"9b3e9eff7eda389e"
+]
+},
+".claude/skills/set-up-meta/SKILL.md": {
+"desde": 2,
+"huellas": [
+"35690dfb5b9b65bc"
+]
+},
+".claude/skills/set-up-page/SKILL.md": {
+"desde": 2,
+"huellas": [
+"a785f3a52c62880e"
+]
+},
+".claude/skills/set-up-phone/SKILL.md": {
+"desde": 2,
+"huellas": [
+"9bb851e804eab9da"
+]
+},
+".claude/skills/set-up-product/SKILL.md": {
+"desde": 2,
+"huellas": [
+"5ac8991d84b26831"
+]
+},
+".claude/skills/set-up-reminders/SKILL.md": {
+"desde": 2,
+"huellas": [
+"a41adc87f25b1732"
+]
+},
+".claude/skills/set-up-telegram/SKILL.md": {
+"desde": 2,
+"huellas": [
+"4a44437048c58f9c"
+]
+},
+".claude/skills/set-up-whatsapp/SKILL.md": {
+"desde": 2,
+"huellas": [
+"bea5a4bbe53fb47c"
+]
+},
+".claude/skills/start/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ae697572f9445d0c",
+"cc333da0defd285b"
+]
+},
+".claude/skills/support-inbox/SKILL.md": {
+"desde": 1,
+"huellas": [
+"15e839699b9ac490"
+]
+},
+".claude/skills/tapas-y-mockups/SKILL.md": {
+"desde": 1,
+"huellas": [
+"b484634647f622aa"
+]
+},
+".claude/skills/tidy-up/SKILL.md": {
+"desde": 1,
+"huellas": [
+"56237892566180d9"
+]
+},
+".claude/skills/traducir-libro/SKILL.md": {
+"desde": 1,
+"huellas": [
+"8867b57ff0330ae8"
+]
+},
+".claude/skills/transcribe-video/SKILL.md": {
+"desde": 1,
+"huellas": [
+"e56d8c0abecde0bb"
+]
+},
+".claude/skills/transcribir-video/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ed4d099bcd775869"
+]
+},
+".claude/skills/translate-book/SKILL.md": {
+"desde": 1,
+"huellas": [
+"42a7fe696ddfd24f"
+]
+},
+".claude/skills/update-my-brain/SKILL.md": {
+"desde": 2,
+"huellas": [
+"28525071214c072d"
+]
+},
+".claude/skills/video-de-venta-y-testimonios/SKILL.md": {
+"desde": 1,
+"huellas": [
+"1b3c17837e0ab960"
+]
+},
+".claude/skills/video-formats/SKILL.md": {
+"desde": 1,
+"huellas": [
+"7e8493bb3b5721c3"
+]
+},
+".claude/skills/viralidad/SKILL.md": {
+"desde": 1,
+"huellas": [
+"06e01e3b33675eb2"
+]
+},
+".claude/skills/virality/SKILL.md": {
+"desde": 1,
+"huellas": [
+"2cc3e4d674368637"
+]
+},
+".claude/skills/weekly-summary/SKILL.md": {
+"desde": 1,
+"huellas": [
+"bac2b4a9feed44e3"
+]
+},
+".claude/skills/whatsapp/SKILL.md": {
+"desde": 1,
+"huellas": [
+"ec55eb373a832d0a",
+"3bf86da0c41985d0"
+]
+},
+".env.ejemplo": {
+"desde": 1,
+"huellas": [
+"518d8c5730f5d20c"
+]
+},
+".env.example": {
+"desde": 1,
+"huellas": [
+"5890494b9331496b"
+]
+},
+".gitattributes": {
+"desde": 1,
+"huellas": [
+"d60f352d0db1404c"
+]
+},
+".gitignore": {
+"desde": 1,
+"huellas": [
+"bc4fdabe39fb89ce",
+"e4a408e1ae145bd7"
+]
+},
+"AGENTS.md": {
+"desde": 1,
+"huellas": [
+"a4988052ffdfe67e",
+"13ea8235dc189f10"
+]
+},
+"CLAUDE.md": {
+"desde": 1,
+"huellas": [
+"901d62442f68f5b6",
+"88d9a54edf98a51c"
+]
+},
+"LICENCIA.md": {
+"desde": 1,
+"huellas": [
+"978731df12a74eb6"
+]
+},
+"LICENSE.md": {
+"desde": 1,
+"huellas": [
+"978731df12a74eb6"
+]
+},
+"README.md": {
+"desde": 1,
+"huellas": [
+"6b40f7978468940b",
+"afc5b7dcc8c74703",
+"3b083293a5a48861",
+"5c0e3d9dd07f19bd"
+]
+},
+"agentes/01-presupuestos-sin-respuesta.md": {
+"desde": 1,
+"huellas": [
+"8b11b68a1c80a030"
+]
+},
+"agentes/02-las-citas-de-manana.md": {
+"desde": 1,
+"huellas": [
+"d0d44df0b9898751"
+]
+},
+"agentes/03-consulta-nueva-desde-la-web.md": {
+"desde": 1,
+"huellas": [
+"eeb48afbcc570d08"
+]
+},
+"agentes/04-resenas-de-google.md": {
+"desde": 1,
+"huellas": [
+"6e78e025213e1db8"
+]
+},
+"agentes/05-radar-del-sector.md": {
+"desde": 1,
+"huellas": [
+"28c33b7c282c4685"
+]
+},
+"agentes/06-vencimientos-de-clientes.md": {
+"desde": 1,
+"huellas": [
+"63a55004075f128a"
+]
+},
+"agentes/07-facturas-por-cobrar.md": {
+"desde": 1,
+"huellas": [
+"9813312746dbbdd0"
+]
+},
+"agentes/08-despues-de-la-reunion.md": {
+"desde": 1,
+"huellas": [
+"321ebf681c60d2da"
+]
+},
+"agentes/09-cliente-nuevo.md": {
+"desde": 1,
+"huellas": [
+"3c3743eea914c06e"
+]
+},
+"agentes/10-publicaciones-de-la-semana.md": {
+"desde": 1,
+"huellas": [
+"ef7af44d574c226c"
+]
+},
+"agentes/11-proveedores-bajo-control.md": {
+"desde": 1,
+"huellas": [
+"64529b04ef4e4293"
+]
+},
+"agentes/12-el-correo-del-viernes.md": {
+"desde": 1,
+"huellas": [
+"68520e5e1405ca27"
+]
+},
+"agentes/13-vencimientos-de-la-casa.md": {
+"desde": 1,
+"huellas": [
+"57fb3aff5c7d64f6"
+]
+},
+"agentes/14-el-viaje-organizado.md": {
+"desde": 1,
+"huellas": [
+"59b84cbaa3b0e3bc"
+]
+},
+"agentes/15-la-familia-en-orden.md": {
+"desde": 1,
+"huellas": [
+"ab4d51f8fa2d579c"
+]
+},
+"agentes/16-el-aviso-de-cada-manana.md": {
+"desde": 1,
+"huellas": [
+"0464f4ba4fde3e8c"
+]
+},
+"agentes/LEEME.md": {
+"desde": 1,
+"huellas": [
+"97499d7fc1fa3d45"
+]
+},
+"agents/01-unanswered-quotes.md": {
+"desde": 1,
+"huellas": [
+"0ef0537b8a4d12c7"
+]
+},
+"agents/02-tomorrows-appointments.md": {
+"desde": 1,
+"huellas": [
+"566e7622c82ca729"
+]
+},
+"agents/03-new-web-inquiry.md": {
+"desde": 1,
+"huellas": [
+"eeb48afbcc570d08"
+]
+},
+"agents/04-google-reviews.md": {
+"desde": 1,
+"huellas": [
+"6e78e025213e1db8"
+]
+},
+"agents/05-industry-radar.md": {
+"desde": 1,
+"huellas": [
+"e8eff90ca68dfd60"
+]
+},
+"agents/06-client-due-dates.md": {
+"desde": 1,
+"huellas": [
+"709fab2b74aba186"
+]
+},
+"agents/07-invoices-to-collect.md": {
+"desde": 1,
+"huellas": [
+"3fb77bc8c0fefd23"
+]
+},
+"agents/08-after-the-meeting.md": {
+"desde": 1,
+"huellas": [
+"321ebf681c60d2da"
+]
+},
+"agents/09-new-client.md": {
+"desde": 1,
+"huellas": [
+"3c3743eea914c06e"
+]
+},
+"agents/10-posts-of-the-week.md": {
+"desde": 1,
+"huellas": [
+"2b3ee071f81a3dfd"
+]
+},
+"agents/11-suppliers-under-control.md": {
+"desde": 1,
+"huellas": [
+"64529b04ef4e4293"
+]
+},
+"agents/12-the-friday-email.md": {
+"desde": 1,
+"huellas": [
+"e105fcef2a528f29"
+]
+},
+"agents/13-household-due-dates.md": {
+"desde": 1,
+"huellas": [
+"aa060c89c1e9a410"
+]
+},
+"agents/14-the-organized-trip.md": {
+"desde": 1,
+"huellas": [
+"59b84cbaa3b0e3bc"
+]
+},
+"agents/15-the-family-in-order.md": {
+"desde": 1,
+"huellas": [
+"421fedf044192ac2"
+]
+},
+"agents/16-the-morning-alert.md": {
+"desde": 1,
+"huellas": [
+"fd9b44ac6753359a"
+]
+},
+"agents/README.md": {
+"desde": 1,
+"huellas": [
+"474957929486f019"
+]
+},
+"apis/LEEME.md": {
+"desde": 1,
+"huellas": [
+"5edc5b215010959b"
+]
+},
+"apis/README.md": {
+"desde": 1,
+"huellas": [
+"914d49ed2f3080f3"
+]
+},
+"apis/probar_api.py": {
+"desde": 1,
+"huellas": [
+"a24ddb5f2ec12e0c"
+]
+},
+"apis/resumir_y_avisar.py": {
+"desde": 1,
+"huellas": [
+"4fc8bb0e8d8603f2"
+]
+},
+"apis/summarize_and_alert.py": {
+"desde": 1,
+"huellas": [
+"1e9cca6d47493548"
+]
+},
+"apis/test_api.py": {
+"desde": 1,
+"huellas": [
+"477a3d10d1432d66"
+]
+},
+"archive/README.md": {
+"desde": 1,
+"huellas": [
+"6cc7677227d1f45e"
+]
+},
+"archivo/LEEME.md": {
+"desde": 1,
+"huellas": [
+"6cc7677227d1f45e"
+]
+},
+"asistentes/01-correos-y-mensajes.md": {
+"desde": 1,
+"huellas": [
+"623424b03758000a"
+]
+},
+"asistentes/02-atencion-al-cliente.md": {
+"desde": 1,
+"huellas": [
+"95a8de76d3ea8e8e"
+]
+},
+"asistentes/03-ventas-y-seguimiento.md": {
+"desde": 1,
+"huellas": [
+"e28cc1c3f15647df"
+]
+},
+"asistentes/04-contenido-y-redes.md": {
+"desde": 1,
+"huellas": [
+"da6d74f5889d4165"
+]
+},
+"asistentes/05-investigacion.md": {
+"desde": 1,
+"huellas": [
+"90f2073557e35d62"
+]
+},
+"asistentes/06-reuniones-y-actas.md": {
+"desde": 1,
+"huellas": [
+"25f19285abaf43eb"
+]
+},
+"asistentes/07-administracion-y-documentos.md": {
+"desde": 1,
+"huellas": [
+"b0aed4411655366b"
+]
+},
+"asistentes/08-presupuestos-y-numeros-del-negocio.md": {
+"desde": 1,
+"huellas": [
+"781ec14f66a86524"
+]
+},
+"asistentes/09-marketing-con-poco-presupuesto.md": {
+"desde": 1,
+"huellas": [
+"53cf900a7b65121b"
+]
+},
+"asistentes/10-gastos-para-tu-contador.md": {
+"desde": 1,
+"huellas": [
+"4758a89fbc7ec3ee"
+]
+},
+"asistentes/11-recursos-humanos.md": {
+"desde": 1,
+"huellas": [
+"2fbf72198b7457b6"
+]
+},
+"asistentes/12-tutor-personal.md": {
+"desde": 1,
+"huellas": [
+"9fb0293472d01eb8"
+]
+},
+"asistentes/13-tramites-y-cartas-formales.md": {
+"desde": 1,
+"huellas": [
+"597a8c8b27348a5a"
+]
+},
+"asistentes/14-bienestar-y-habitos.md": {
+"desde": 1,
+"huellas": [
+"3d27aaab5318a436"
+]
+},
+"asistentes/15-menu-semanal-y-compras.md": {
+"desde": 1,
+"huellas": [
+"569a5c176718a114"
+]
+},
+"asistentes/16-viajes-y-escapadas.md": {
+"desde": 1,
+"huellas": [
+"c1092bb5b3d7ae68"
+]
+},
+"asistentes/17-finanzas-del-hogar.md": {
+"desde": 1,
+"huellas": [
+"29e072935a6efbe8"
+]
+},
+"asistentes/18-ayudante-de-tareas-escolares.md": {
+"desde": 1,
+"huellas": [
+"4d6575e532e976b4"
+]
+},
+"asistentes/19-revisor-de-mensajes-sospechosos.md": {
+"desde": 1,
+"huellas": [
+"ca8e85637b2b6947"
+]
+},
+"asistentes/20-tecnico-de-la-familia.md": {
+"desde": 1,
+"huellas": [
+"51980a1daf798197"
+]
+},
+"asistentes/LEEME.md": {
+"desde": 1,
+"huellas": [
+"b41ae0e2c1d874cf"
+]
+},
+"assistants/01-emails-and-messages.md": {
+"desde": 1,
+"huellas": [
+"f4a622f5a8416265"
+]
+},
+"assistants/02-customer-service.md": {
+"desde": 1,
+"huellas": [
+"09a63d4f828033dd"
+]
+},
+"assistants/03-sales-and-follow-up.md": {
+"desde": 1,
+"huellas": [
+"f41f9dd8d2c79a74"
+]
+},
+"assistants/04-content-and-social-media.md": {
+"desde": 1,
+"huellas": [
+"93cfee02001e117c"
+]
+},
+"assistants/05-research.md": {
+"desde": 1,
+"huellas": [
+"4a59550fd210143e"
+]
+},
+"assistants/06-meetings-and-minutes.md": {
+"desde": 1,
+"huellas": [
+"1183f6b076f380ad"
+]
+},
+"assistants/07-admin-and-documents.md": {
+"desde": 1,
+"huellas": [
+"2db3d1851d98c3b4"
+]
+},
+"assistants/08-quotes-and-business-numbers.md": {
+"desde": 1,
+"huellas": [
+"37a965b9d21136f1"
+]
+},
+"assistants/09-low-budget-marketing.md": {
+"desde": 1,
+"huellas": [
+"e5c6fda50eb69482"
+]
+},
+"assistants/10-expenses-for-your-accountant.md": {
+"desde": 1,
+"huellas": [
+"9ff9f80ff9987ae2"
+]
+},
+"assistants/11-human-resources.md": {
+"desde": 1,
+"huellas": [
+"95c49786d76a3b8f"
+]
+},
+"assistants/12-personal-tutor.md": {
+"desde": 1,
+"huellas": [
+"e860cc6aba8f1bf3"
+]
+},
+"assistants/13-paperwork-and-formal-letters.md": {
+"desde": 1,
+"huellas": [
+"7cd9bae880320780"
+]
+},
+"assistants/14-wellbeing-and-habits.md": {
+"desde": 1,
+"huellas": [
+"9a6e701c044f5d9b"
+]
+},
+"assistants/15-weekly-menu-and-shopping.md": {
+"desde": 1,
+"huellas": [
+"283d35306ea4668a"
+]
+},
+"assistants/16-trips-and-getaways.md": {
+"desde": 1,
+"huellas": [
+"6c24a576c44b10ca"
+]
+},
+"assistants/17-household-finances.md": {
+"desde": 1,
+"huellas": [
+"2f00cd6ab03f0260"
+]
+},
+"assistants/18-homework-helper.md": {
+"desde": 1,
+"huellas": [
+"cfbbf13d7e9c6cc8"
+]
+},
+"assistants/19-suspicious-message-checker.md": {
+"desde": 1,
+"huellas": [
+"d97d23a9254df507"
+]
+},
+"assistants/20-family-tech-support.md": {
+"desde": 1,
+"huellas": [
+"76e42b564da9a184"
+]
+},
+"assistants/README.md": {
+"desde": 1,
+"huellas": [
+"7f290d26c016afc6"
+]
+},
+"context/about-me.md": {
+"desde": 1,
+"huellas": [
+"f4bfa366d22cfdbe"
+]
+},
+"context/business-sheet.md": {
+"desde": 1,
+"huellas": [
+"8790036079a4cd53"
+]
+},
+"context/business.md": {
+"desde": 1,
+"huellas": [
+"6e7a064e6d35c973"
+]
+},
+"context/priorities.md": {
+"desde": 1,
+"huellas": [
+"559399dbf0bc7a9b"
+]
+},
+"context/voice.md": {
+"desde": 1,
+"huellas": [
+"2ed06dccb813f0ad"
+]
+},
+"contexto/ficha-del-negocio.md": {
+"desde": 1,
+"huellas": [
+"46c7f2de175210f4"
+]
+},
+"contexto/negocio.md": {
+"desde": 1,
+"huellas": [
+"139768592a304224"
+]
+},
+"contexto/prioridades.md": {
+"desde": 1,
+"huellas": [
+"559399dbf0bc7a9b"
+]
+},
+"contexto/sobre-mi.md": {
+"desde": 1,
+"huellas": [
+"87d681698f628369"
+]
+},
+"contexto/voz.md": {
+"desde": 1,
+"huellas": [
+"2ed06dccb813f0ad"
+]
+},
+"decisiones/registro.md": {
+"desde": 1,
+"huellas": [
+"c635a7065d8cfb9c"
+]
+},
+"decisions/log.md": {
+"desde": 1,
+"huellas": [
+"fe734113ba875453"
+]
+},
+"herramientas/armar_pdf.md": {
+"desde": 1,
+"huellas": [
+"24c012372cc1a572"
+]
+},
+"herramientas/aviso_manana.py": {
+"desde": 1,
+"huellas": [
+"66359e9f0bbc61c6"
+]
+},
+"herramientas/entrega.md": {
+"desde": 1,
+"huellas": [
+"7388aa110604b93d"
+]
+},
+"herramientas/revisar_landing.py": {
+"desde": 1,
+"huellas": [
+"f95bbf092ac4793d"
+]
+},
+"herramientas/revisar_repo.py": {
+"desde": 1,
+"huellas": [
+"7c84b1611c55b78f"
+]
+},
+"herramientas/sincronizar_skills.py": {
+"desde": 1,
+"huellas": [
+"34578df1be2edbf8"
+]
+},
+"instagram/publish.py": {
+"desde": 2,
+"huellas": [
+"d6d89ee4b1c27104"
+]
+},
+"landing/LEEME.md": {
+"desde": 1,
+"huellas": [
+"8e41d9c6eeec9576"
+]
+},
+"landing/README.md": {
+"desde": 1,
+"huellas": [
+"a38113402f8f531c"
+]
+},
+"landing/plantilla.html": {
+"desde": 1,
+"huellas": [
+"b6007edd0e94a85d"
+]
+},
+"landing/privacy.html": {
+"desde": 2,
+"huellas": [
+"cdd651ee8f94f883"
+]
+},
+"landing/publicar.md": {
+"desde": 1,
+"huellas": [
+"ea7f58b2303ba103"
+]
+},
+"landing/publish.md": {
+"desde": 1,
+"huellas": [
+"aec8a9500e40e36f"
+]
+},
+"landing/template.html": {
+"desde": 1,
+"huellas": [
+"b6007edd0e94a85d"
+]
+},
+"memoria/lecciones.md": {
+"desde": 1,
+"huellas": [
+"33c7aea68ed09bac"
+]
+},
+"memory/lessons.md": {
+"desde": 1,
+"huellas": [
+"f084e0baeb0fddb7"
+]
+},
+"options.html": {
+"desde": 2,
+"huellas": [
+"faf9a8ecdd69dfde"
+]
+},
+"plantillas/LEEME.md": {
+"desde": 1,
+"huellas": [
+"a605d2ca99fc7afb"
+]
+},
+"plantillas/acta-de-reunion.md": {
+"desde": 1,
+"huellas": [
+"96dc2b150565652b"
+]
+},
+"plantillas/caja.csv": {
+"desde": 1,
+"huellas": [
+"91125254f969d7ab"
+]
+},
+"plantillas/cobros-y-vencimientos.csv": {
+"desde": 1,
+"huellas": [
+"12574c98fe478a83"
+]
+},
+"plantillas/contenido-semanal.md": {
+"desde": 1,
+"huellas": [
+"b3652388a576b66f"
+]
+},
+"plantillas/facturas-al-contador.csv": {
+"desde": 1,
+"huellas": [
+"3c9a41b5f021712c"
+]
+},
+"plantillas/pendientes.md": {
+"desde": 1,
+"huellas": [
+"3bd825d783ce4b6f"
+]
+},
+"plantillas/plan-de-la-semana.md": {
+"desde": 1,
+"huellas": [
+"86bfdeccd08765a9"
+]
+},
+"plantillas/presupuesto.md": {
+"desde": 1,
+"huellas": [
+"4847f4274493471d"
+]
+},
+"plantillas/reclamos.csv": {
+"desde": 1,
+"huellas": [
+"605971b6c25c7c3f"
+]
+},
+"plantillas/resenas.md": {
+"desde": 1,
+"huellas": [
+"6378eee241f530d0"
+]
+},
+"plantillas/seguimiento-clientes.csv": {
+"desde": 1,
+"huellas": [
+"a676a745444a7b7e"
+]
+},
+"plantillas/tareas.md": {
+"desde": 1,
+"huellas": [
+"77b08bba751138c6"
+]
+},
+"profesiones/LEEME.md": {
+"desde": 1,
+"huellas": [
+"7cfde24dbc23b99d"
+]
+},
+"professions/README.md": {
+"desde": 1,
+"huellas": [
+"625ae03fbd642343"
+]
+},
+"references/README.md": {
+"desde": 1,
+"huellas": [
+"db427a5995de9701"
+]
+},
+"references/connectors.md": {
+"desde": 1,
+"huellas": [
+"4720d9d7e865b38b"
+]
+},
+"referencias/LEEME.md": {
+"desde": 1,
+"huellas": [
+"f243e6ae57f9f5c2"
+]
+},
+"referencias/conectores.md": {
+"desde": 1,
+"huellas": [
+"23c2d47de878cb26"
+]
+},
+"scheduled-tasks/README.md": {
+"desde": 1,
+"huellas": [
+"a62042f7a72a66c2"
+]
+},
+"scheduled-tasks/friday-handoff-1-email.md": {
+"desde": 1,
+"huellas": [
+"c093a252979aae82"
+]
+},
+"scheduled-tasks/friday-handoff-2-monday-ready.md": {
+"desde": 1,
+"huellas": [
+"c90d5a01b5c78edd"
+]
+},
+"scheduled-tasks/good-morning.md": {
+"desde": 1,
+"huellas": [
+"38ef02fd98360142"
+]
+},
+"scheduled-tasks/monday-summary.md": {
+"desde": 1,
+"huellas": [
+"c15414f3db61f2c8"
+]
+},
+"scheduled-tasks/month-end-close.md": {
+"desde": 1,
+"huellas": [
+"43881a1c48e0e3aa"
+]
+},
+"scheduled-tasks/morning-alert.md": {
+"desde": 1,
+"huellas": [
+"8e54ed7faf21f486"
+]
+},
+"scheduled-tasks/morning-emails.md": {
+"desde": 1,
+"huellas": [
+"f1a3608986239962"
+]
+},
+"scheduled-tasks/pending-paperwork.md": {
+"desde": 1,
+"huellas": [
+"c64cb227cb5ffb84"
+]
+},
+"tareas-programadas/LEEME.md": {
+"desde": 1,
+"huellas": [
+"153e0a37623e088d"
+]
+},
+"tareas-programadas/aviso-de-la-manana.md": {
+"desde": 1,
+"huellas": [
+"e8a53f6910dd5aeb"
+]
+},
+"tareas-programadas/buenos-dias.md": {
+"desde": 1,
+"huellas": [
+"38ef02fd98360142"
+]
+},
+"tareas-programadas/cierre-del-mes.md": {
+"desde": 1,
+"huellas": [
+"d1c9ff3791848268"
+]
+},
+"tareas-programadas/correos-de-la-manana.md": {
+"desde": 1,
+"huellas": [
+"f1a3608986239962"
+]
+},
+"tareas-programadas/papeles-pendientes.md": {
+"desde": 1,
+"huellas": [
+"c64cb227cb5ffb84"
+]
+},
+"tareas-programadas/relevo-viernes-1-correo.md": {
+"desde": 1,
+"huellas": [
+"b98726050c679fbc"
+]
+},
+"tareas-programadas/relevo-viernes-2-lunes-listo.md": {
+"desde": 1,
+"huellas": [
+"683717cc37083a63"
+]
+},
+"tareas-programadas/resumen-del-lunes.md": {
+"desde": 1,
+"huellas": [
+"608186a94a3f9998"
+]
+},
+"telegram/LEEME.md": {
+"desde": 1,
+"huellas": [
+"c6ab6a7935553094"
+]
+},
+"telegram/README.md": {
+"desde": 1,
+"huellas": [
+"384dff2b03146f80",
+"a9e2440034a85a54"
+]
+},
+"telegram/alert.py": {
+"desde": 1,
+"huellas": [
+"8c6928f2690964c5"
+]
+},
+"telegram/avisar.py": {
+"desde": 1,
+"huellas": [
+"09e2bde85d35596c"
+]
+},
+"telegram/connect.py": {
+"desde": 2,
+"huellas": [
+"8385adfc8e44da7c"
+]
+},
+"templates/README.md": {
+"desde": 1,
+"huellas": [
+"506f2009e4c6630d",
+"2b35a92520df1678"
+]
+},
+"templates/cash.csv": {
+"desde": 1,
+"huellas": [
+"1701940b6213179a"
+]
+},
+"templates/client-follow-up.csv": {
+"desde": 1,
+"huellas": [
+"a676a745444a7b7e"
+]
+},
+"templates/complaints.csv": {
+"desde": 1,
+"huellas": [
+"605971b6c25c7c3f"
+]
+},
+"templates/invoices-for-the-accountant.csv": {
+"desde": 1,
+"huellas": [
+"11532a0c31b4e07b"
+]
+},
+"templates/meeting-minutes.md": {
+"desde": 1,
+"huellas": [
+"a71c4977991d18a6"
+]
+},
+"templates/payments-and-due-dates.csv": {
+"desde": 1,
+"huellas": [
+"12574c98fe478a83"
+]
+},
+"templates/pending.md": {
+"desde": 1,
+"huellas": [
+"4c59b61d6f3cc437"
+]
+},
+"templates/quote.md": {
+"desde": 1,
+"huellas": [
+"3c470e5bfe9371a9"
+]
+},
+"templates/reviews.md": {
+"desde": 1,
+"huellas": [
+"52f74df7067e253b"
+]
+},
+"templates/tasks.md": {
+"desde": 1,
+"huellas": [
+"77b08bba751138c6"
+]
+},
+"templates/weekly-content.md": {
+"desde": 1,
+"huellas": [
+"892fdd8b9ce34cf6"
+]
+},
+"templates/weekly-plan.md": {
+"desde": 1,
+"huellas": [
+"764f4c21a4d18800"
+]
+},
+"tools/build_pdf.md": {
+"desde": 1,
+"huellas": [
+"585afee8e5d82a2f"
+]
+},
+"tools/check_landing.py": {
+"desde": 1,
+"huellas": [
+"12f4e6e65d369383"
+]
+},
+"tools/check_repo.py": {
+"desde": 1,
+"huellas": [
+"cd5391b5fc64f39a"
+]
+},
+"tools/delivery.md": {
+"desde": 1,
+"huellas": [
+"97397375a2be08e1"
+]
+},
+"tools/morning_alert.py": {
+"desde": 1,
+"huellas": [
+"644a50cc2683753b",
+"8044554b02620973"
+]
+},
+"tools/options.py": {
+"desde": 2,
+"huellas": [
+"d0f94e6995e74012"
+]
+},
+"tools/reminders.py": {
+"desde": 2,
+"huellas": [
+"041c039712e47918"
+]
+},
+"tools/sync_skills.py": {
+"desde": 1,
+"huellas": [
+"c5cdf6be418126e4"
+]
+},
+"tools/update.py": {
+"desde": 2,
+"huellas": [
+"664c13edf088298b"
+]
+},
+"tools/versions.json": {
+"desde": 2,
+"huellas": []
+},
+"trabajos/LEEME.md": {
+"desde": 1,
+"huellas": [
+"a73403874c501dd9"
+]
+},
+"whatsapp/LEEME.md": {
+"desde": 1,
+"huellas": [
+"8d3733d5d8ca36aa"
+]
+},
+"whatsapp/README.md": {
+"desde": 1,
+"huellas": [
+"9116c220a8eb96d5",
+"49e7e2c2bd8567fd"
+]
+},
+"whatsapp/bring_clients.py": {
+"desde": 2,
+"huellas": [
+"e0e6e0c7a6b202db"
+]
+},
+"whatsapp/build_flow.py": {
+"desde": 2,
+"huellas": [
+"427a3be934dbc340"
+]
+},
+"whatsapp/check_connection.py": {
+"desde": 2,
+"huellas": [
+"ad487979235e031d"
+]
+},
+"whatsapp/flows/base-n8n.json": {
+"desde": 2,
+"huellas": [
+"bf00942a9123d154"
+]
+},
+"whatsapp/flows/bot-prompt.md": {
+"desde": 1,
+"huellas": [
+"64d00585a36ffaa4"
+]
+},
+"whatsapp/flows/example-sheet.json": {
+"desde": 2,
+"huellas": [
+"c46f5b9751756654"
+]
+},
+"whatsapp/flows/faq-flow.md": {
+"desde": 1,
+"huellas": [
+"3da0de8aea231120"
+]
+},
+"whatsapp/flujos/flujo-faq.md": {
+"desde": 1,
+"huellas": [
+"0491fa9505db74e9"
+]
+},
+"whatsapp/flujos/prompt-del-bot.md": {
+"desde": 1,
+"huellas": [
+"64d00585a36ffaa4"
+]
+},
+"whatsapp/mis-respuestas.md": {
+"desde": 1,
+"huellas": [
+"33eae5125a02fcb8"
+]
+},
+"whatsapp/my-replies.md": {
+"desde": 1,
+"huellas": [
+"080f0cc75f2722f7"
+]
+},
+"work/README.md": {
+"desde": 1,
+"huellas": [
+"a73403874c501dd9"
+]
+}
+}
+}

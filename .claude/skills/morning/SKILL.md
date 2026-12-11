@@ -21,6 +21,7 @@ python tools/morning_alert.py
 - 🟡 Due today or tomorrow.
 - 📞 Follow-ups with `fecha_proximo` today or earlier.
 - ☐ Open tasks due this week.
+- ⏰ Today's reminders, if they recorded any (`/set-up-reminders`).
 
 If one of the three files is missing, the script says so: copy the template from `templates/` with the name it shows (it is in the `start` Skill, Step 3). Do not make up data to fill the gap.
 
@@ -54,6 +55,8 @@ First things first:
 
 Drafts ready for you to review: [N, in work/drafts/]
 ```
+
+At the bottom, always, the line the script brings: «Type /see-options to see everything you can add.»
 
 Below, the detail by block, one line per item. At most 25 lines in total: if there are more, group them («and 6 more payments under [amount]»).
 
