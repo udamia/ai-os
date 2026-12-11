@@ -4,11 +4,11 @@
     "deny": [
       "Read(./.env)",
       "Read(./.env.*)",
-      "Read(./secretos/**)",
+      "Read(./geheim/**)",
       "Bash(cat .env)",
       "Bash(cat .env:*)",
       "Bash(cat ./.env:*)",
-      "Bash(cat secretos/:*)",
+      "Bash(cat geheim/:*)",
       "Bash(type .env:*)",
       "Bash(Get-Content .env:*)",
       "Bash(head .env:*)",

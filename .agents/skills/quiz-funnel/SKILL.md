@@ -5,7 +5,7 @@ description: Baut ein Verkaufsquiz (15 bis 25 Bildschirme, die eine Einschätzun
 
 # Quiz-Funnel
 
-Ein Quiz verkauft besser als eine Seite, wenn sich das Problem des Kunden «einschätzen» lässt (welcher Hauttyp?, was bremst Sie am Computer?, welcher Plan passt zu Ihnen?), das Produkt im Quiz erklärt wird und der Preis niedrig ist. Wenn diese drei nicht zutreffen, ist es eine Seite mit Fragen, und `landing-de-venta` ist die bessere Wahl.
+Ein Quiz verkauft besser als eine Seite, wenn sich das Problem des Kunden «einschätzen» lässt (welcher Hauttyp?, was bremst Sie am Computer?, welcher Plan passt zu Ihnen?), das Produkt im Quiz erklärt wird und der Preis niedrig ist. Wenn diese drei nicht zutreffen, ist es eine Seite mit Fragen, und `verkaufsseite` ist die bessere Wahl.
 
 ## Die zwei Bauweisen
 
@@ -20,9 +20,9 @@ Standard: 1, wenn Sie etwas Digitales oder Standardisiertes verkaufen; 2, wenn S
 
 | 🛑 | Was freigegeben wird | Was geschickt wird |
 |---|---|---|
-| Q0 💲 | Angebotsbriefing: was, an wen, Preis, was NICHT versprochen wird, die Stimme | Das Briefing in der Nachricht (`brief-angulo-oferta`) |
+| Q0 💲 | Angebotsbriefing: was, an wen, Preis, was NICHT versprochen wird, die Stimme | Das Briefing in der Nachricht (`brief-blickwinkel-angebot`) |
 | Q1 | Der Blickwinkel, mit der Stimme des Kunden und der Zerlegung eines Quiz, das in Ihrer Branche schon funktioniert | 5 Zeilen und die Datei |
-| Q2 | Der Ablauf der Bildschirme, als Text | `trabajos/<quiz>/guion.md` |
+| Q2 | Der Ablauf der Bildschirme, als Text | `arbeiten/<quiz>/skript.md` |
 | Q3 | Die Bildschirme in Handybreite, nach Abschnitt | Bildschirmfotos oder PDF |
 | Q4 | Die Bilder der Antwortmöglichkeiten: eins als Muster, dann alle | Bild und Blatt |
 | Q5 💲 | Das Angebot abgestimmt mit der Zahlung: Namen, Boni, Garantie und Preis gleich im Quiz und an der Kasse | Kurze Tabelle |
@@ -67,4 +67,4 @@ Texte: eine einzige, echte Zahl als Beweis von anderen; keine Emojis bei Autorit
 | Ergebnis → Zahlungsknopf | ≥ 25 % |
 | Zahlung → Kauf | ≥ 10 % |
 
-Entscheidungsregeln, der Reihe nach: Verkäufe pro Besuch optimieren, nicht die Abschlussquote · Ausstieg auf Bildschirm 1 → Bildschirm 1 neu schreiben · Ausstieg in der Mitte → diese Frage wird nicht gebraucht · hohe Abschlussquote und wenig Verkäufe → Einschätzung und Angebot · von E-Mail zu Kauf unter 3 % → das Angebot, nicht die Besucher. **Eine Variable pro Test**, notiert in `trabajos/<quiz>/pruebas.csv` (Datum, was A, was B, Kennzahl, Ergebnis, Entscheidung). 2 oder 3 Tage Besucher abwarten, bevor etwas angefasst wird.
+Entscheidungsregeln, der Reihe nach: Verkäufe pro Besuch optimieren, nicht die Abschlussquote · Ausstieg auf Bildschirm 1 → Bildschirm 1 neu schreiben · Ausstieg in der Mitte → diese Frage wird nicht gebraucht · hohe Abschlussquote und wenig Verkäufe → Einschätzung und Angebot · von E-Mail zu Kauf unter 3 % → das Angebot, nicht die Besucher. **Eine Variable pro Test**, notiert in `arbeiten/<quiz>/tests.csv` (Datum, was A, was B, Kennzahl, Ergebnis, Entscheidung). 2 oder 3 Tage Besucher abwarten, bevor etwas angefasst wird.

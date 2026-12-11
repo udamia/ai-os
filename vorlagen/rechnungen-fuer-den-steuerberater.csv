@@ -1,0 +1,2 @@
+datum,art,nummer,lieferant_oder_kunde,zweck,netto,steuern,total,waehrung,zahlungsart,datei,kategorie,anmerkungen
+2026-01-05,einkauf,0001-00001234,[Lieferant],[Beispiel Material],84.03,15.97,100,EUR,Überweisung,rechnungen/2026-01-05-lieferant.pdf,Material,"diese Beispielzeile löschen; art: einkauf | verkauf | ausgabe ohne rechnung"

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="{{sprache}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{firmenname}} · {{versprechen_kurz}}</title>
+<meta name="description" content="{{beschreibung_meta}}">
+<style>
+  :root{
+    --hintergrund:#ffffff; --text:#1f2328; --sanft:#5b6470; --marke:{{markenfarbe}}; --marke-dunkel:{{markenfarbe_dunkel}};
+    --hell:#f5f7fa; --rand:#e5e8ec; --ok:#1f8a4c; --radius:14px; --breite:720px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--hintergrund);line-height:1.55;font-size:17px}
+  .b{max-width:var(--breite);margin:0 auto;padding:40px 20px}
+  .b.hell{background:var(--hell)} .hell-voll{background:var(--hell)}
+  h1{font-size:clamp(28px,6vw,42px);line-height:1.15;margin:0 0 14px}
+  h2{font-size:clamp(22px,5vw,30px);line-height:1.2;margin:0 0 18px}
+  h3{font-size:19px;margin:0 0 6px}
+  p{margin:0 0 14px} .sanft{color:var(--sanft)} .mitte{text-align:center}
+  .knopf{display:inline-block;background:var(--marke);color:#fff;text-decoration:none;font-weight:700;padding:16px 26px;border-radius:999px;font-size:18px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+  .knopf:hover{background:var(--marke-dunkel)}
+  .notiz{font-size:14px;color:var(--sanft);margin-top:10px}
+  .etikett{display:inline-block;background:var(--hell);border:1px solid var(--rand);border-radius:999px;padding:6px 12px;font-size:14px;color:var(--sanft);margin-bottom:14px}
+  ul.liste{padding:0;list-style:none;margin:0 0 16px} ul.liste li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid var(--rand)}
+  ul.liste li::before{content:"✓";position:absolute;left:4px;top:9px;color:var(--ok);font-weight:700}
+  .schritte{display:grid;gap:14px} .schritt{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:18px}
+  .schritt .n{display:inline-flex;width:32px;height:32px;border-radius:50%;background:var(--marke);color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:8px}
+  .test{display:grid;gap:14px} .kundenstimme{background:#fff;border:1px solid var(--rand);border-radius:var(--radius);padding:18px}
+  .kundenstimme p{margin:0 0 8px} .kundenstimme .wer{font-size:14px;color:var(--sanft)}
+  .zahlen{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin:18px 0}
+  .nummer{min-width:120px;text-align:center} .nummer b{display:block;font-size:30px;color:var(--marke)}
+  .angebot_text{border:2px solid var(--marke);border-radius:var(--radius);padding:22px;background:#fff}
+  .preis{font-size:28px;font-weight:800;margin:6px 0}
+  details{border-bottom:1px solid var(--rand);padding:12px 0} summary{cursor:pointer;font-weight:600;list-style:none} summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;color:var(--marke);font-weight:700} details[open] summary::after{content:"–"}
+  footer{font-size:14px;color:var(--sanft);text-align:center;padding:30px 20px 90px}
+  .schwebend{position:fixed;left:0;right:0;bottom:0;padding:12px 16px;background:rgba(255,255,255,.96);border-top:1px solid var(--rand);text-align:center;backdrop-filter:blur(6px)}
+  .schwebend .knopf{padding:13px 22px;font-size:16px;box-shadow:none}
+  .versteckt{display:none}
+  @media (min-width:640px){.schritte{grid-template-columns:repeat(3,1fr)} .test{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+
+<!-- B1 · Versprechen -->
+<section class="b mitte" id="oben">
+  <span class="etikett">{{etikett_oben}}</span>
+  <h1>{{titel_versprechen}}</h1>
+  <p class="sanft" style="font-size:19px">{{untertitel}}</p>
+  <p><a class="knopf" href="{{whatsapp_link}}">{{button_text}}</a></p>
+  <p class="notiz">{{hinweis_unter_button}}</p>
+</section>
+
+<!-- B2 · Das Problem -->
+<div class="hell-voll"><section class="b" id="problem">
+  <h2>{{titel_problem}}</h2>
+  <p>{{absatz_problem_1}}</p>
+  <p>{{absatz_problem_2}}</p>
+</section></div>
+
+<!-- B3 · Die Lösung, in 3 Schritten -->
+<section class="b" id="wie">
+  <h2>{{titel_loesung}}</h2>
+  <p class="sanft">{{einleitung_loesung}}</p>
+  <div class="schritte">
+    <div class="schritt"><span class="n">1</span><h3>{{schritt_1_titel}}</h3><p>{{schritt_1_text}}</p></div>
+    <div class="schritt"><span class="n">2</span><h3>{{schritt_2_titel}}</h3><p>{{schritt_2_text}}</p></div>
+    <div class="schritt"><span class="n">3</span><h3>{{schritt_3_titel}}</h3><p>{{schritt_3_text}}</p></div>
+  </div>
+  <p class="mitte" style="margin-top:22px"><a class="knopf" href="{{whatsapp_link}}">{{button_text}}</a></p>
+</section>
+
+<!-- B4 · Beweis -->
+<div class="hell-voll"><section class="b" id="test">
+  <h2>{{titel_beweis}}</h2>
+  <div class="zahlen">
+    <div class="nummer"><b>{{zahl_1}}</b><span class="sanft">{{zahl_1_text}}</span></div>
+    <div class="nummer"><b>{{zahl_2}}</b><span class="sanft">{{zahl_2_text}}</span></div>
+    <div class="nummer"><b>{{zahl_3}}</b><span class="sanft">{{zahl_3_text}}</span></div>
+  </div>
+  <div class="test {{klasse_kundenstimmen}}">
+    <div class="kundenstimme"><p>„{{kundenstimme_1}}”</p><div class="wer">{{kundenstimme_1_wer}}</div></div>
+    <div class="kundenstimme"><p>„{{kundenstimme_2}}”</p><div class="wer">{{kundenstimme_2_wer}}</div></div>
+    <div class="kundenstimme"><p>„{{kundenstimme_3}}”</p><div class="wer">{{kundenstimme_3_wer}}</div></div>
+  </div>
+  <p class="notiz mitte">{{hinweis_beweis}}</p>
+</section></div>
+
+<!-- B5 · Angebot -->
+<section class="b" id="angebot_text">
+  <h2>{{titel_angebot}}</h2>
+  <div class="angebot_text">
+    <h3>{{leistung_haupt}}</h3>
+    <ul class="liste">
+      <li>{{enthalten_1}}</li>
+      <li>{{enthalten_2}}</li>
+      <li>{{enthalten_3}}</li>
+      <li>{{enthalten_4}}</li>
+    </ul>
+    <div class="preis">{{preis_text}}</div>
+    <p class="sanft">{{bedingungen_preis}}</p>
+    <p class="mitte"><a class="knopf" href="{{whatsapp_link}}">{{button_text}}</a></p>
+  </div>
+</section>
+
+<!-- B6 · Garantie oder Zusage -->
+<div class="hell-voll"><section class="b mitte" id="garantie">
+  <h2>{{titel_garantie}}</h2>
+  <p>{{text_garantie}}</p>
+</section></div>
+
+<!-- B7 · Wer dahintersteht -->
+<section class="b" id="wer">
+  <h2>{{titel_wer}}</h2>
+  <p>{{text_wer}}</p>
+</section>
+
+<!-- B8 · Häufige Fragen -->
+<div class="hell-voll"><section class="b" id="fragen">
+  <h2>Häufige Fragen</h2>
+  <details><summary>{{faq_1_frage}}</summary><p>{{faq_1_antwort}}</p></details>
+  <details><summary>{{faq_2_frage}}</summary><p>{{faq_2_antwort}}</p></details>
+  <details><summary>{{faq_3_frage}}</summary><p>{{faq_3_antwort}}</p></details>
+  <details><summary>{{faq_4_frage}}</summary><p>{{faq_4_antwort}}</p></details>
+  <details><summary>{{faq_5_frage}}</summary><p>{{faq_5_antwort}}</p></details>
+</section></div>
+
+<!-- B9 · Abschluss -->
+<section class="b mitte" id="abschluss">
+  <h2>{{titel_abschluss}}</h2>
+  <p class="sanft">{{text_abschluss}}</p>
+  <p><a class="knopf" href="{{whatsapp_link}}">{{button_text}}</a></p>
+  <p class="notiz">{{zeiten_text}} · {{gebiet_text}}</p>
+</section>
+
+<footer>
+  {{firmenname}} · {{stadt}} · <a href="mailto:{{email}}" style="color:inherit">{{email}}</a><br>
+  {{fusszeile_rechtlich}}
+</footer>
+
+<div class="schwebend"><a class="knopf" href="{{whatsapp_link}}">{{text_button_kurz}}</a></div>
+
+</body>
+</html>

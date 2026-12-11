@@ -1,0 +1,2 @@
+datum,code,kunde,bestellung_oder_zahlung,betrag,waehrung,grund,status,erledigt_am,notiz
+2026-01-12,R1,[Beispielname],Bestellung 1234,100,EUR,hat etwas anderes erwartet,offen,,"status: offen | wartet auf inhaber | erstattet | ohne erstattung erledigt; diese Beispielzeile löschen"

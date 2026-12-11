@@ -1,2 +1,0 @@
-fecha,codigo,cliente,pedido_o_pago,monto,moneda,motivo,estado,resuelto_el,nota
-2026-01-12,R1,[Beispielname],Bestellung 1234,100,EUR,hat etwas anderes erwartet,abierto,,"estado: abierto (offen) | esperando al dueño (wartet auf den Inhaber) | devuelto (erstattet) | cerrado sin devolver (ohne Erstattung erledigt); diese Beispielzeile löschen"

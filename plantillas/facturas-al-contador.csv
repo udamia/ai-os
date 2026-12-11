@@ -1,2 +1,0 @@
-fecha,tipo,numero,proveedor_o_cliente,concepto,neto,impuestos,total,moneda,forma_de_pago,archivo,categoria,observaciones
-2026-01-05,compra,0001-00001234,[Lieferant],[Beispiel Material],84.03,15.97,100,EUR,Überweisung,facturas/2026-01-05-proveedor.pdf,Material,"diese Beispielzeile löschen; tipo: compra (Einkauf) | venta (Verkauf) | gasto sin factura (Ausgabe ohne Rechnung)"
