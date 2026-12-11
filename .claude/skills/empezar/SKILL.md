@@ -86,6 +86,7 @@ Mostre isto e faça o que a pessoa aceitar, um de cada vez:
 1. Mostre em 8 linhas o que ficou montado e o que ficou pendente com [colchetes].
 2. Sugira acrescentar uma linha em `decisiones/registro.md`: «[data] · Configuração do assistente · profissão X, prioridades Y».
 3. Diga como testar: «Feche e abra de novo. Escreva: Como estamos? Depois teste: faça um orçamento para um cliente novo de [serviço 1].»
+   Abaixo, rode `python herramientas/opciones.py` e mostre as fichas, com esta linha em cima: «Já está tudo pronto para usar. Isto é o que você tem à mão, para quando quiser. Você sempre vê escrevendo /ver-opciones.» Sem perguntar qual ela quer: a configuração inicial termina ali.
 4. Se estiver no Claude Code, lembre: nas primeiras semanas, use o modo Manual ou Plan, e antes de subir para o GitHub, `python herramientas/revisar_repo.py`.
 
 ## O que esta Skill não faz

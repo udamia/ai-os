@@ -32,6 +32,7 @@ except (AttributeError, ValueError):
 RAIZ = Path(__file__).resolve().parent.parent
 PRIVADO = RAIZ / "clientes-privado"
 TRABAJOS = RAIZ / "trabajos"
+PIE = "Escreva /ver-opciones para ver tudo o que você pode somar."
 DIAS = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"]
 
 
@@ -120,6 +121,16 @@ def tareas(hoy):
     return salida
 
 
+def recordatorios(hoy):
+    """Os que você registrou com /configurar-recordatorios. Se você não usa lembretes, o aviso sai igual."""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import recordatorios as r
+        return r.para_hoy(hoy)
+    except ImportError:
+        return None
+
+
 def armar(hoy):
     c = cobros(hoy)
     s = seguimientos(hoy)
@@ -140,6 +151,9 @@ def armar(hoy):
     lineas += ["", f"💰 Cobranças vencidas: {len(vencidos)} · vencem hoje ou amanhã: {len(pronto)}",
                f"📞 Acompanhamentos para hoje: {len(s)}", f"☐ Tarefas abertas esta semana: {len(t)}",
                "📧 E-mails e 📅 agenda: o seu assistente acrescenta se você tiver o conector (Skill manana, Passo 2)"]
+    r = recordatorios(hoy)
+    if r is not None:
+        lineas.insert(lineas.index(next(x for x in lineas if x.startswith("📧"))), f"⏰ Lembretes: {len(r)} para hoje")
     if faltan:
         lineas += ["", "Falta: " + ", ".join(faltan) + " em clientes-privado/ (copie o modelo de plantillas/)."]
     if vencidos or pronto:
@@ -148,6 +162,9 @@ def armar(hoy):
         lineas += ["", "Acompanhamentos:"] + [f"- 📞 {x}" for x in s]
     if t:
         lineas += ["", "Tarefas:"] + [f"- ☐ {x}" for x in t]
+    if r:
+        lineas += ["", "Lembretes:"] + [f"- ⏰ {x}" for x in r]
+    lineas += ["", PIE]
     resumen = (f"☀️ {DIAS[hoy.weekday()].capitalize()}, {hoy.strftime('%d/%m')}: cobranças vencidas {len(vencidos)}, vencem hoje ou amanhã {len(pronto)}, "
                f"acompanhamentos {len(s)}, tarefas {len(t)}. Detalhes em trabajos/manana-{hoy.isoformat()}.md")
     return "\n".join(lineas), resumen, primero

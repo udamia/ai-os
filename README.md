@@ -147,6 +147,42 @@ python herramientas/revisar_repo.py
 
 ---
 
+## Quando você quiser ir mais longe
+
+O seu Segundo Cérebro já trabalha com os 4 passos. E tem mais à mão, para quando você quiser. Escreva:
+
+```
+/ver-opciones
+```
+
+Você vai ver cada possibilidade com para que serve, um exemplo e o que escrever. Elas também estão no arquivo **`opciones.html`** da sua pasta: abre com dois cliques.
+
+| Para ter… | Escreva |
+|---|---|
+| A sua página de vendas, publicada | `/configurar-pagina` |
+| O seu WhatsApp respondendo com os seus preços | `/configurar-whatsapp` |
+| O seu assistente no Telegram, pelo celular | `/configurar-telegram` |
+| O seu Instagram: você vê a publicação, diz que sim e ela sai | `/configurar-instagram` |
+| Lembretes de pagamentos, ligações e vencimentos | `/configurar-recordatorios` |
+| O seu e-mail e a sua agenda no aviso da manhã | `/configurar-correo` |
+| Agentes que deixam o trabalho pronto para você | `/configurar-agentes` |
+| Um assistente para cada assunto | `/configurar-asistentes` |
+| O aplicativo do Claude do celular, conectado | `/configurar-celular` |
+| Uma cópia privada da sua pasta | `/configurar-copia` |
+| O seu livro ou guia à venda | `/configurar-producto` |
+| O seu aplicativo da Meta, para WhatsApp e Instagram | `/configurar-meta` |
+| Várias tarefas ao mesmo tempo, no VS Code | `/configurar-experto` |
+
+O seu assistente vai junto com você, um passo de cada vez. No Codex, com `$`: `$configurar-telegram`.
+
+**Para trazer a última versão da sua pasta**, diga a ele: «atualize o meu cérebro». As suas informações ficam como estão. Se o seu assistente não conhecer, cole isto:
+
+```
+Baixe https://raw.githubusercontent.com/udamia/ai-os/pt/herramientas/actualizar.py para a pasta herramientas do meu cérebro, rode python herramientas/actualizar.py, me conte o que traz e, com o meu OK, rode de novo com --hacer.
+```
+
+---
+
 ## Se algo não funcionar
 
 | Se acontecer isto… | Tente assim |

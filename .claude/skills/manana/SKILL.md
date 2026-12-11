@@ -21,6 +21,7 @@ python herramientas/aviso_manana.py
 - 🟡 Vencem hoje ou amanhã.
 - 📞 Acompanhamentos com `fecha_proximo` hoje ou antes.
 - ☐ Tarefas abertas que vencem esta semana.
+- ⏰ Lembretes de hoje, se a pessoa registrou algum (`/configurar-recordatorios`).
 
 Se faltar um dos três arquivos, o script avisa: copie o modelo de `plantillas/` com o nome que ele mostrar (está na Skill `empezar`, Passo 3). Não invente dados para preencher o espaço.
 
@@ -54,6 +55,8 @@ Primeiro o mais importante:
 
 Rascunhos prontos para você revisar: [N, em trabajos/borradores/]
 ```
+
+No rodapé, sempre, a linha que o script traz: «Escreva /ver-opciones para ver tudo o que você pode somar.»
 
 Abaixo, o detalhe por bloco, uma linha por item. No máximo 25 linhas no total: se houver mais, agrupe («e mais 6 cobranças abaixo de [valor]»).
 

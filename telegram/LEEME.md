@@ -1,5 +1,7 @@
 # Telegram: falar com o seu cérebro pelo celular
 
+Para fazer com o seu assistente ao lado, um passo de cada vez, escreva `/configurar-telegram`.
+
 Há dois jeitos. Comece pelo primeiro.
 
 | | Para quê | O que precisa |
