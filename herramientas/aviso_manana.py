@@ -31,6 +31,7 @@ except (AttributeError, ValueError):
 RAIZ = Path(__file__).resolve().parent.parent
 PRIVADO = RAIZ / "clientes-privado"
 TRABAJOS = RAIZ / "trabajos"
+PIE = "/ver-opcionesと入力すると、追加できるものをすべて見られます。"
 DIAS = ["月", "火", "水", "木", "金", "土", "日"]
 
 
@@ -122,6 +123,16 @@ def tareas(hoy):
     return salida
 
 
+def recordatorios(hoy):
+    """/configurar-recordatoriosで登録したもの。リマインダーを使っていなくても、お知らせは同じように出ます。"""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import recordatorios as r
+        return r.para_hoy(hoy)
+    except ImportError:
+        return None
+
+
 def armar(hoy):
     c = cobros(hoy)
     s = seguimientos(hoy)
@@ -142,6 +153,9 @@ def armar(hoy):
     lineas += ["", f"💰 入金: 期限切れ{len(vencidos)}件 · 今日か明日が期日{len(pronto)}件",
                f"📞 フォローアップ: 今日の分{len(s)}件", f"☐ タスク: 今週の未完了{len(t)}件",
                "📧 メールと📅 予定表: コネクタがあれば、アシスタントが足します（mananaのSkill、ステップ2）"]
+    r = recordatorios(hoy)
+    if r is not None:
+        lineas.insert(lineas.index(next(x for x in lineas if x.startswith("📧"))), f"⏰ リマインダー: 今日は{len(r)}件")
     if faltan:
         lineas += ["", "ありません: " + "、".join(faltan) + "（clientes-privado/の中。plantillas/からテンプレートをコピーしてください）"]
     if vencidos or pronto:
@@ -150,6 +164,9 @@ def armar(hoy):
         lineas += ["", "フォローアップ:"] + [f"- 📞 {x}" for x in s]
     if t:
         lineas += ["", "タスク:"] + [f"- ☐ {x}" for x in t]
+    if r:
+        lineas += ["", "リマインダー:"] + [f"- ⏰ {x}" for x in r]
+    lineas += ["", PIE]
     resumen = (f"☀️ {md(hoy)}（{DIAS[hoy.weekday()]}）: 期限切れの入金{len(vencidos)}件、今日か明日が期日{len(pronto)}件、"
                f"フォローアップ{len(s)}件、タスク{len(t)}件。詳しくはtrabajos/manana-{hoy.isoformat()}.md")
     return "\n".join(lineas), resumen, primero

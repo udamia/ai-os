@@ -147,6 +147,42 @@ python herramientas/revisar_repo.py
 
 ---
 
+## もっと先へ進みたいとき
+
+セカンドブレインは、4つのステップだけでもう働いています。そして、使いたくなったときのために、ほかにも用意があります。こう入力します:
+
+```
+/ver-opciones
+```
+
+できることがひとつずつ、何に役立つか、例、入力する言葉と一緒に出てきます。フォルダの **`opciones.html`** にも同じものがあります。ダブルクリックで開きます。
+
+| ほしいもの | 入力する言葉 |
+|---|---|
+| 公開された、あなたの販売ページ | `/configurar-pagina` |
+| あなたの料金で返信するWhatsApp | `/configurar-whatsapp` |
+| スマホから話せる、Telegramのアシスタント | `/configurar-telegram` |
+| Instagram: 投稿を見て、「はい」と言えば公開 | `/configurar-instagram` |
+| 支払い、電話、期限のリマインダー | `/configurar-recordatorios` |
+| 朝のお知らせに、メールと予定 | `/configurar-correo` |
+| 仕事を用意しておいてくれるエージェント | `/configurar-agentes` |
+| テーマごとのアシスタント | `/configurar-asistentes` |
+| スマホのClaudeアプリとの接続 | `/configurar-celular` |
+| フォルダの非公開の控え | `/configurar-copia` |
+| あなたの本やガイドの販売 | `/configurar-producto` |
+| WhatsAppとInstagram用の、Metaのアプリ | `/configurar-meta` |
+| VS Codeで、いくつもの作業を同時に | `/configurar-experto` |
+
+アシスタントが、一歩ずつ一緒に進めます。Codexでは`$`をつけます: `$configurar-telegram`。
+
+**フォルダの最新版を取り込むには** 、こう伝えます: 「セカンドブレインを更新して」。あなたの情報はそのままです。アシスタントが知らなければ、これを貼り付けてください:
+
+```
+https://raw.githubusercontent.com/udamia/ai-os/ja/herramientas/actualizar.py を私のセカンドブレインのherramientasフォルダにダウンロードして、python herramientas/actualizar.py を動かし、何が届くかを教えてください。私がOKと言ったら、--hacer をつけてもう一度動かしてください。
+```
+
+---
+
 ## うまくいかないとき
 
 | こうなったら… | これを試します |

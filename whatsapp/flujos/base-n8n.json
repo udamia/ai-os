@@ -1,0 +1,1196 @@
+{
+ "name": "返信する私のWhatsApp",
+ "nodes": [
+  {
+   "parameters": {
+    "content": "## 1 · 試す\n「例で試す」で**実行**をクリックします。お客様の一覧ができ、「送るもの」で、それぞれのメッセージに何と答えるかを見られます。",
+    "width": 560,
+    "height": 300,
+    "color": 5
+   },
+   "id": "f5812bdb-e94d-5cf6-a87f-7748760c241a",
+   "name": "Nota 1",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -620,
+    260
+   ]
+  },
+  {
+   "parameters": {},
+   "id": "f6a73512-6af0-53ab-8acd-c70f1c4e23f1",
+   "name": "例で試す",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    -580,
+    400
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "table",
+    "operation": "create",
+    "tableName": "WhatsAppのお客様",
+    "columns": {
+     "column": [
+      {
+       "name": "cliente_id",
+       "type": "string"
+      },
+      {
+       "name": "nombre",
+       "type": "string"
+      },
+      {
+       "name": "telefono",
+       "type": "string"
+      },
+      {
+       "name": "primer_contacto",
+       "type": "date"
+      },
+      {
+       "name": "ultimo_contacto",
+       "type": "date"
+      },
+      {
+       "name": "tema",
+       "type": "string"
+      },
+      {
+       "name": "ultimo_mensaje",
+       "type": "string"
+      },
+      {
+       "name": "estado",
+       "type": "string"
+      },
+      {
+       "name": "bot_pausado_hasta",
+       "type": "string"
+      }
+     ]
+    },
+    "options": {
+     "createIfNotExists": true
+    }
+   },
+   "id": "e333f3c1-b680-5493-89ab-af8f3acdf9ed",
+   "name": "お客様の一覧を作る",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    -380,
+    400
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// WhatsAppが何と答えるかを見るための、架空のメッセージです。あなたに届くものに変えてください。\nconst MENSAJES = __EJEMPLOS__;\nreturn MENSAJES.map((texto, i) => ({ json: {\n  es_prueba: true,\n  metadata: { phone_number_id: 'prueba' },\n  contacts: [{ profile: { name: `例${i + 1}` }, user_id: `XX.prueba${i + 1}` }],\n  messages: [{ id: `prueba-${i + 1}`, from_user_id: `XX.prueba${i + 1}`, type: 'text', text: { body: texto } }],\n} }));\n"
+   },
+   "id": "7d562afe-92c2-506c-a733-837c9d5bdf18",
+   "name": "例のメッセージ",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    -200,
+    400
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 2 · あなたのWhatsApp\nここでWhatsAppの認証情報（MetaのアプリのApp IDとApp Secret）を選びます。",
+    "width": 560,
+    "height": 300,
+    "color": 4
+   },
+   "id": "665ab440-4396-5fc7-b7e9-99e421d4fde7",
+   "name": "Nota 2",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -620,
+    -60
+   ]
+  },
+  {
+   "parameters": {
+    "updates": [
+     "messages"
+    ],
+    "options": {}
+   },
+   "id": "39d7a3e3-213b-5a47-be0e-fb26820e6430",
+   "name": "WhatsAppが届く",
+   "type": "n8n-nodes-base.whatsAppTrigger",
+   "typeVersion": 1,
+   "position": [
+    -380,
+    80
+   ],
+   "webhookId": "5cde32ed-c638-5ecb-ac8d-a0fe05a98428"
+  },
+  {
+   "parameters": {
+    "content": "## 何を決めるか\nメッセージを読み、あなたのシートから答えを探して、返信するか、あなたに渡すかを決めます。",
+    "width": 1300,
+    "height": 620,
+    "color": 7
+   },
+   "id": "bc8d3d60-2bdc-567e-9943-b3a7151f44f5",
+   "name": "Nota 3",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -20,
+    -60
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// あなたのシート: WhatsAppが知っていることは、すべてここにあります。「流れを作って」と頼むと、アシスタントが作ります。\n// 料金が変わったら、この文章を丸ごと、whatsapp/flujos/mi-ficha-para-pegar.txtの中身に置き換えてください\nconst FICHA = __FICHA__;\n\nreturn $input.all().map((item) => ({ json: { ...item.json, ficha: FICHA } }));\n"
+   },
+   "id": "7ccf9936-702f-56fe-bcb8-0ac3fb3cc70d",
+   "name": "私のシート",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    40,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// WhatsAppから届いたものを、1メッセージ1行にします。「配信済み」「既読」の通知は通しません。\nconst memoria = $getWorkflowStaticData('global');\nmemoria.vistos = memoria.vistos || [];\nconst salida = [];\nfor (const item of $input.all()) {\n  const v = item.json;\n  for (const m of v.messages || []) {\n    if (m.id && memoria.vistos.includes(m.id)) continue; // WhatsAppは、ときどき同じものを2回送ってきます\n    if (m.id && !v.es_prueba) memoria.vistos = [...memoria.vistos, m.id].slice(-500);\n    const c = (v.contacts || []).find((x) => (m.from_user_id && x.user_id === m.from_user_id) || (m.from && x.wa_id === m.from)) || (v.contacts || [])[0] || {};\n    const boton = m.interactive && (m.interactive.button_reply || m.interactive.list_reply);\n    salida.push({ json: {\n      cliente_id: m.from_user_id || m.from,\n      telefono: m.from || '',\n      nombre: (c.profile && (c.profile.name || c.profile.username)) || '名前なし',\n      tipo: m.type,\n      texto: (m.text && m.text.body) || (boton && boton.title) || (m.button && m.button.text) || '',\n      numero_id: (v.metadata && v.metadata.phone_number_id) || '',\n      es_prueba: v.es_prueba === true,\n    } });\n  }\n}\nreturn salida;\n"
+   },
+   "id": "a51c2947-3991-5a5a-ac81-dfcb438fdf4e",
+   "name": "メッセージを読む",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    220,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "row",
+    "operation": "get",
+    "dataTableId": {
+     "__rl": true,
+     "mode": "name",
+     "value": "WhatsAppのお客様"
+    },
+    "matchType": "allConditions",
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "cliente_id",
+       "condition": "eq",
+       "keyValue": "={{ $json.cliente_id }}"
+      }
+     ]
+    },
+    "returnAll": true
+   },
+   "id": "d8753e2f-d130-5ae0-8198-4a924616c289",
+   "name": "お客様を探す",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    400,
+    240
+   ],
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "jsCode": "// メッセージごとにどうするかを決めます。シートにあることだけに答え、ほかはあなたに届きます。\nconst F = $('私のシート').first().json.ficha;\nconst filas = {};\nfor (const x of $('お客様を探す').all()) if (x.json.cliente_id) filas[x.json.cliente_id] = x.json;\n\nconst limpiar = (t) => ' ' + String(t || '').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').normalize('NFC')\n  .replace(/[^\\p{L}\\p{N}]+/gu, ' ').trim() + ' ';\nconst tiene = (texto, palabra) => texto.replace(/ /g, '').includes(limpiar(palabra).replace(/ /g, ''));\nconst ahora = new Date();\n\nreturn $('メッセージを読む').all().map(({ json: m }, i) => {\n  const fila = filas[m.cliente_id] || {};\n  const nuevo = !fila.cliente_id;\n  const t = limpiar(m.texto);\n  const r = { ...m, tema: '', respuesta: '', avisar: false, urgente: false, pensar: false, motivo: '' };\n  const pausa = fila.bot_pausado_hasta && new Date(fila.bot_pausado_hasta) > ahora;\n\n  if (pausa) {\n    Object.assign(r, { tema: 'あなたが対応中', avisar: true, motivo: 'pausa' });\n  } else if (F.lista_roja.some((p) => tiene(t, p))) {\n    Object.assign(r, { tema: 'あなたへ（最優先）', respuesta: F.reclamo, avisar: true, urgente: true });\n  } else if (!m.texto) {\n    Object.assign(r, { tema: '音声、写真など', respuesta: F.no_se, avisar: true });\n  } else {\n    const temas = F.respuestas\n      .map((x, orden) => ({ ...x, orden, puntos: x.palabras.filter((p) => tiene(t, p)).reduce((s, p) => s + p.length, 0) }))\n      .filter((x) => x.puntos > 0).sort((a, b) => b.puntos - a.puntos).slice(0, 2).sort((a, b) => a.orden - b.orden);\n    const palabras = Math.ceil(t.replace(/ /g, '').length / 2.5);\n    const saludo = F.saludos.some((p) => tiene(t, p));\n    const gracias = F.gracias.some((p) => tiene(t, p));\n    if (temas.length) {\n      r.tema = temas.map((x) => x.tema).join(' + ');\n      r.respuesta = temas.map((x) => x.texto).join('\\n\\n');\n    } else if (gracias && palabras <= 6) {\n      Object.assign(r, { tema: 'お礼', respuesta: F.de_nada });\n    } else if (saludo && palabras <= 6) {\n      Object.assign(r, { tema: 'あいさつ', respuesta: F.bienvenida });\n    } else if (F.usar_claude) {\n      Object.assign(r, { tema: 'Claudeが考えます', pensar: true });\n    } else {\n      Object.assign(r, { tema: 'あなたへ', respuesta: F.no_se, avisar: true });\n    }\n  }\n  r.primer_contacto = fila.primer_contacto || ahora.toISOString();\n  r.es_nuevo = nuevo;\n  return { json: r, pairedItem: i };\n});\n"
+   },
+   "id": "391a1452-b985-52bc-8f99-0efd6b046f85",
+   "name": "決める",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    580,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "b4132887-fad5-58d1-98b8-4f9864a15906",
+       "leftValue": "={{ $json.pensar }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "56c4be4d-42c6-5a2f-8950-71bdc5898801",
+   "name": "Claudeが考える？",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    760,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.anthropic.com/v1/messages",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "anthropicApi",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "anthropic-version",
+       "value": "2023-06-01"
+      }
+     ]
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ model: $('私のシート').first().json.ficha.modelo, max_tokens: 400, system: $('私のシート').first().json.ficha.lo_que_sabe, messages: [{ role: 'user', content: $json.texto }] }) }}",
+    "options": {
+     "timeout": 30000
+    }
+   },
+   "id": "f47a47e1-c93f-50ef-8dec-adfe237e62cd",
+   "name": "Claudeに聞く",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    940,
+    60
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "// Claudeが書いたものを、送る前に確認します。シートにない数字が入っていたら、あなたに渡します。\nconst F = $('私のシート').first().json.ficha;\nconst pedidos = $('Claudeが考える？').all(0);\nconst numeros = (t) => (String(t).match(/\\d[\\d.,:]*/g) || []).map((n) => n.replace(/\\D/g, '')).filter(Boolean);\nconst conocidos = new Set(numeros(F.lo_que_sabe));\n\nreturn $input.all().map((item, i) => {\n  const m = { ...pedidos[i].json };\n  const partes = item.json.content || [];\n  const texto = partes.filter((x) => x.type === 'text').map((x) => x.text).join('').trim();\n  const inventa = numeros(texto).some((n) => !conocidos.has(n));\n  if (!texto || /DERIVAR/.test(texto) || inventa || texto.length > 900) {\n    Object.assign(m, { tema: 'あなたへ', respuesta: F.no_se, avisar: true });\n  } else {\n    Object.assign(m, { respuesta: texto });\n  }\n  return { json: m, pairedItem: i };\n});\n"
+   },
+   "id": "458744cb-66ae-5d91-aefe-10f41f556fe4",
+   "name": "Claudeの文章を確認",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1100,
+    60
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "// WhatsAppで送るものと、Telegramであなたに届くものを用意します。\nconst F = $('私のシート').first().json.ficha;\nconst h = (t) => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n\nreturn $input.all().map(({ json: m }, i) => {\n  const mirando = F.modo !== 'solo'; // mirando: お客様には何も送らず、何と答えたはずかをあなたに見せます\n  const destino = m.telefono ? { to: m.telefono } : { recipient: m.cliente_id };\n  const r = { ...m,\n    enviar: !!m.respuesta && !mirando && !m.es_prueba,\n    avisar: (m.avisar || mirando) && !m.es_prueba,\n    envio: { messaging_product: 'whatsapp', recipient_type: 'individual', ...destino, type: 'text', text: { body: m.respuesta } },\n    estado: m.avisar ? 'para responder' : 'contestado',\n    ahora: new Date().toISOString(),\n  };\n  const lineas = [`${m.urgente ? '🔴 最初に返信するもの' : '💬'} <b>${h(m.nombre)}</b>さんからメッセージです:`,\n    m.texto ? `「${h(m.texto.slice(0, 900))}」` : `（届いたもの: ${h(m.tipo)}）`, ''];\n  if (m.motivo === 'pausa') lineas.push('このチャットはあなたが対応中です。アシスタントに戻すには、こう返信します: 続きをお願い');\n  else if (mirando) lineas.push(m.respuesta ? `👀 私ならこう答えました: 「${h(m.respuesta)}」` : '👀 これは、あなたにお渡ししていたはずです。');\n  else if (m.respuesta) lineas.push(`🤖 こう答えました: 「${h(m.respuesta)}」`);\n  lineas.push('', '✍️ 返信するには、このメッセージをスワイプして、返事を書いてください。', `Ref: ${h(m.cliente_id)}|${h(m.numero_id)}|${h(m.telefono)}`);\n  r.aviso = lineas.join('\\n');\n  delete r.ficha;\n  return { json: r, pairedItem: i };\n});\n"
+   },
+   "id": "124cb999-e9c4-54b1-b165-7559c7965019",
+   "name": "送るもの",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1100,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 3 · そのあと\nWhatsAppで返信し、Telegramであなたに知らせ、その人を一覧に書き留めます。",
+    "width": 820,
+    "height": 620,
+    "color": 3
+   },
+   "id": "cf2a0486-420d-5d8f-88dd-bf00a457695e",
+   "name": "Nota 4",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    1320,
+    -60
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "a25ce1ea-8380-5686-98cb-f028d92b1456",
+       "leftValue": "={{ !$json.es_prueba }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "f9199040-3ffb-58b3-9532-317d08171f94",
+   "name": "本物のメッセージ？",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1360,
+    320
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "4d3c50aa-7c50-5e93-90b7-2fce932dadf0",
+       "leftValue": "={{ $json.enviar }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "5b61093d-4699-5feb-ba2b-1c9dd975afdc",
+   "name": "返信する？",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1560,
+    60
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "=https://graph.facebook.com/v27.0/{{ $json.numero_id }}/messages",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "whatsAppApi",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.envio) }}",
+    "options": {
+     "timeout": 20000
+    }
+   },
+   "id": "8ce12785-e505-5ed4-8f56-0cb57b702afd",
+   "name": "WhatsAppで返信",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1760,
+    60
+   ],
+   "onError": "continueErrorOutput",
+   "retryOnFail": true,
+   "maxTries": 2
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "78edeab6-b263-52a2-869f-d522d8624ceb",
+       "leftValue": "={{ $json.avisar }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "57ebafe8-654d-5185-8bab-df4ebf1012cc",
+   "name": "知らせる？",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1560,
+    240
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "__CHAT__",
+    "text": "={{ $json.aviso }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML",
+     "disable_web_page_preview": true
+    }
+   },
+   "id": "5504d2c6-54b9-5083-a11c-03cb6f051c79",
+   "name": "Telegramで知らせる",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    1760,
+    240
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "resource": "row",
+    "operation": "upsert",
+    "dataTableId": {
+     "__rl": true,
+     "mode": "name",
+     "value": "WhatsAppのお客様"
+    },
+    "matchType": "allConditions",
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "cliente_id",
+       "condition": "eq",
+       "keyValue": "={{ $json.cliente_id }}"
+      }
+     ]
+    },
+    "columns": {
+     "mappingMode": "defineBelow",
+     "value": {
+      "cliente_id": "={{ $json.cliente_id }}",
+      "nombre": "={{ $json.nombre }}",
+      "telefono": "={{ $json.telefono }}",
+      "primer_contacto": "={{ $json.primer_contacto }}",
+      "ultimo_contacto": "={{ $json.ahora }}",
+      "tema": "={{ $json.tema }}",
+      "ultimo_mensaje": "={{ ($json.texto || '').slice(0, 300) }}",
+      "estado": "={{ $json.estado }}"
+     },
+     "matchingColumns": [],
+     "schema": [
+      {
+       "id": "cliente_id",
+       "displayName": "cliente_id",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "nombre",
+       "displayName": "nombre",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "telefono",
+       "displayName": "telefono",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "primer_contacto",
+       "displayName": "primer_contacto",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "dateTime",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "ultimo_contacto",
+       "displayName": "ultimo_contacto",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "dateTime",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "tema",
+       "displayName": "tema",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "ultimo_mensaje",
+       "displayName": "ultimo_mensaje",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "estado",
+       "displayName": "estado",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      }
+     ],
+     "attemptToConvertTypes": false,
+     "convertFieldsToString": false
+    },
+    "options": {}
+   },
+   "id": "de863428-0da4-53e8-937b-26931ca2a18f",
+   "name": "お客様を書き留める",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    1560,
+    420
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "__CHAT__",
+    "text": "=次の方に返信を送れませんでした: {{ $('送るもの').first().json.nombre }}。WhatsAppの返答: {{ ($json.error && ($json.error.message || $json.error.description) || '詳細なし').toString().replace(/[<>&]/g, ' ').slice(0, 300) }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML",
+     "disable_web_page_preview": true
+    }
+   },
+   "id": "3357789c-6d84-5c97-b257-7cb9488c6fa6",
+   "name": "送れなかったと知らせる",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    1960,
+    160
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "content": "## 4 · あなたが返信\nTelegramで相手のメッセージをスワイプして書くと、WhatsAppで相手に届きます。ここでボットの認証情報を選びます。",
+    "width": 1760,
+    "height": 420,
+    "color": 6
+   },
+   "id": "d56a4079-daae-5099-aca3-4f325c49fb05",
+   "name": "Nota 5",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -620,
+    600
+   ]
+  },
+  {
+   "parameters": {
+    "updates": [
+     "message"
+    ],
+    "additionalFields": {}
+   },
+   "id": "5e783420-b01f-5fb8-a224-27b84446e31e",
+   "name": "Telegramであなたが返信",
+   "type": "n8n-nodes-base.telegramTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    -380,
+    760
+   ],
+   "webhookId": "c1a13833-2fb6-5c94-b23e-201954bc77d0"
+  },
+  {
+   "parameters": {
+    "jsCode": "// Telegramでのあなたの返信を読み、WhatsApp用に用意します。あなたの言うことだけを聞きます。\nconst DUENIO = '__CHAT__';\nconst PAUSA_HORAS = __PAUSA__;\nconst salida = [];\nfor (const { json } of $input.all()) {\n  const m = json.message || {};\n  if (String((m.chat || {}).id) !== DUENIO || String((m.from || {}).id) !== DUENIO) continue;\n  const texto = (m.text || '').trim();\n  const ref = /Ref: ([^|\\s]+)\\|(\\d*)\\|(\\d*)/.exec((m.reply_to_message || {}).text || '');\n  if (!ref || !texto) {\n    salida.push({ json: { hacer: 'decir', aviso: '誰かに返信するには、その人のメッセージをスワイプして、返事を文字で書いてください。' } });\n    continue;\n  }\n  const [, cliente_id, numero_id, telefono] = ref;\n  if (/^続きをお願い\\W*$/i.test(texto)) {\n    salida.push({ json: { hacer: 'reanudar', cliente_id, pausa: '', estado: 'contestado', aviso: '🤖 わかりました。この方には、私が続けて対応します。' } });\n    continue;\n  }\n  const destino = telefono ? { to: telefono } : { recipient: cliente_id };\n  salida.push({ json: { hacer: 'mandar', cliente_id, numero_id, telefono,\n    envio: { messaging_product: 'whatsapp', recipient_type: 'individual', ...destino, type: 'text', text: { body: texto } },\n    pausa: new Date(Date.now() + PAUSA_HORAS * 3600000).toISOString(), estado: 'contestado',\n    aviso: `✅ 送信しました。このチャットは一緒に見守ります。次のメッセージもここに届きます。` } });\n}\nreturn salida;\n"
+   },
+   "id": "e86ed99e-1d2e-58ae-ada8-4afdc2c1e292",
+   "name": "私の返信を読む",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    -180,
+    760
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "a3a0c6a1-0d30-5853-82d6-adabae578f09",
+       "leftValue": "={{ $json.hacer === 'mandar' }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "b0c3c865-bb5e-5a36-8419-c956e35b214c",
+   "name": "送るもの？",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    20,
+    760
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "=https://graph.facebook.com/v27.0/{{ $json.numero_id }}/messages",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "whatsAppApi",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.envio) }}",
+    "options": {
+     "timeout": 20000
+    }
+   },
+   "id": "9767bff4-1e8c-51bb-ab90-e32dd5ba28b9",
+   "name": "私の返信を送る",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    240,
+    680
+   ],
+   "onError": "continueErrorOutput",
+   "retryOnFail": true,
+   "maxTries": 2
+  },
+  {
+   "parameters": {
+    "jsCode": "// WhatsAppが受け付けたので、あなたが書いた内容を呼び戻します。\nreturn $input.all().map((_, i) => ({ json: $('送るもの？').all(0)[i].json }));\n"
+   },
+   "id": "79f9b81f-ccd2-5db0-a7ee-4177919ce2d0",
+   "name": "うまくいった",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    440,
+    620
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "cb815cc6-bff1-5329-9f2c-1f97a38cb4a3",
+       "leftValue": "={{ $json.hacer !== 'decir' }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "looseTypeValidation": true,
+    "options": {}
+   },
+   "id": "f7a68aec-93d2-504d-9f85-4c6896996f16",
+   "name": "担当が変わる？",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    660,
+    760
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "row",
+    "operation": "upsert",
+    "dataTableId": {
+     "__rl": true,
+     "mode": "name",
+     "value": "WhatsAppのお客様"
+    },
+    "matchType": "allConditions",
+    "filters": {
+     "conditions": [
+      {
+       "keyName": "cliente_id",
+       "condition": "eq",
+       "keyValue": "={{ $json.cliente_id }}"
+      }
+     ]
+    },
+    "columns": {
+     "mappingMode": "defineBelow",
+     "value": {
+      "cliente_id": "={{ $json.cliente_id }}",
+      "bot_pausado_hasta": "={{ $json.pausa }}",
+      "estado": "={{ $json.estado }}"
+     },
+     "matchingColumns": [],
+     "schema": [
+      {
+       "id": "cliente_id",
+       "displayName": "cliente_id",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "bot_pausado_hasta",
+       "displayName": "bot_pausado_hasta",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      },
+      {
+       "id": "estado",
+       "displayName": "estado",
+       "required": false,
+       "defaultMatch": false,
+       "display": true,
+       "type": "string",
+       "readOnly": false,
+       "removed": false
+      }
+     ],
+     "attemptToConvertTypes": false,
+     "convertFieldsToString": false
+    },
+    "options": {}
+   },
+   "id": "342ba08e-7c0d-55d1-860a-fe6b1c06d7d3",
+   "name": "担当を書き留める",
+   "type": "n8n-nodes-base.dataTable",
+   "typeVersion": 1.1,
+   "position": [
+    880,
+    840
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "__CHAT__",
+    "text": "={{ $json.aviso }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML",
+     "disable_web_page_preview": true
+    }
+   },
+   "id": "14ebf002-1143-5903-9b2b-0755cfbc12d9",
+   "name": "あなたに確認を送る",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    880,
+    680
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "sendMessage",
+    "chatId": "__CHAT__",
+    "text": "=そのメッセージは送られていません。WhatsAppで返信できるのは、相手の最後のメッセージから24時間以内です。{{ $('送るもの？').first().json.telefono ? ' ご自分の電話から送ってください: https://wa.me/' + $('送るもの？').first().json.telefono : '' }}",
+    "additionalFields": {
+     "appendAttribution": false,
+     "parse_mode": "HTML",
+     "disable_web_page_preview": true
+    }
+   },
+   "id": "0ee32d0b-39ac-57cd-a405-2aabceddf8ea",
+   "name": "送れなかったと伝える",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    440,
+    820
+   ],
+   "onError": "continueRegularOutput"
+  }
+ ],
+ "connections": {
+  "例で試す": {
+   "main": [
+    [
+     {
+      "node": "お客様の一覧を作る",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "お客様の一覧を作る": {
+   "main": [
+    [
+     {
+      "node": "例のメッセージ",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "例のメッセージ": {
+   "main": [
+    [
+     {
+      "node": "私のシート",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "WhatsAppが届く": {
+   "main": [
+    [
+     {
+      "node": "私のシート",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "私のシート": {
+   "main": [
+    [
+     {
+      "node": "メッセージを読む",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "メッセージを読む": {
+   "main": [
+    [
+     {
+      "node": "お客様を探す",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "お客様を探す": {
+   "main": [
+    [
+     {
+      "node": "決める",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "決める": {
+   "main": [
+    [
+     {
+      "node": "Claudeが考える？",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claudeが考える？": {
+   "main": [
+    [
+     {
+      "node": "Claudeに聞く",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "送るもの",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claudeに聞く": {
+   "main": [
+    [
+     {
+      "node": "Claudeの文章を確認",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claudeの文章を確認": {
+   "main": [
+    [
+     {
+      "node": "送るもの",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "送るもの": {
+   "main": [
+    [
+     {
+      "node": "本物のメッセージ？",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "本物のメッセージ？": {
+   "main": [
+    [
+     {
+      "node": "返信する？",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "知らせる？",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "お客様を書き留める",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "返信する？": {
+   "main": [
+    [
+     {
+      "node": "WhatsAppで返信",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "WhatsAppで返信": {
+   "main": [
+    [],
+    [
+     {
+      "node": "送れなかったと知らせる",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "知らせる？": {
+   "main": [
+    [
+     {
+      "node": "Telegramで知らせる",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Telegramであなたが返信": {
+   "main": [
+    [
+     {
+      "node": "私の返信を読む",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "私の返信を読む": {
+   "main": [
+    [
+     {
+      "node": "送るもの？",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "送るもの？": {
+   "main": [
+    [
+     {
+      "node": "私の返信を送る",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "担当が変わる？",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "私の返信を送る": {
+   "main": [
+    [
+     {
+      "node": "うまくいった",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "送れなかったと伝える",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "うまくいった": {
+   "main": [
+    [
+     {
+      "node": "担当が変わる？",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "担当が変わる？": {
+   "main": [
+    [
+     {
+      "node": "担当を書き留める",
+      "type": "main",
+      "index": 0
+     },
+     {
+      "node": "あなたに確認を送る",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "あなたに確認を送る",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "pinData": {}
+}
