@@ -1,5 +1,7 @@
 # WhatsApp que contesta con tus precios, tus horarios y tu forma de hablar
 
+Para hacerlo con tu asistente al lado, de a un paso, escribí `/configurar-whatsapp`: trae el flujo listo para importar.
+
 Tres niveles. Empezá por el 1: lleva media hora y resuelve el 80 % de los mensajes repetidos. El 2 y el 3 son para cuando el volumen lo pide.
 
 | Nivel | Qué hace | Qué necesita | Cuánto lleva |

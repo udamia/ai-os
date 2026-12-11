@@ -86,6 +86,7 @@ Mostrá esto y hacé lo que acepte, de a uno:
 1. Mostrá en 8 líneas lo que quedó armado y lo que quedó pendiente con [corchetes].
 2. Proponé anotar en `decisiones/registro.md` una línea: «[fecha] · Puesta en marcha del asistente · profesión X, prioridades Y».
 3. Decile cómo probarlo: «Cerrá y volvé a abrir. Escribí: ¿Cómo estamos? Después probá: hacele un presupuesto a un cliente nuevo por [servicio 1].»
+   Debajo, corré `python herramientas/opciones.py` y mostrale las fichas, con esta línea arriba: «Ya está todo listo para usar. Esto es lo que tenés a mano, para cuando quieras. Siempre lo ves escribiendo /ver-opciones.» Sin preguntar cuál quiere: la puesta en marcha termina ahí.
 4. Si está en Claude Code, recordale el aviso: las primeras semanas en modo Manual o Plan, y antes de subir a GitHub, `python herramientas/revisar_repo.py`.
 
 ## Lo que esta Skill no hace

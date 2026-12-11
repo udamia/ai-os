@@ -1,5 +1,7 @@
 # Telegram: hablale a tu cerebro desde el celular
 
+Para hacerlo con tu asistente al lado, de a un paso, escribí `/configurar-telegram`.
+
 Hay dos formas. Empezá por la primera.
 
 | | Para qué | Qué necesita |

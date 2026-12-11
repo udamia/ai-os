@@ -21,6 +21,7 @@ python herramientas/aviso_manana.py
 - 🟡 Vence hoy o mañana.
 - 📞 Seguimientos con `fecha_proximo` hoy o pasada.
 - ☐ Tareas abiertas con vencimiento esta semana.
+- ⏰ Recordatorios que tocan hoy, si cargó alguno (`/configurar-recordatorios`).
 
 Si falta alguno de los tres archivos, el script lo dice: copiá la plantilla de `plantillas/` con el nombre que indica (está en la Skill `empezar`, Paso 3). No inventes datos para llenar el hueco.
 
@@ -54,6 +55,8 @@ Lo primero:
 
 Borradores listos para que revises: [N, en trabajos/borradores/]
 ```
+
+Al pie, siempre, el renglón que trae el script: «Escribí /ver-opciones para ver todo lo que podés sumar.»
 
 Debajo, el detalle por bloque, una línea por ítem. Máximo 25 renglones en total: si hay más, agrupá («y 6 cobros más de menos de [monto]»).
 
