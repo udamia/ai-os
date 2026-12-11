@@ -1,8 +1,8 @@
 {
-"numero": 2,
+"numero": 3,
 "archivos": {
 ".agents/skills/actualizar-mi-cerebro/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "a3fa4cb57df65ec1"
 ]
@@ -14,7 +14,7 @@
 ]
 },
 ".agents/skills/atender-telegram/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "4637e1c43e6f3b1a"
 ]
@@ -44,79 +44,79 @@
 ]
 },
 ".agents/skills/configurar-agentes/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "2564aa0f0a32f7bb"
 ]
 },
 ".agents/skills/configurar-asistentes/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "0dd1af87f4edb5c8"
 ]
 },
 ".agents/skills/configurar-celular/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "10418924a88b924f"
 ]
 },
 ".agents/skills/configurar-copia/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "83a1ea460969fdba"
 ]
 },
 ".agents/skills/configurar-correo/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "988b02be9133fe60"
 ]
 },
 ".agents/skills/configurar-experto/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "df3544e855f2319a"
 ]
 },
 ".agents/skills/configurar-instagram/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "28c27d8de05a4fc8"
 ]
 },
 ".agents/skills/configurar-meta/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "52450b30dc99bd07"
 ]
 },
 ".agents/skills/configurar-pagina/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "d206aa1270fb4b2b"
 ]
 },
 ".agents/skills/configurar-producto/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "d1aede5f08470771"
 ]
 },
 ".agents/skills/configurar-recordatorios/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "ab60358869a3c737"
 ]
 },
 ".agents/skills/configurar-telegram/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "3ce5e7e071967dcd"
 ]
 },
 ".agents/skills/configurar-whatsapp/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "caebede0975505ae"
 ]
@@ -388,9 +388,10 @@
 ]
 },
 ".agents/skills/ver-opciones/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
-"055527080c8121c6"
+"055527080c8121c6",
+"ce740fb8b3f09ba3"
 ]
 },
 ".agents/skills/video-de-venta-y-testimonios/SKILL.md": {
@@ -460,7 +461,7 @@
 ]
 },
 ".claude/skills/actualizar-mi-cerebro/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "a3fa4cb57df65ec1"
 ]
@@ -472,7 +473,7 @@
 ]
 },
 ".claude/skills/atender-telegram/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "4637e1c43e6f3b1a"
 ]
@@ -502,79 +503,79 @@
 ]
 },
 ".claude/skills/configurar-agentes/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "2564aa0f0a32f7bb"
 ]
 },
 ".claude/skills/configurar-asistentes/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "0dd1af87f4edb5c8"
 ]
 },
 ".claude/skills/configurar-celular/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "10418924a88b924f"
 ]
 },
 ".claude/skills/configurar-copia/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "83a1ea460969fdba"
 ]
 },
 ".claude/skills/configurar-correo/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "988b02be9133fe60"
 ]
 },
 ".claude/skills/configurar-experto/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "df3544e855f2319a"
 ]
 },
 ".claude/skills/configurar-instagram/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "28c27d8de05a4fc8"
 ]
 },
 ".claude/skills/configurar-meta/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "52450b30dc99bd07"
 ]
 },
 ".claude/skills/configurar-pagina/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "d206aa1270fb4b2b"
 ]
 },
 ".claude/skills/configurar-producto/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "d1aede5f08470771"
 ]
 },
 ".claude/skills/configurar-recordatorios/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "ab60358869a3c737"
 ]
 },
 ".claude/skills/configurar-telegram/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "3ce5e7e071967dcd"
 ]
 },
 ".claude/skills/configurar-whatsapp/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "caebede0975505ae"
 ]
@@ -846,9 +847,10 @@
 ]
 },
 ".claude/skills/ver-opciones/SKILL.md": {
-"desde": 2,
+"desde": 1,
 "huellas": [
-"055527080c8121c6"
+"055527080c8121c6",
+"ce740fb8b3f09ba3"
 ]
 },
 ".claude/skills/video-de-venta-y-testimonios/SKILL.md": {
@@ -1201,7 +1203,7 @@
 ]
 },
 "herramientas/actualizar.py": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "2fb130c40c06f9eb"
 ]
@@ -1226,13 +1228,13 @@
 ]
 },
 "herramientas/opciones.py": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "c6e07bdbc649250c"
 ]
 },
 "herramientas/recordatorios.py": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "8f3259869365f83e"
 ]
@@ -1256,11 +1258,11 @@
 ]
 },
 "herramientas/versiones.json": {
-"desde": 2,
+"desde": 3,
 "huellas": []
 },
 "instagram/publicar.py": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "4c983cc74d76447f"
 ]
@@ -1278,7 +1280,7 @@
 ]
 },
 "landing/privacidad.html": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "699a383a6310fa10"
 ]
@@ -1296,7 +1298,7 @@
 ]
 },
 "opciones.html": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "8eccbb20175599c9"
 ]
@@ -1465,7 +1467,7 @@
 ]
 },
 "telegram/conectar.py": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "5b69c48fd05d01d5"
 ]
@@ -1484,19 +1486,19 @@
 ]
 },
 "whatsapp/armar_flujo.py": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "4acaa82ae4cd37e0"
 ]
 },
 "whatsapp/flujos/base-n8n.json": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "4bec758e417ec255"
 ]
 },
 "whatsapp/flujos/ficha-de-ejemplo.json": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "4c8916b327162716"
 ]
@@ -1520,13 +1522,13 @@
 ]
 },
 "whatsapp/revisar_conexion.py": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "bec82f82ede8ddcb"
 ]
 },
 "whatsapp/traer_clientes.py": {
-"desde": 2,
+"desde": 1,
 "huellas": [
 "c6b1e55c61985e38"
 ]

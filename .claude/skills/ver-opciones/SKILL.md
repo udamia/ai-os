@@ -1,6 +1,6 @@
 ---
 name: ver-opciones
-description: Muestra todo lo que se puede sumar a este Segundo Cerebro, en fichas simples con su comando, y marca con ✅ lo que la persona ya usa. Usala cuando escriban «/ver-opciones», «ver opciones», «el menú» o «qué más puedo hacer con esto».
+description: Muestra todo lo que se puede sumar a este Segundo Cerebro, en fichas simples con su comando, y marca con ✅ lo que la persona ya usa. Usala cuando escriban «/ver-opciones», «ver opciones», «el menú» o «qué más puedo hacer con esto». También cuando pidan una configuración sin la barra («configurá WhatsApp», «configurar-instagram»): decile el comando exacto.
 ---
 
 # Ver opciones
@@ -16,3 +16,5 @@ Si no hay Python, leé la lista `FICHAS` de `herramientas/opciones.py` y mostral
 Cuando una puesta en marcha termina sin dejar un rastro que el programa pueda ver (correo, agentes, asistentes, celular, copia, producto, meta, experto), la Skill que la hizo suma un renglón en `contexto/mis-opciones.md`: `- [x] /configurar-correo`.
 
 En Codex, los comandos se escriben con `$`: `$configurar-whatsapp`.
+
+Si alguien pide una configuración sin la barra, no la arranques por tu cuenta: decile en una frase qué escribir, por ejemplo: «Escribí `/configurar-whatsapp` y lo hacemos juntos, paso a paso». Esos comandos existen todos, aunque no los veas entre tus Skills.
