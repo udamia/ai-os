@@ -32,6 +32,7 @@ except (AttributeError, ValueError):
 RAIZ = Path(__file__).resolve().parent.parent
 PRIVADO = RAIZ / "clientes-privado"
 TRABAJOS = RAIZ / "trabajos"
+PIE = "Γράψτε /ver-opciones για να δείτε όλα όσα μπορείτε να προσθέσετε."
 DIAS = ["Δευτέρα", "Τρίτη", "Τετάρτη", "Πέμπτη", "Παρασκευή", "Σάββατο", "Κυριακή"]
 
 
@@ -120,6 +121,16 @@ def tareas(hoy):
     return salida
 
 
+def recordatorios(hoy):
+    """Αυτές που καταχωρίσατε με το /configurar-recordatorios. Αν δεν χρησιμοποιείτε υπενθυμίσεις, η ειδοποίηση βγαίνει το ίδιο."""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import recordatorios as r
+        return r.para_hoy(hoy)
+    except ImportError:
+        return None
+
+
 def armar(hoy):
     c = cobros(hoy)
     s = seguimientos(hoy)
@@ -140,6 +151,9 @@ def armar(hoy):
     lineas += ["", f"💰 Πληρωμές: {len(vencidos)} ληξιπρόθεσμες · {len(pronto)} λήγουν σήμερα ή αύριο",
                f"📞 Παρακολουθήσεις: {len(s)} για σήμερα", f"☐ Εργασίες: {len(t)} ανοιχτές αυτή την εβδομάδα",
                "📧 Email και 📅 ημερολόγιο: τα προσθέτει ο βοηθός σας αν έχετε τον σύνδεσμο (Skill manana, Βήμα 2)"]
+    r = recordatorios(hoy)
+    if r is not None:
+        lineas.insert(lineas.index(next(x for x in lineas if x.startswith("📧"))), f"⏰ Υπενθυμίσεις: {len(r)} για σήμερα")
     if faltan:
         lineas += ["", "Λείπει: " + ", ".join(faltan) + " στο clientes-privado/ (αντιγράψτε το πρότυπο από το plantillas/)."]
     if vencidos or pronto:
@@ -148,6 +162,9 @@ def armar(hoy):
         lineas += ["", "Παρακολουθήσεις:"] + [f"- 📞 {x}" for x in s]
     if t:
         lineas += ["", "Εργασίες:"] + [f"- ☐ {x}" for x in t]
+    if r:
+        lineas += ["", "Υπενθυμίσεις:"] + [f"- ⏰ {x}" for x in r]
+    lineas += ["", PIE]
     resumen = (f"☀️ {DIAS[hoy.weekday()]} {hoy.strftime('%d/%m')}: {len(vencidos)} ληξιπρόθεσμες πληρωμές, {len(pronto)} λήγουν σήμερα ή αύριο, "
                f"{len(s)} παρακολουθήσεις, {len(t)} εργασίες. Λεπτομέρειες στο trabajos/manana-{hoy.isoformat()}.md")
     return "\n".join(lineas), resumen, primero
