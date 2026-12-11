@@ -1,0 +1,2 @@
+fecha,codigo,cliente,pedido_o_pago,monto,moneda,motivo,estado,resuelto_el,nota
+2026-01-12,R1,[Примерно име],поръчка 1234,500,EUR,очакваше друго,abierto,,"estado: abierto (отворена) | esperando al dueño (чака собственика) | devuelto (парите са върнати) | cerrado sin devolver (затворена без връщане); изтрийте този примерен ред"

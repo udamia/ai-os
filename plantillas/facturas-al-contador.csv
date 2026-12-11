@@ -1,0 +1,2 @@
+fecha,tipo,numero,proveedor_o_cliente,concepto,neto,impuestos,total,moneda,forma_de_pago,archivo,categoria,observaciones
+2026-01-05,compra,0001-00001234,[доставчик],[примерни материали],100.00,20.00,120.00,EUR,банков превод,facturas/2026-01-05-proveedor.pdf,материали,"изтрийте този примерен ред; tipo: compra (покупка) | venta (продажба) | gasto sin factura (разход без фактура); impuestos = ДДС"

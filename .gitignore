@@ -1,0 +1,42 @@
+# Това, което НИКОГА не се качва в GitHub, дори хранилището да е лично.
+# Не трийте този файл.
+
+# Ключове, пароли и токени
+.env
+.env.*
+!.env.ejemplo
+*.key
+*.pem
+*.p12
+*.pfx
+secretos/
+credenciales*.json
+token*.txt
+# Разрешения от Google (OAuth): това са ключове, макар да изглеждат като обикновени файлове
+credentials*.json
+token*.json
+client_secret*.json
+
+# Истински данни на клиенти, пациенти или служители
+clientes-privado/
+
+# Лични бележки на Claude Code, които не отиват в хранилището
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+# Чернови до клиенти: в тях има имена и имейли
+trabajos/borradores/
+
+# Тежки файлове
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+
+# Боклук от системата и от Python
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc

@@ -1,0 +1,3 @@
+fecha,tipo,concepto,canal,producto_o_servicio,cliente,monto,moneda,forma_de_pago,comprobante,nota
+2026-01-12,ingreso,продажба,на място,[услуга 1],[Примерно име],500,EUR,банков превод,фактура 0001-00000001,"tipo: ingreso (приход) | egreso (разход) | devolucion (връщане) | aporte (вноска на собственика); изтрийте този примерен ред"
+2026-01-12,egreso,материали,доставчик,,[Примерен доставчик],120,EUR,в брой,без,"разход без документ се въвежда пак и отива в pendientes.md за счетоводителя"

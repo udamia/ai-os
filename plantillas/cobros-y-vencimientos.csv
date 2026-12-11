@@ -1,0 +1,2 @@
+cliente,concepto,monto,moneda,vence,estado,notas
+[Примерно име],остатък по оферта № 1,500,EUR,2026-01-20,pendiente,"estado: pendiente | pagado | cancelado; изтрийте този примерен ред"
