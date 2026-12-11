@@ -1,5 +1,5 @@
 {
-"numero": 1,
+"numero": 2,
 "archivos": {
 ".agents/skills/actualizar-mi-cerebro/SKILL.md": {
 "desde": 1,
@@ -1250,7 +1250,7 @@
 ]
 },
 "herramientas/versiones.json": {
-"desde": 1,
+"desde": 2,
 "huellas": []
 },
 "instagram/publicar.py": {
@@ -1490,7 +1490,8 @@
 "whatsapp/flujos/ficha-de-ejemplo.json": {
 "desde": 1,
 "huellas": [
-"f639978a536d1e1e"
+"f639978a536d1e1e",
+"c85158e4455e8798"
 ]
 },
 "whatsapp/flujos/flujo-faq.md": {
