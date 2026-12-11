@@ -1,5 +1,7 @@
 # Telegram : parler à votre cerveau depuis votre téléphone
 
+Pour le faire avec votre assistant à vos côtés, une étape à la fois, tapez `/configurar-telegram`.
+
 Il y a deux façons. Commencez par la première.
 
 | | Pour quoi faire | Ce qu'il faut |

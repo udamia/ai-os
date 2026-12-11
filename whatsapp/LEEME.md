@@ -1,5 +1,7 @@
 # Un WhatsApp qui répond avec vos prix, vos horaires et votre façon de parler
 
+Pour le faire avec votre assistant à vos côtés, une étape à la fois, tapez `/configurar-whatsapp` : il apporte le scénario prêt à importer.
+
 Trois niveaux. Commencez par le niveau 1 : il prend une demi-heure et règle 80 % des messages répétitifs. Les niveaux 2 et 3, c'est pour quand le volume le justifie.
 
 | Niveau | Ce qu'il fait | Ce qu'il faut | Combien de temps |

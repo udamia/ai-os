@@ -21,6 +21,7 @@ python herramientas/aviso_manana.py
 - 🟡 À échéance aujourd'hui ou demain.
 - 📞 Les suivis avec `fecha_proximo` aujourd'hui ou avant.
 - ☐ Les tâches ouvertes qui arrivent à échéance cette semaine.
+- ⏰ Les rappels du jour, si elle en a enregistré (`/configurar-recordatorios`).
 
 S'il manque un des trois fichiers, le script le dit : copie le modèle de `plantillas/` avec le nom qu'il indique (c'est dans la Skill `empezar`, étape 3). N'invente pas de données pour combler le trou.
 
@@ -54,6 +55,8 @@ En premier :
 
 Brouillons prêts à relire : [N, dans trabajos/borradores/]
 ```
+
+En bas, toujours, la ligne qu'apporte le script : « Tapez /ver-opciones pour voir tout ce que vous pouvez ajouter. »
 
 En dessous, le détail par bloc, une ligne par élément. 25 lignes au maximum en tout : s'il y en a plus, regroupe (« et 6 autres encaissements de moins de [montant] »).
 

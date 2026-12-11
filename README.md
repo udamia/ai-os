@@ -147,6 +147,42 @@ python herramientas/revisar_repo.py
 
 ---
 
+## Quand vous voudrez aller plus loin
+
+Votre Second Cerveau travaille déjà avec les 4 étapes. Et il a plus à vous offrir, pour quand vous voudrez. Tapez :
+
+```
+/ver-opciones
+```
+
+Vous verrez chaque possibilité avec ce qu'elle vous apporte, un exemple et quoi taper. Elles sont aussi dans le fichier **`opciones.html`** de votre dossier : il s'ouvre d'un double-clic.
+
+| Pour avoir… | Tapez |
+|---|---|
+| Votre page de vente, publiée | `/configurar-pagina` |
+| Votre WhatsApp qui répond avec vos prix | `/configurar-whatsapp` |
+| Votre assistant sur Telegram, depuis le téléphone | `/configurar-telegram` |
+| Votre Instagram : vous voyez la publication, vous dites oui et elle sort | `/configurar-instagram` |
+| Des rappels de paiements, d'appels et d'échéances | `/configurar-recordatorios` |
+| Votre e-mail et votre agenda dans le point du matin | `/configurar-correo` |
+| Des agents qui vous laissent le travail prêt | `/configurar-agentes` |
+| Un assistant pour chaque sujet | `/configurar-asistentes` |
+| L'application Claude du téléphone, connectée | `/configurar-celular` |
+| Une copie privée de votre dossier | `/configurar-copia` |
+| Votre livre ou votre guide en vente | `/configurar-producto` |
+| Votre application Meta, pour WhatsApp et Instagram | `/configurar-meta` |
+| Plusieurs tâches à la fois, dans VS Code | `/configurar-experto` |
+
+Votre assistant avance avec vous, une étape à la fois. Dans Codex, avec `$` : `$configurar-telegram`.
+
+**Pour apporter la dernière version de votre dossier**, dites-lui : « mets à jour mon cerveau ». Vos informations restent telles quelles. Si votre assistant ne connaît pas cette demande, collez-lui ceci :
+
+```
+Télécharge https://raw.githubusercontent.com/udamia/ai-os/fr/herramientas/actualizar.py dans le dossier herramientas de mon cerveau, lance python herramientas/actualizar.py, dis-moi ce qu'il apporte et, avec mon OK, relance-le avec --hacer.
+```
+
+---
+
 ## Si quelque chose ne marche pas
 
 | Si ceci arrive… | Essayez cela |

@@ -86,6 +86,7 @@ Montre ceci et fais ce qu'elle accepte, une chose à la fois :
 1. Montre en 8 lignes ce qui est réglé et ce qui reste en attente avec des [crochets].
 2. Propose d'ajouter une ligne dans `decisiones/registro.md` : « [date] · Assistant configuré · métier X, priorités Y ».
 3. Dis-lui comment l'essayer : « Fermez et rouvrez. Tapez : On en est où ? Ensuite, essayez : fais un devis pour un nouveau client pour [prestation 1]. »
+   En dessous, lance `python herramientas/opciones.py` et montre-lui les fiches, avec cette ligne au-dessus : « Tout est prêt à servir. Voici ce que vous avez sous la main, pour quand vous voudrez. Vous le voyez à tout moment en tapant /ver-opciones. » Sans demander laquelle elle veut : la mise en route se termine là.
 4. Si elle est dans Claude Code, rappelle-lui : les premières semaines, mode Manuel ou Plan, et avant d'envoyer sur GitHub, `python herramientas/revisar_repo.py`.
 
 ## Ce que cette Skill ne fait pas
